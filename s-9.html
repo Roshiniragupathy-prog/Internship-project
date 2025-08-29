@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Science Professional Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Data Science Professional Courses</h1>
+
+  <!-- ML with Scikit-Learn Course -->
+  <div class="course" id="ml-course">
+    <h2>ML with Scikit-Learn</h2>
+    <p class="progress-info" id="ml-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="ml-progress-message"></p>
+
+    <section id="sklearn-overview">
+      <h3>1. Scikit-Learn Overview</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ml" data-key="sklearn-overview">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Introduction to Scikit-Learn library:</p>
+      <ul>
+        <li>Scikit-Learn features and capabilities</li>
+        <li>Installation and setup</li>
+        <li>Basic API structure</li>
+        <li>Comparison with other ML libraries</li>
+        <li>Scikit-Learn is one of the most popular machine learning libraries in Python, known for its clean API, excellent documentation, and wide range of algorithms. It provides simple and efficient tools for data mining and data analysis, built on NumPy, SciPy, and matplotlib. The library includes various classification, regression, and clustering algorithms, along with tools for model selection, preprocessing, and evaluation. Scikit-Learn follows a consistent interface where all estimators implement fit() and predict() methods, making it easy to switch between different algorithms.</li>
+      </ul>
+    </section>
+
+    <section id="data-preprocessing">
+      <h3>2. Data Preprocessing</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ml" data-key="data-preprocessing">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Prepare data for machine learning:</p>
+      <ul>
+        <li>Handling missing values</li>
+        <li>Feature scaling and normalization</li>
+        <li>Categorical data encoding</li>
+        <li>Feature extraction techniques</li>
+        <li>Data preprocessing is a crucial step in any machine learning pipeline. Scikit-Learn provides transformers for handling missing values through strategies like mean, median, or most frequent imputation. Feature scaling is achieved through standardization or normalization, which are essential for distance-based algorithms. Categorical variables can be encoded for ordinal data or nominal data. The library also offers tools for feature extraction from text and images. Proper preprocessing ensures models receive data in the right format and scale, significantly impacting their performance.</li>
+      </ul>
+    </section>
+
+    <section id="supervised-learning">
+      <h3>3. Supervised Learning Models</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ml" data-key="supervised-learning">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement supervised learning algorithms:</p>
+      <ul>
+        <li>Linear models (regression, classification)</li>
+        <li>Decision trees and ensemble methods</li>
+        <li>Support Vector Machines</li>
+        <li>Nearest neighbors algorithms</li>
+        <li>Scikit-Learn offers a comprehensive suite of supervised learning algorithms. Linear models include regression and classification with various regularization options. Decision trees can be enhanced through ensemble methods like RandomForest and GradientBoosting. Support Vector Machines are powerful for classification and regression tasks, especially with kernel tricks for non-linear problems. k-Nearest Neighbors is a simple yet effective algorithm for many tasks. Each algorithm has hyperparameters that can be tuned for optimal performance.</li>
+      </ul>
+    </section>
+
+    <section id="model-evaluation">
+      <h3>4. Model Evaluation</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ml" data-key="model-evaluation">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Assess model performance:</p>
+      <ul>
+        <li>Metrics for classification and regression</li>
+        <li>Cross-validation techniques</li>
+        <li>Confusion matrices and ROC curves</li>
+        <li>Learning and validation curves</li>
+        <li>Proper model evaluation is essential for developing effective machine learning solutions. Scikit-Learn provides various metrics for classification and regression. Cross-validation helps estimate model performance more reliably than simple train-test splits. The library includes tools for generating confusion matrices and plotting ROC curves to visualize classifier performance. Learning curves and validation curves help diagnose problems like underfitting or overfitting.</li>
+      </ul>
+    </section>
+
+    <section id="hyperparameter-tuning">
+      <h3>5. Hyperparameter Tuning</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ml" data-key="hyperparameter-tuning">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Optimize model parameters:</p>
+      <ul>
+        <li>GridSearchCV and RandomizedSearchCV</li>
+        <li>Parameter grids creation</li>
+        <li>Evaluation of different parameter combinations</li>
+        <li>Best practices for efficient search</li>
+        <li>Hyperparameter tuning is crucial for maximizing model performance. Scikit-Learn provides systematic approaches to explore the hyperparameter space. GridSearchCV exhaustively searches through all specified parameter combinations, while RandomizedSearchCV samples a fixed number of parameter settings. Both methods use cross-validation to evaluate each parameter combination. Effective tuning requires understanding which parameters are most important for each algorithm and balancing search thoroughness with computational costs.</li>
+      </ul>
+    </section>
+
+    <section id="pipelines">
+      <h3>6. Pipelines and Workflows</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ml" data-key="pipelines">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create efficient ML workflows:</p>
+      <ul>
+        <li>Building pipelines for preprocessing and modeling</li>
+        <li>Feature union for combining features</li>
+        <li>Custom transformers creation</li>
+        <li>Model persistence with joblib</li>
+        <li>Scikit-Learn pipelines help chain multiple processing steps into a single estimator, ensuring proper data flow and preventing common mistakes like data leakage. Feature unions allow combining different feature extraction methods. Custom transformers can be created for specialized preprocessing needs. Model persistence enables saving trained models for later use without retraining. These tools help create reproducible, maintainable machine learning workflows that can be easily deployed in production environments.</li>
+      </ul>
+    </section>
+
+    <section id="classification-project">
+      <h3>7. Project: Real Data Classification</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ml" data-key="classification-project">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Apply skills to a real-world problem:</p>
+      <ul>
+        <li>End-to-end classification project</li>
+        <li>Exploratory data analysis</li>
+        <li>Feature engineering and selection</li>
+        <li>Model deployment considerations</li>
+        <li>This capstone project brings together all concepts learned in the course. You'll work with a real dataset to build a classification model, going through the complete machine learning workflow from data understanding to model evaluation. The project emphasizes practical considerations like handling imbalanced data, interpreting model results, and preparing models for deployment. You'll learn to make informed decisions about algorithm selection, feature engineering, and performance optimization in a realistic scenario.</li>
+      </ul>
+    </section>
+
+    <button id="ml-certificate-btn" class="certificate-btn" onclick="goToCertificate('ML with Scikit-Learn')">Get ML Certificate</button>
+    <div class="course-complete-note" id="ml-complete-note">✅ ML Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Data Engineering with Spark Course -->
+  <div class="course" id="spark-course">
+    <h2>Data Engineering with Spark</h2>
+    <p class="progress-info" id="spark-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="spark-progress-message"></p>
+
+    <section id="spark-intro">
+      <h3>1. Introduction to Spark</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="spark" data-key="spark-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Fundamentals of Apache Spark:</p>
+      <ul>
+        <li>Spark architecture and components</li>
+        <li>Spark vs Hadoop MapReduce</li>
+        <li>Spark execution model</li>
+        <li>Setting up Spark environment</li>
+        <li>Apache Spark is a unified analytics engine for large-scale data processing. It provides high-level APIs in Java, Scala, Python and R, and an optimized engine that supports general execution graphs. Spark's in-memory computing capabilities make it significantly faster than Hadoop MapReduce for iterative algorithms and interactive data mining. The core abstraction in Spark is the Resilient Distributed Dataset (RDD), a fault-tolerant collection of elements that can be operated on in parallel. Spark runs on Hadoop, Mesos, standalone, or in the cloud, and can access diverse data sources including HDFS, Cassandra, HBase, and S3.</li>
+      </ul>
+    </section>
+
+    <section id="spark-architecture">
+      <h3>2. Spark Architecture</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="spark" data-key="spark-architecture">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand Spark's distributed computing model:</p>
+      <ul>
+        <li>Driver and executor processes</li>
+        <li>Cluster managers (Standalone, YARN, Mesos)</li>
+        <li>Memory management and partitioning</li>
+        <li>Fault tolerance mechanisms</li>
+        <li>Spark applications run as independent sets of processes coordinated by the SparkContext object in the driver program. The cluster manager allocates resources across applications. Executors run on worker nodes and are responsible for running tasks and storing data. Spark's architecture enables efficient data sharing through memory caching and advanced DAG execution engine. Understanding partitioning is crucial for performance optimization, as data is divided across nodes. Spark provides fault tolerance through RDD lineage, allowing reconstruction of lost partitions.</li>
+      </ul>
+    </section>
+
+    <section id="working-rdds">
+      <h3>3. Working with RDDs</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="spark" data-key="working-rdds">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Resilient Distributed Datasets operations:</p>
+      <ul>
+        <li>Creating RDDs from data sources</li>
+        <li>Transformations and actions</li>
+        <li>Key-value pair operations</li>
+        <li>Persistence and caching strategies</li>
+        <li>RDDs are Spark's fundamental data structure representing an immutable, partitioned collection of elements that can be operated on in parallel. Transformations (like map, filter, join) create new RDDs from existing ones, while actions (like count, collect, save) return values or write to storage. Pair RDDs enable operations like reduceByKey that aggregate data by key. Caching RDDs in memory can dramatically improve performance for iterative algorithms. Understanding RDD operations is essential for writing efficient Spark applications.</li>
+      </ul>
+    </section>
+
+    <section id="dataframes-sql">
+      <h3>4. DataFrames and SQL</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="spark" data-key="dataframes-sql">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Structured data processing with Spark:</p>
+      <ul>
+        <li>DataFrame API overview</li>
+        <li>Spark SQL querying</li>
+        <li>Schema inference and explicit schemas</li>
+        <li>Data sources integration</li>
+        <li>Spark DataFrames provide a higher-level abstraction built on top of RDDs, organizing data into named columns similar to tables in relational databases. The DataFrame API supports operations like selection, filtering, aggregation, and joins. Spark SQL allows querying data using SQL syntax and integrates with Hive metastore. DataFrames can be created from various data sources including JSON, Parquet, JDBC, and can be converted to/from RDDs. The Catalyst optimizer and Tungsten execution engine provide significant performance optimizations for DataFrame operations.</li>
+      </ul>
+    </section>
+
+    <section id="transformations-actions">
+      <h3>5. Transformations and Actions</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="spark" data-key="transformations-actions">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Core Spark operations:</p>
+      <ul>
+        <li>Narrow vs wide transformations</li>
+        <li>Lazy evaluation and execution DAG</li>
+        <li>Common actions (reduce, collect, count)</li>
+        <li>Performance implications</li>
+        <li>Spark operations are divided into transformations (which define a new dataset) and actions (which return a value to the driver program). Narrow transformations (like map and filter) don't require data to be shuffled across partitions, while wide transformations (like groupByKey and join) do. Spark uses lazy evaluation, building a directed acyclic graph (DAG) of transformations that only gets executed when an action is called. Understanding these concepts is crucial for writing efficient Spark code and avoiding common performance pitfalls.</li>
+      </ul>
+    </section>
+
+    <section id="etl-spark">
+      <h3>6. ETL with Spark</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="spark" data-key="etl-spark">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Extract, Transform, Load processes:</p>
+      <ul>
+        <li>Reading from various data sources</li>
+        <li>Data cleaning and transformation</li>
+        <li>Writing to output formats</li>
+        <li>Incremental data processing</li>
+        <li>Spark is particularly well-suited for ETL (Extract, Transform, Load) workflows that process large volumes of data. It can read from diverse sources including files (CSV, JSON, Parquet), databases (JDBC), and streaming sources. Common transformations include filtering bad records, handling missing values, joining datasets, and aggregating metrics. Spark can write output in various formats and to different storage systems. For large datasets, incremental processing strategies can significantly improve efficiency by only processing new or changed data.</li>
+      </ul>
+    </section>
+
+    <section id="optimizing-spark">
+      <h3>7. Optimizing Spark Jobs</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="spark" data-key="optimizing-spark">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Performance tuning techniques:</p>
+      <ul>
+        <li>Partitioning strategies</li>
+        <li>Memory management and serialization</li>
+        <li>Broadcast variables and accumulators</li>
+        <li>Monitoring and debugging</li>
+        <li>Optimizing Spark applications involves multiple considerations: choosing the right level of parallelism through partitioning, minimizing data shuffling, efficient memory usage, and proper serialization. Broadcast variables allow efficient sharing of large read-only variables, while accumulators enable counters or sums across workers. The Spark UI provides valuable insights into job execution and performance bottlenecks. Effective optimization can dramatically improve performance and resource utilization in production environments.</li>
+      </ul>
+    </section>
+
+    <button id="spark-certificate-btn" class="certificate-btn" onclick="goToCertificate('Data Engineering with Spark')">Get Spark Certificate</button>
+    <div class="course-complete-note" id="spark-complete-note">✅ Spark Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Data Wrangling in Python Course -->
+  <div class="course" id="wrangling-course">
+    <h2>Data Wrangling in Python</h2>
+    <p class="progress-info" id="wrangling-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="wrangling-progress-message"></p>
+
+    <section id="data-cleaning">
+      <h3>1. Data Cleaning Basics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="wrangling" data-key="data-cleaning">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Fundamentals of cleaning messy data:</p>
+      <ul>
+        <li>Identifying dirty data patterns</li>
+        <li>Handling outliers and inconsistencies</li>
+        <li>String manipulation and standardization</li>
+        <li>Date/time parsing and conversion</li>
+        <li>Data cleaning is the process of detecting and correcting (or removing) corrupt or inaccurate records from a dataset. Common issues include missing values, inconsistent formatting, duplicate entries, and outliers. Python provides powerful tools like pandas for identifying these problems through methods like isnull(), duplicated(), and describe(). String operations help standardize text data, while datetime parsing ensures temporal data is properly formatted. Effective data cleaning is essential for accurate analysis and modeling, often consuming the majority of time in data science projects.</li>
+      </ul>
+    </section>
+
+    <section id="missing-data">
+      <h3>2. Handling Missing Data</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="wrangling" data-key="missing-data">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Strategies for dealing with incomplete data:</p>
+      <ul>
+        <li>Identifying missing data patterns</li>
+        <li>Deletion vs imputation approaches</li>
+        <li>Advanced imputation techniques</li>
+        <li>Missing data indicators</li>
+        <li>Missing data is a common problem that can bias analysis if not handled properly. The first step is understanding why data is missing (completely at random, at random, or not at random). Simple approaches include deleting rows/columns with missing values, but this can lose valuable information. Imputation methods range from simple (mean/median/mode) to complex (regression, k-nearest neighbors). Python's pandas provides fillna() and interpolate() methods, while scikit-learn offers more sophisticated imputation transformers. Sometimes creating indicators for missing values can preserve important information about the missingness pattern itself.</li>
+      </ul>
+    </section>
+
+    <section id="normalization-scaling">
+      <h3>3. Normalization & Scaling</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="wrangling" data-key="normalization-scaling">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Prepare numerical data for analysis:</p>
+      <ul>
+        <li>Min-max scaling</li>
+        <li>Standardization (z-score)</li>
+        <li>Robust scaling for outliers</li>
+        <li>Normalization use cases</li>
+        <li>Feature scaling transforms numerical features to a common scale without distorting differences in value ranges. Min-max scaling shrinks values to a range (typically 0-1), while standardization centers data around 0 with standard deviation 1. Robust scaling uses median and interquartile range to minimize outlier impact. Scaling is essential for distance-based algorithms (k-means, SVM) and gradient descent optimization. Python's scikit-learn provides transformers like MinMaxScaler, StandardScaler, and RobustScaler that fit parameters on training data and apply consistent transformation to all datasets.</li>
+      </ul>
+    </section>
+
+    <section id="categorical-encoding">
+      <h3>4. Encoding Categorical Variables</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="wrangling" data-key="categorical-encoding">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Convert categorical data to numerical:</p>
+      <ul>
+        <li>Ordinal encoding</li>
+        <li>One-hot encoding</li>
+        <li>Target encoding</li>
+        <li>Handling high-cardinality categories</li>
+        <li>Most machine learning algorithms require numerical input, necessitating conversion of categorical variables. Ordinal encoding assigns integers to categories when there's a meaningful order. One-hot encoding creates binary columns for each category, suitable for nominal data without order. Target encoding replaces categories with the mean of the target variable, useful for high-cardinality features but risking overfitting. Python's scikit-learn provides OrdinalEncoder, OneHotEncoder, and TargetEncoder (in contrib) for these transformations. The choice depends on the nature of the data and the algorithm being used.</li>
+      </ul>
+    </section>
+
+    <section id="feature-engineering">
+      <h3>5. Feature Engineering</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="wrangling" data-key="feature-engineering">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create informative features from raw data:</p>
+      <ul>
+        <li>Binning continuous variables</li>
+        <li>Creating interaction features</li>
+        <li>Polynomial features</li>
+        <li>Date/time feature extraction</li>
+        <li>Feature engineering creates new input features from existing ones to improve model performance. Binning converts continuous variables into discrete intervals, which can capture non-linear relationships. Interaction features combine multiple variables (like multiplying or dividing them). Polynomial features help linear models learn non-linear relationships. Date/time features can extract day of week, hour, or time since events. Domain knowledge is crucial for effective feature engineering. Python's scikit-learn provides tools like PolynomialFeatures and KBinsDiscretizer, while pandas offers extensive datetime functionality.</li>
+      </ul>
+    </section>
+
+    <section id="pandas-wrangling">
+      <h3>6. Pandas for Data Wrangling</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="wrangling" data-key="pandas-wrangling">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Advanced data manipulation techniques:</p>
+      <ul>
+        <li>Multi-index operations</li>
+        <li>GroupBy aggregations</li>
+        <li>Pivot tables and reshaping</li>
+        <li>Memory optimization</li>
+        <li>Pandas is the fundamental Python library for data wrangling, offering powerful tools for complex operations. Multi-indexing enables working with higher-dimensional data in a 2D structure. GroupBy operations support split-apply-combine workflows for aggregations and transformations. Pivot tables reshape data for analysis, while melt() does the reverse. For large datasets, memory optimization through proper dtypes and categoricals can significantly improve performance. Mastering these pandas techniques enables efficient manipulation of complex, real-world datasets.</li>
+      </ul>
+    </section>
+
+    <section id="cleanup-pipeline">
+      <h3>7. Final Project: Data Cleanup Pipeline</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="wrangling" data-key="cleanup-pipeline">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Build an end-to-end data processing pipeline:</p>
+      <ul>
+        <li>Processing raw dataset from start to finish</li>
+        <li>Designing reusable transformation functions</li>
+        <li>Creating documentation and tests</li>
+        <li>Performance optimization</li>
+        <li>This capstone project integrates all data wrangling techniques into a complete pipeline for a messy real-world dataset. You'll implement cleaning steps, handle missing data, engineer features, and optimize performance. The project emphasizes creating maintainable, documented code that could be deployed in production. You'll learn to make design decisions balancing correctness, performance, and maintainability while dealing with the complexities of real data.</li>
+      </ul>
+    </section>
+
+    <button id="wrangling-certificate-btn" class="certificate-btn" onclick="goToCertificate('Data Wrangling in Python')">Get Wrangling Certificate</button>
+    <div class="course-complete-note" id="wrangling-complete-note">✅ Wrangling Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'data-science-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('ml');
+      updateProgress('spark');
+      updateProgress('wrangling');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

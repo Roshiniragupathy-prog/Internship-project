@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Development Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Professional Development Courses</h1>
+
+  <!-- JIRA for Data Teams Course -->
+  <div class="course" id="jira-course">
+    <h2>JIRA for Data Teams</h2>
+    <p class="progress-info" id="jira-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="jira-progress-message"></p>
+
+    <section id="jira-intro">
+      <h3>1. Introduction to JIRA</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="jira-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the fundamentals of JIRA for data teams:</p>
+      <ul>
+        <li>Overview of JIRA as a project management tool</li>
+        <li>Key features and benefits for data projects</li>
+        <li>JIRA terminology and concepts</li>
+        <li>Setting up a JIRA account for data work</li>
+        <li>JIRA is a powerful project management tool developed by Atlassian that helps teams plan, track, and manage their work. For data teams, JIRA provides specialized features to handle data pipelines, ETL processes, analytics projects, and machine learning workflows. Unlike generic project management tools, JIRA offers customizable workflows that can be tailored to data-specific processes like data validation, quality checks, and model training cycles. The platform supports agile methodologies with Scrum and Kanban boards, backlogs, and sprint planning tools that help data teams organize complex work. JIRA's reporting features enable data teams to track progress, identify bottlenecks, and visualize workflow efficiency. Integration with other Atlassian products like Confluence and Bitbucket creates a comprehensive ecosystem for documentation and code management. For data professionals, mastering JIRA means better collaboration with cross-functional teams, improved visibility into project status, and more efficient handling of data-related tasks.</li>
+      </ul>
+    </section>
+
+    <section id="projects-boards">
+      <h3>2. Creating Projects & Boards</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="projects-boards">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn to set up projects and boards in JIRA:</p>
+      <ul>
+        <li>Creating a new project for data initiatives</li>
+        <li>Choosing between Scrum and Kanban boards</li>
+        <li>Configuring board settings for data workflows</li>
+        <li>Managing multiple projects in JIRA</li>
+        <li>Setting up projects and boards properly is crucial for effective data team management in JIRA. When creating a new project, data teams should select a template that matches their workflow - typically either Scrum (for iterative development) or Kanban (for continuous flow). The project key should follow a clear naming convention like "DATA" for data engineering or "ML" for machine learning projects. Board configuration should reflect data-specific workflows with columns like "Backlog", "Data Collection", "Processing", "Validation", and "Completed". Teams working with multiple data sources might create separate swimlanes for different datasets or pipelines. Advanced settings allow customization of issue grouping, quick filters, and column constraints. For large organizations, program-level boards can aggregate multiple data projects. Best practices include setting clear board policies, limiting work in progress, and regularly reviewing board configuration to ensure it matches the team's evolving processes. Proper project and board setup creates visibility across all data activities and helps teams maintain focus on priorities.</li>
+      </ul>
+    </section>
+
+    <section id="managing-backlogs">
+      <h3>3. Managing Backlogs</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="managing-backlogs">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Effectively organize and prioritize your data work:</p>
+      <ul>
+        <li>Creating and structuring backlog items</li>
+        <li>Prioritization techniques for data tasks</li>
+        <li>Backlog grooming best practices</li>
+        <li>Estimating data work effort</li>
+        <li>Effective backlog management is essential for data teams to maintain focus on high-value work. In JIRA, data-related backlog items should be written as clear user stories or tasks with acceptance criteria specific to data work (e.g., "As a data scientist, I want cleaned customer data so I can build a segmentation model"). Prioritization should consider both business value and technical dependencies common in data pipelines. Backlog grooming sessions help break down large data tasks into manageable chunks, clarify requirements, and remove obsolete items. Estimation techniques like story points work well for data work when calibrated to the team's velocity - account for data-specific challenges like data quality issues, pipeline dependencies, and computational resources. Labels and components help categorize data tasks (e.g., "ETL", "Reporting", "Modeling"). Regular backlog refinement ensures the team always has well-defined, prioritized work ready for upcoming sprints, preventing bottlenecks in data delivery pipelines.</li>
+      </ul>
+    </section>
+
+    <section id="sprint-planning">
+      <h3>4. Sprint Planning & Execution</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="sprint-planning">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Plan and execute sprints for data projects:</p>
+      <ul>
+        <li>Conducting effective sprint planning meetings</li>
+        <li>Creating sprint goals for data work</li>
+        <li>Tracking sprint progress</li>
+        <li>Handling scope changes during sprints</li>
+        <li>Sprint planning for data teams requires special considerations compared to software development. Data work often involves unpredictable factors like data quality issues or long-running processes. Effective sprint planning accounts for these by including investigation spikes, buffer time for data cleaning, and parallelizable tasks. Sprint goals should focus on delivering specific data products or insights rather than just completing tasks. During execution, data teams should track progress through burn-down charts and daily standups that highlight blockers like missing data sources or infrastructure issues. Scope changes may be necessary when initial assumptions about data prove incorrect - teams should establish clear protocols for adjusting sprint commitments when data realities emerge. JIRA's sprint management features help visualize work distribution, monitor completion rates, and identify risks early. Successful sprint execution for data teams balances flexibility to adapt to data discoveries with discipline to deliver committed results.</li>
+      </ul>
+    </section>
+
+    <section id="reporting-dashboards">
+      <h3>5. Reporting & Dashboards</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="reporting-dashboards">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create insightful reports and dashboards:</p>
+      <ul>
+        <li>JIRA's built-in reporting capabilities</li>
+        <li>Creating custom dashboards for data projects</li>
+        <li>Key metrics for data team performance</li>
+        <li>Sharing reports with stakeholders</li>
+        <li>JIRA offers powerful reporting tools that data teams can leverage to track and communicate their progress. Built-in reports like velocity charts, sprint reports, and control charts help teams analyze their performance over time. For data-specific tracking, custom dashboards can display metrics like data pipeline throughput, model training completion rates, or data quality issue resolution times. Key metrics for data teams might include "Time to Insight" (from request to delivered analysis), "Data Refresh Frequency", or "ETL Job Success Rates". Gadgets can be arranged to show real-time status of critical data processes alongside project management metrics. Dashboards should be tailored to different audiences - technical team views might show detailed workflow metrics, while executive views focus on high-level delivery timelines. Reports can be scheduled for automatic distribution to stakeholders, ensuring transparency about data team activities and achievements. Effective reporting turns JIRA from a task tracker into a strategic tool for data operations management.</li>
+      </ul>
+    </section>
+
+    <section id="issue-types">
+      <h3>6. Issue Types & Workflows</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="issue-types">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Customize issue types and workflows for data work:</p>
+      <ul>
+        <li>Standard vs custom issue types</li>
+        <li>Designing workflows for data processes</li>
+        <li>Statuses and transitions for data tasks</li>
+        <li>Automation rules for common actions</li>
+        <li>Data teams often benefit from customized issue types and workflows that reflect their specific processes. Beyond standard types like Story and Task, teams might create "Data Request", "Pipeline Job", or "Model Training" issue types. Workflows can model data-specific processes with statuses like "Data Acquired", "Quality Checked", "Transformed", and "Validated". Transition conditions can enforce data governance rules, like requiring approval before production data access. Automation rules save time on repetitive actions - for example, automatically assigning ETL jobs to the right team member or triggering notifications when data validation fails. Custom fields can track data-specific metadata like dataset names, refresh schedules, or quality scores. Well-designed workflows prevent miscommunication about task status and ensure important steps aren't skipped in data processing pipelines. JIRA's flexibility allows data teams to create workflows that match their actual working methods rather than forcing artificial processes.</li>
+      </ul>
+    </section>
+
+    <section id="customization-data">
+      <h3>7. Customization for Data Projects</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="customization-data">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Tailor JIRA specifically for data team needs:</p>
+      <ul>
+        <li>Custom fields for data metadata</li>
+        <li>Screen designs for data tasks</li>
+        <li>Permission schemes for sensitive data</li>
+        <li>Integration with data tools and platforms</li>
+        <li>Advanced customization helps data teams get maximum value from JIRA. Custom fields can track data-specific attributes like dataset versions, storage locations, or privacy classifications. Screen designs can be optimized to show relevant information for different data tasks - a data cleaning ticket might highlight quality metrics, while a model training ticket shows hyperparameters. Permission schemes should reflect data governance policies, restricting access to sensitive data projects. Integrations extend JIRA's capabilities - connections to GitHub/Bitbucket track code changes, links to data catalogs provide context, and hooks to pipeline tools like Airflow enable automated status updates. Data teams might create post functions that automatically document lineage when issues move to "Done" or validators that enforce compliance checks. These customizations transform JIRA from a generic tracker into a purpose-built platform for data team productivity, ensuring the tool adapts to the team's needs rather than forcing workflow compromises.</li>
+      </ul>
+    </section>
+
+    <button id="jira-certificate-btn" class="certificate-btn" onclick="goToCertificate('JIRA for Data Teams')">Get JIRA Certificate</button>
+    <div class="course-complete-note" id="jira-complete-note">✅ JIRA Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Trello for Workflow Tracking Course -->
+  <div class="course" id="trello-course">
+    <h2>Trello for Workflow Tracking</h2>
+    <p class="progress-info" id="trello-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="trello-progress-message"></p>
+
+    <section id="trello-basics">
+      <h3>1. Trello Basics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="trello" data-key="trello-basics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Get started with Trello's core features:</p>
+      <ul>
+        <li>Trello's interface and navigation</li>
+        <li>Key concepts: boards, lists, cards</li>
+        <li>Creating your first board</li>
+        <li>Basic card operations</li>
+        <li>Trello is a visual collaboration tool that organizes projects into boards, lists, and cards. Its simple, intuitive interface makes it ideal for tracking workflows without complex setup. Each board represents a project or process, containing lists that typically represent workflow stages (like "To Do", "In Progress", "Done"). Cards are individual tasks that move across lists as work progresses. Trello's strength lies in its flexibility - teams can adapt it to countless workflows from simple task tracking to complex project management. The platform offers real-time updates, mobile access, and basic automation. For new users, the clean interface reduces learning curve while still providing powerful features through labels, due dates, attachments, and checklists. Trello's visual approach provides at-a-glance project status, making it particularly effective for distributed teams needing clear visibility into who's doing what. Its simplicity encourages adoption across technical and non-technical team members alike.</li>
+      </ul>
+    </section>
+
+    <section id="board-structures">
+      <h3>2. Board & Card Structures</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="trello" data-key="board-structures">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Design effective board structures for workflows:</p>
+      <ul>
+        <li>Workflow mapping to lists</li>
+        <li>Card templates for recurring tasks</li>
+        <li>Organizing cards with labels and categories</li>
+        <li>Best practices for board organization</li>
+        <li>Effective board design mirrors your actual workflow. Common list structures follow process stages ("Backlog", "This Week", "In Progress", "Review", "Done") or priority levels ("Critical", "High", "Medium", "Low"). Cards should represent discrete, actionable items with clear completion criteria. Templates standardize recurring tasks - a content team might have cards pre-filled with checklist items for writing, editing, and publishing. Color-coded labels visually categorize work by type (bug, feature, research), department, or priority. For complex workflows, teams might use multiple boards connected through integrations - one for high-level planning and others for specialized workstreams. Best practices include limiting list count to 5-7 for readability, establishing naming conventions, and archiving completed cards regularly. Well-structured boards become living representations of team processes that new members can quickly understand and navigate.</li>
+      </ul>
+    </section>
+
+    <section id="checklists-labels">
+      <h3>3. Checklists and Labels</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="trello" data-key="checklists-labels">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Enhance cards with checklists and labels:</p>
+      <ul>
+        <li>Creating and managing checklists</li>
+        <li>Label systems for categorization</li>
+        <li>Using labels for prioritization</li>
+        <li>Filtering and searching with labels</li>
+        <li>Checklists break complex cards into manageable steps, providing progress tracking within individual tasks. For example, a "Publish Blog Post" card might have checklists for writing, editing, image creation, and SEO optimization. Labels add visual organization - color-coding by project phase (planning, execution, review), team member, or priority level. Consistent label systems help teams quickly identify work types at a glance. Teams should establish label conventions early (e.g., red=urgent, blue=backend, green=frontend) and document them in the board description. Advanced users can filter views by label to focus on specific work types or create custom reports. Combined with due dates, checklists and labels transform simple cards into powerful workflow management tools that maintain clarity even as project complexity grows.</li>
+      </ul>
+    </section>
+
+    <section id="butler-automation">
+      <h3>4. Automation with Butler</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="trello" data-key="butler-automation">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Automate repetitive tasks with Butler:</p>
+      <ul>
+        <li>Introduction to Trello's Butler</li>
+        <li>Creating rule-based triggers</li>
+        <li>Building custom buttons</li>
+        <li>Scheduled commands</li>
+        <li>Butler is Trello's built-in automation tool that eliminates repetitive tasks through rules, buttons, and scheduled commands. Rules automatically perform actions when triggers occur - like moving cards to "Done" when all checklists are complete, or adding a label when cards pass due dates. Custom buttons consolidate multi-step actions - a "Start Working" button might assign the card, move it to "In Progress", and set a due date. Scheduled commands perform actions at set times, like weekly reminders to update status reports. For workflow tracking, automation ensures consistency - cards never get stuck in the wrong list, important tasks get flagged appropriately, and handoffs between team members happen smoothly. Teams should start with simple automations for their most repetitive tasks, then expand as they identify new opportunities. Butler's natural language interface makes automation accessible without coding knowledge, though advanced users can create complex workflows with conditional logic.</li>
+      </ul>
+    </section>
+
+    <section id="team-collaboration">
+      <h3>5. Team Collaboration</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="trello" data-key="team-collaboration">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Enhance team collaboration in Trello:</p>
+      <ul>
+        <li>Adding and managing team members</li>
+        <li>Card assignments and mentions</li>
+        <li>Commenting and feedback</li>
+        <li>Notification settings</li>
+        <li>Trello shines as a collaboration hub when teams use its communication features effectively. Adding members to boards gives everyone visibility into work status and responsibilities. Assigning cards to individuals clarifies ownership while @mentions in comments direct attention to specific team members when input is needed. Comments should be action-oriented - questions, decisions, or updates that move work forward rather than general discussion. Teams can reduce notification overload by customizing settings - perhaps only receiving alerts for @mentions or cards they're assigned to. For distributed teams, Trello's real-time updates create a shared workspace that keeps everyone aligned. Best practices include establishing norms for card assignments (one primary owner), comment etiquette, and update frequency. Regular board reviews during team meetings ensure Trello remains the single source of truth for project status rather than fracturing into separate email threads or chat conversations.</li>
+      </ul>
+    </section>
+
+    <section id="power-ups">
+      <h3>6. Power-Ups and Extensions</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="trello" data-key="power-ups">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Extend Trello with Power-Ups:</p>
+      <ul>
+        <li>Overview of available Power-Ups</li>
+        <li>Calendar and timeline views</li>
+        <li>Integration with other tools</li>
+        <li>Custom fields for advanced tracking</li>
+        <li>Power-Ups extend Trello's capabilities beyond basic task management. The Calendar Power-Up visualizes due dates for better scheduling, while Timeline provides Gantt-like views of project schedules. Integration Power-Ups connect Trello with tools like Slack (for notifications), Google Drive (for document linking), or GitHub (for code tracking). Custom Fields add structured data to cards - numeric fields for story points, dropdowns for status categories, or date fields for multiple milestones. For workflow tracking, Power-Ups like Card Repeater automate recurring task creation, and Voting gathers team input on priorities. Teams should start with 1-2 essential Power-Ups that address specific workflow gaps, then gradually add more as needs emerge. Too many Power-Ups can clutter the interface, so periodic reviews ensure each one continues providing value. The right Power-Up mix transforms Trello from a simple board to a customized workflow engine.</li>
+      </ul>
+    </section>
+
+    <section id="best-practices">
+      <h3>7. Best Practices for Projects</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="trello" data-key="best-practices">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement Trello best practices:</p>
+      <ul>
+        <li>Board maintenance and hygiene</li>
+        <li>Workflow optimization techniques</li>
+        <li>Scaling Trello for large projects</li>
+        <li>Team adoption strategies</li>
+        <li>Maintaining effective Trello workflows requires ongoing attention. Regular board maintenance includes archiving old cards, updating templates, and pruning unused labels. Workflow optimization might involve analyzing bottlenecks (cards stuck in certain lists) and adjusting list structures accordingly. For large projects, teams can use card links to connect related work across boards or create "master" boards that aggregate multiple workflows. Successful adoption strategies include onboarding sessions for new members, documented workflow guides, and designated "Trello champions" who model best practices. Teams should periodically review their Trello usage to identify what's working and what needs adjustment - perhaps through a retrospective card where members suggest improvements. The most effective Trello implementations evolve with the team's needs rather than remaining static, ensuring the tool continues to support rather than constrain work processes as projects grow in complexity.</li>
+      </ul>
+    </section>
+
+    <button id="trello-certificate-btn" class="certificate-btn" onclick="goToCertificate('Trello for Workflow Tracking')">Get Trello Certificate</button>
+    <div class="course-complete-note" id="trello-complete-note">✅ Trello Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Project Reporting Techniques Course -->
+  <div class="course" id="reporting-course">
+    <h2>Project Reporting Techniques</h2>
+    <p class="progress-info" id="reporting-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="reporting-progress-message"></p>
+
+    <section id="reporting-importance">
+      <h3>1. Importance of Reporting</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="reporting" data-key="reporting-importance">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand why project reporting matters:</p>
+      <ul>
+        <li>Role of reporting in project success</li>
+        <li>Types of project reports</li>
+        <li>Audience analysis for reports</li>
+        <li>Reporting frequency and timing</li>
+        <li>Effective project reporting serves as the communication bridge between project teams and stakeholders, ensuring alignment and informed decision-making. High-quality reports provide visibility into progress, surface risks early, and demonstrate accountability. Different report types serve distinct purposes - status reports track progress, risk reports highlight potential issues, and financial reports monitor budgets. Successful reporting begins with understanding each audience's needs: executives want high-level summaries, team leads need operational details, and clients focus on deliverables and value. Reporting frequency should match project pace - agile projects might report weekly, while longer initiatives could use monthly cycles. Critical to all reporting is focusing on insights rather than just data, telling the project's story in ways that drive appropriate actions. Well-designed reporting systems prevent surprises, build trust with stakeholders, and create organizational memory of project decisions and outcomes.</li>
+      </ul>
+    </section>
+
+    <section id="kpis-metrics">
+      <h3>2. KPIs and Metrics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="reporting" data-key="kpis-metrics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Identify and track key project metrics:</p>
+      <ul>
+        <li>Selecting meaningful KPIs</li>
+        <li>Quantitative vs qualitative metrics</li>
+        <li>Baseline establishment</li>
+        <li>Interpreting metric trends</li>
+        <li>Key Performance Indicators (KPIs) transform raw project data into actionable insights. Effective KPIs are SMART (Specific, Measurable, Achievable, Relevant, Time-bound) and aligned with project objectives. Common project metrics include schedule variance (planned vs actual timeline), budget utilization, milestone completion rates, and quality metrics like defect rates. Qualitative measures like stakeholder satisfaction surveys provide context to quantitative data. Establishing baselines early allows meaningful progress measurement - for example, comparing current velocity to historical averages. When interpreting metrics, look for trends rather than single data points and investigate significant deviations. Leading indicators (risk exposure, resource utilization) predict future performance while lagging indicators (deliverables accepted) confirm past results. The best metric sets balance comprehensive coverage with practicality, focusing on the vital few that truly indicate project health rather than overwhelming with the trivial many.</li>
+      </ul>
+    </section>
+
+    <section id="creating-dashboards">
+      <h3>3. Creating Dashboards</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="reporting" data-key="creating-dashboards">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Design effective project dashboards:</p>
+      <ul>
+        <li>Dashboard design principles</li>
+        <li>Data visualization techniques</li>
+        <li>Tool selection for dashboards</li>
+        <li>Interactive vs static reports</li>
+        <li>Effective project dashboards present critical information at a glance using visual design principles. The best dashboards follow the "5-second rule" - viewers should understand key messages within five seconds. Key elements include project health indicators (often traffic light coding), milestone timelines, budget burn-down charts, and risk heat maps. Data visualization should match the data type - timelines for schedules, pie charts for budget allocation, bar charts for progress comparisons. Color should convey meaning consistently (red for risks, green for on-track items). Tool selection depends on needs - from simple Excel dashboards to specialized tools like Power BI or Tableau. Interactive dashboards allow drilling into details while static PDFs suit formal reporting. Regardless of format, dashboards should tell a clear story, highlight areas needing attention, and enable quick decision-making without overwhelming with unnecessary detail.</li>
+      </ul>
+    </section>
+
+    <section id="visualizing-progress">
+      <h3>4. Visualizing Project Progress</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="reporting" data-key="visualizing-progress">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Communicate progress visually:</p>
+      <ul>
+        <li>Gantt charts and timelines</li>
+        <li>Burndown/burnup charts</li>
+        <li>Progress heatmaps</li>
+        <li>Infographic-style reports</li>
+        <li>Visual progress reporting enhances understanding and engagement. Gantt charts remain the standard for showing project schedules with task dependencies and current status. Burndown charts track work remaining against time, ideal for agile projects, while burnup charts show work completed against total scope. Heatmaps can highlight risk concentration areas or resource allocation across project components. For stakeholder communications, infographic-style reports combine icons, progress meters, and minimal text to convey key messages quickly. When creating visual reports, maintain consistency in color schemes and design elements across reports, use annotations to explain unusual patterns, and ensure all visuals include clear titles and legends. The most effective visuals tell the project's story intuitively, allowing viewers to grasp status, identify issues, and understand trends without poring through pages of text.</li>
+      </ul>
+    </section>
+
+    <section id="reporting-tools">
+      <h3>5. Tools for Reporting</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="reporting" data-key="reporting-tools">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Leverage technology for effective reporting:</p>
+      <ul>
+        <li>Project management software reporting</li>
+        <li>Business intelligence tools</li>
+        <li>Automated reporting solutions</li>
+        <li>Integrating data sources</li>
+        <li>Modern reporting tools reduce manual effort while increasing insights. Project management tools like JIRA, Asana, or Microsoft Project offer built-in reports for schedules, resource allocation, and task completion. Business intelligence platforms like Power BI or Tableau enable advanced visualizations and data exploration. Automated reporting solutions can generate regular status reports by pulling data from multiple systems, saving hours of manual compilation. For comprehensive reporting, integrate data from time tracking, financial systems, and quality management tools to present a complete project picture. When selecting tools, consider the team's technical skills, data security requirements, and the need for real-time vs. periodic updates. The ideal toolset balances powerful analytics with usability, allowing project teams to focus on interpreting results rather than wrestling with software. Regardless of tools used, maintain human oversight to ensure reports provide meaningful context rather than just raw data.</li>
+      </ul>
+    </section>
+
+    <section id="stakeholder-communication">
+      <h3>6. Stakeholder Communication</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="reporting" data-key="stakeholder-communication">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Tailor reports for different stakeholders:</p>
+      <ul>
+        <li>Stakeholder analysis techniques</li>
+        <li>Customizing reports by audience</li>
+        <li>Presentation skills for reports</li>
+        <li>Handling difficult questions</li>
+        <li>Effective stakeholder communication requires understanding each group's interests and information needs. A stakeholder analysis matrix identifies who needs what information, at what frequency, and in what format. Executives typically want high-level summaries focusing on business outcomes, risks, and strategic alignment. Team leads need operational details about task progress and resource needs. Clients often care most about deliverables, timelines, and value realization. When presenting reports, focus on the story behind the data, anticipate questions, and be prepared to drill into details as needed. For difficult questions, maintain transparency while providing context - explain what's being done about issues rather than just highlighting problems. Regular stakeholder feedback ensures reports remain relevant and valuable, adjusting content and format as project phases or stakeholder needs evolve.</li>
+      </ul>
+    </section>
+
+    <section id="custom-reports">
+      <h3>7. Custom Reports & Templates</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="reporting" data-key="custom-reports">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Develop tailored reporting solutions:</p>
+      <ul>
+        <li>Designing report templates</li>
+        <li>Standardizing reporting processes</li>
+        <li>Creating executive summaries</li>
+        <li>Archiving and version control</li>
+        <li>Custom reports and templates bring consistency and efficiency to project communications. Well-designed templates include standard sections (progress summary, key metrics, risks/issues, upcoming milestones) with predefined formatting for quick completion. Standardizing processes ensures all projects follow similar reporting structures, making it easier for stakeholders to find information across multiple initiatives. Executive summaries should distill complex projects into one-page overviews with visual indicators of status. For recurring reports, maintain version control with clear dating and change logs. Archive historical reports systematically to support lessons learned activities and project audits. The most effective templates balance structure with flexibility, allowing customization for project uniqueness while maintaining organizational reporting standards. Regularly review and update templates to incorporate improvements and changing stakeholder needs.</li>
+      </ul>
+    </section>
+
+    <button id="reporting-certificate-btn" class="certificate-btn" onclick="goToCertificate('Project Reporting Techniques')">Get Reporting Certificate</button>
+    <div class="course-complete-note" id="reporting-complete-note">✅ Reporting Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'professional-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('jira');
+      updateProgress('trello');
+      updateProgress('reporting');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

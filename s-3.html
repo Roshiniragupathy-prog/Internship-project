@@ -1,0 +1,558 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Development Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Professional Development Courses</h1>
+
+  <!-- Git & GitHub Essentials Course -->
+  <div class="course" id="git-course">
+    <h2>Git & GitHub Essentials</h2>
+    <p class="progress-info" id="git-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="git-progress-message"></p>
+
+    <section id="git-intro">
+      <h3>1. Introduction to Git</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="git" data-key="git-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the fundamentals of version control with Git:</p>
+      <ul>
+        <li>What is version control and why it's important</li>
+        <li>History and purpose of Git</li>
+        <li>Git's distributed architecture</li>
+        <li>Basic Git workflow concepts</li>
+        <li>Git is a distributed version control system that tracks changes in source code during software development. It allows multiple developers to work together on non-linear development projects. Unlike centralized version control systems, every Git directory on every computer is a full-fledged repository with complete history and full version-tracking capabilities. Git was created by Linus Torvalds in 2005 for Linux kernel development. Its key features include speed, data integrity, and support for distributed workflows. Git enables developers to create branches to isolate development work without affecting other branches, then merge them when ready. This makes it ideal for both small and large projects, allowing teams to collaborate effectively while maintaining a complete history of all changes.</li>
+      </ul>
+    </section>
+
+    <section id="git-basics">
+      <h3>2. Git Basics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="git" data-key="git-basics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn essential Git commands and operations:</p>
+      <ul>
+        <li>Initializing a repository (git init)</li>
+        <li>Tracking changes (git add, git commit)</li>
+        <li>Checking status and history (git status, git log)</li>
+        <li>Viewing changes (git diff)</li>
+        <li>The basic Git workflow involves working in your working directory, staging changes with git add, and committing them to your local repository with git commit. Git status shows which files are in which state (untracked, modified, staged). Git log displays the commit history, while git diff shows changes between commits, branches, or your working directory and index. Understanding these fundamentals is crucial before moving to more advanced concepts. Commits in Git are snapshots of your entire repository at a point in time, not just diffs from previous versions. Each commit has a unique SHA-1 hash that identifies it. Git's staging area (index) allows you to craft commits precisely by selecting which changes to include, making it different from many other version control systems.</li>
+      </ul>
+    </section>
+
+    <section id="git-branching">
+      <h3>3. Git Branching</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="git" data-key="git-branching">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Master Git's powerful branching model:</p>
+      <ul>
+        <li>Creating and switching branches (git branch, git checkout)</li>
+        <li>Branching strategies and workflows</li>
+        <li>Merging branches (git merge)</li>
+        <li>Resolving merge conflicts</li>
+        <li>Branching is one of Git's most powerful features, allowing developers to diverge from the main line of development and work independently. Branches are lightweight and easy to create, making them ideal for trying new ideas, fixing bugs, or developing features in isolation. Common branching strategies include feature branches (for new features), release branches (for preparing releases), and hotfix branches (for critical fixes). Git merge combines changes from different branches, while git rebase can create a linear history by moving commits to a new base. Merge conflicts occur when Git can't automatically resolve differences between branches, requiring manual intervention. Understanding branching is essential for collaborative development and maintaining a clean project history.</li>
+      </ul>
+    </section>
+
+    <section id="git-merging">
+      <h3>4. Merging and Conflicts</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="git" data-key="git-merging">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn to combine work and resolve differences:</p>
+      <ul>
+        <li>Fast-forward vs three-way merges</li>
+        <li>Merge strategies and options</li>
+        <li>Identifying and resolving conflicts</li>
+        <li>Best practices for merging</li>
+        <li>Merging combines changes from different branches, with Git automatically performing merges when possible. Fast-forward merges occur when there's a linear path from the current branch tip to the target branch. Three-way merges use a common ancestor commit to combine changes. Conflicts happen when changes overlap in ways Git can't automatically resolve, requiring manual editing of conflicted files. Tools like git mergetool can help visualize and resolve conflicts. Best practices include keeping branches short-lived, merging often to reduce conflicts, and testing after merging. Understanding merging is crucial for collaborative workflows, especially in team environments where multiple developers work on different features simultaneously. Proper merging techniques maintain project history clarity and reduce integration problems.</li>
+      </ul>
+    </section>
+
+    <section id="github-intro">
+      <h3>5. Intro to GitHub</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="git" data-key="github-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore the popular Git hosting platform:</p>
+      <ul>
+        <li>GitHub overview and features</li>
+        <li>Creating and cloning repositories</li>
+        <li>Remote repository concepts (git remote, git push, git pull)</li>
+        <li>GitHub workflow basics</li>
+        <li>GitHub is a web-based hosting service for Git repositories that adds collaboration features on top of Git. It provides a centralized place to share code, collaborate with others, and contribute to open-source projects. Key features include pull requests (for proposing and reviewing changes), issues (for tracking bugs and enhancements), and project boards (for organizing work). GitHub repositories can be public or private, with various access controls. The platform also includes continuous integration tools, wikis, and static site hosting. Understanding GitHub is essential for modern software development, as it's become the de facto standard for hosting and sharing code. Many organizations use GitHub for both open-source and private projects, making it a valuable skill for developers.</li>
+      </ul>
+    </section>
+
+    <section id="github-collab">
+      <h3>6. Collaboration on GitHub</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="git" data-key="github-collab">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Work effectively with teams on GitHub:</p>
+      <ul>
+        <li>Forking and pull requests</li>
+        <li>Code reviews and discussions</li>
+        <li>Branch protection and permissions</li>
+        <li>Managing issues and projects</li>
+        <li>GitHub provides powerful tools for collaborative development. Forking creates a personal copy of someone else's project where you can make changes without affecting the original. Pull requests propose changes from your fork or branch to be merged into another branch, facilitating code review and discussion. GitHub's code review features include inline comments, suggested changes, and approval workflows. Branch protection rules can enforce requirements like passing tests or approvals before merging. Issues track bugs, enhancements, and tasks, while Projects organize work into boards similar to Kanban. These collaboration features make GitHub more than just code hosting - it's a complete platform for managing software development workflows, especially for distributed teams.</li>
+      </ul>
+    </section>
+
+    <section id="git-best">
+      <h3>7. Git Best Practices</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="git" data-key="git-best">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Follow professional Git workflows:</p>
+      <ul>
+        <li>Commit message conventions</li>
+        <li>Branch naming strategies</li>
+        <li>.gitignore patterns</li>
+        <li>Workflow optimizations</li>
+        <li>Adopting Git best practices improves collaboration and maintainability. Good commit messages are concise but descriptive, often following conventions like starting with a verb in imperative mood. Branch names should be meaningful and consistent (e.g., feature/user-auth, bugfix/login-error). The .gitignore file prevents tracking unwanted files (build outputs, editor files, sensitive data). Other best practices include making small, focused commits; rebasing instead of merging to maintain clean history when appropriate; and regularly fetching/pulling to stay up-to-date. Git hooks can automate checks and processes. Following these practices makes repository history more useful for debugging, code reviews, and understanding project evolution. They're especially important in team environments where many developers contribute to the same codebase.</li>
+      </ul>
+    </section>
+
+    <button id="git-certificate-btn" class="certificate-btn" onclick="goToCertificate('Git & GitHub Essentials')">Get Git Certificate</button>
+    <div class="course-complete-note" id="git-complete-note">✅ Git Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Intro to CI/CD Course -->
+  <div class="course" id="ci-cd-course">
+    <h2>Intro to CI/CD</h2>
+    <p class="progress-info" id="ci-cd-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="ci-cd-progress-message"></p>
+
+    <section id="ci-cd-fundamentals">
+      <h3>1. CI/CD Fundamentals</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ci-cd" data-key="ci-cd-fundamentals">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the core concepts of CI/CD:</p>
+      <ul>
+        <li>What is Continuous Integration and Continuous Delivery</li>
+        <li>Benefits of CI/CD pipelines</li>
+        <li>Evolution of deployment practices</li>
+        <li>CI/CD in DevOps culture</li>
+        <li>CI/CD represents a set of practices that enable teams to deliver code changes more frequently and reliably. Continuous Integration (CI) involves automatically building and testing code every time a change is committed to version control. Continuous Delivery (CD) extends this by automatically preparing code changes for release to production. These practices emerged to solve problems with manual, infrequent deployments that were error-prone and stressful. CI/CD provides benefits like faster feedback, reduced integration problems, lower risk releases, and more time for innovation. In DevOps culture, CI/CD bridges the gap between development and operations by automating the path to production. Modern CI/CD pipelines can deploy hundreds or thousands of times per day with high confidence, enabling organizations to respond quickly to market changes while maintaining system stability.</li>
+      </ul>
+    </section>
+
+    <section id="continuous-integration">
+      <h3>2. Continuous Integration</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ci-cd" data-key="continuous-integration">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement effective CI practices:</p>
+      <ul>
+        <li>Automated build processes</li>
+        <li>Testing strategies in CI</li>
+        <li>CI server configuration</li>
+        <li>Monitoring build health</li>
+        <li>Continuous Integration requires developers to integrate code into a shared repository frequently (at least daily), where automated builds and tests verify each change. A robust CI process includes compiling code, running unit tests, performing static analysis, and creating deployable artifacts. The CI server (like Jenkins, GitHub Actions, or CircleCI) monitors the repository and triggers these processes on changes. Tests should run quickly to provide fast feedback - slow tests might run in parallel or in a separate pipeline. Maintaining build health is critical - broken builds should be fixed immediately. CI reduces integration problems by catching issues early when they're easier to fix. Effective CI requires cultural changes like shared responsibility for build health and prioritizing fixing broken builds over new development. It forms the foundation for more advanced practices like Continuous Delivery.</li>
+      </ul>
+    </section>
+
+    <section id="continuous-delivery">
+      <h3>3. Continuous Delivery</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ci-cd" data-key="continuous-delivery">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Extend CI to automated deployments:</p>
+      <ul>
+        <li>Deployment pipelines concepts</li>
+        <li>Environment management</li>
+        <li>Automated deployment strategies</li>
+        <li>Release coordination</li>
+        <li>Continuous Delivery ensures code is always in a deployable state by automatically deploying to staging or production-like environments after passing CI. Deployment pipelines model the path to production with stages like build, test, deploy to staging, and deploy to production. Each stage provides increasing confidence through more comprehensive testing. Environment management ensures consistency across development, testing, and production. Deployment strategies like blue-green or canary releases reduce risk by gradually exposing changes to users. Feature flags allow deploying code without immediately exposing functionality. Release coordination involves business decisions about when to make features available, separate from the technical deployment. CD reduces the stress and risk of deployments while enabling faster delivery of value to users. It requires thorough automation and testing to maintain confidence in the release process.</li>
+      </ul>
+    </section>
+
+    <section id="deployment-strategies">
+      <h3>4. Deployment Strategies</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ci-cd" data-key="deployment-strategies">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn various approaches to releasing software:</p>
+      <ul>
+        <li>Blue-green deployments</li>
+        <li>Canary releases</li>
+        <li>Rolling updates</li>
+        <li>Feature flags and toggles</li>
+        <li>Different deployment strategies offer varying tradeoffs between risk, downtime, and complexity. Blue-green deployments maintain two identical production environments (blue and green), routing traffic to the inactive one during deployment, then switching all traffic at once. This allows instant rollback by switching back. Canary releases gradually roll out changes to a small percentage of users first, expanding if monitoring shows no issues. Rolling updates incrementally replace old instances with new ones, maintaining availability during deployment. Feature flags allow deploying code without activating features, enabling testing in production or quick rollback by toggling. Choosing the right strategy depends on factors like application architecture, risk tolerance, and infrastructure capabilities. These strategies make deployments safer and more predictable, enabling continuous delivery at scale.</li>
+      </ul>
+    </section>
+
+    <section id="ci-cd-tools">
+      <h3>5. CI/CD Tools</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ci-cd" data-key="ci-cd-tools">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore popular CI/CD platforms and utilities:</p>
+      <ul>
+        <li>Jenkins and pipelines</li>
+        <li>Cloud-native tools (GitHub Actions, GitLab CI)</li>
+        <li>Container-based CI/CD</li>
+        <li>Infrastructure as Code integration</li>
+        <li>The CI/CD ecosystem offers diverse tools for different needs. Jenkins is a widely-used, extensible open-source automation server with powerful pipeline capabilities. Cloud-native options like GitHub Actions, GitLab CI/CD, and Bitbucket Pipelines integrate tightly with their platforms. SaaS solutions like CircleCI and Travis CI provide managed services. Container-based tools leverage Docker for consistent environments. Infrastructure as Code tools like Terraform and Ansible integrate with CI/CD to provision and configure environments. Choosing tools depends on factors like existing infrastructure, team skills, project requirements, and budget. Modern CI/CD tools support declarative pipeline definitions, parallel execution, and rich ecosystems of plugins/extensions. They increasingly incorporate features for security scanning, performance testing, and compliance checks as part of the pipeline.</li>
+      </ul>
+    </section>
+
+    <section id="monitoring-pipelines">
+      <h3>6. Monitoring Pipelines</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ci-cd" data-key="monitoring-pipelines">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Track and optimize your CI/CD processes:</p>
+      <ul>
+        <li>Pipeline metrics and analytics</li>
+        <li>Alerting and notifications</li>
+        <li>Failure analysis and debugging</li>
+        <li>Performance optimization</li>
+        <li>Effective CI/CD requires monitoring pipeline health and performance. Key metrics include build success/failure rates, duration, test coverage, and deployment frequency. Dashboards visualize trends like lead time (from commit to production) and mean time to recovery (from failure to fix). Alerting notifies teams of broken builds or failed deployments. Failure analysis examines root causes of pipeline failures to prevent recurrence. Performance optimization might involve parallelizing tests, caching dependencies, or optimizing build steps. Monitoring also tracks production health post-deployment to validate releases. Good pipeline monitoring provides visibility into the software delivery process, identifies bottlenecks, and ensures rapid response to issues. It's essential for maintaining confidence in the CI/CD system as the foundation for rapid, reliable software delivery.</li>
+      </ul>
+    </section>
+
+    <section id="ci-cd-example">
+      <h3>7. Real-World CI/CD Example</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ci-cd" data-key="ci-cd-example">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Walk through a complete CI/CD implementation:</p>
+      <ul>
+        <li>End-to-end pipeline design</li>
+        <li>Integration with version control</li>
+        <li>Automated testing strategy</li>
+        <li>Production deployment workflow</li>
+        <li>A complete CI/CD pipeline example might start with code committed to a feature branch triggering a build and unit tests. After merging to main, additional stages run integration tests, security scans, and deployment to a staging environment. Manual approval might gate production deployment, followed by automated smoke tests and monitoring verification. The pipeline would include rollback procedures if issues are detected. Real-world considerations include secrets management, artifact storage, test data handling, and parallel execution. The example demonstrates how all CI/CD concepts integrate into a cohesive workflow that balances speed and safety. Such implementations typically evolve over time, starting simple and adding complexity as needed. The key is maintaining fast feedback cycles while ensuring high confidence in releases.</li>
+      </ul>
+    </section>
+
+    <button id="ci-cd-certificate-btn" class="certificate-btn" onclick="goToCertificate('Intro to CI/CD')">Get CI/CD Certificate</button>
+    <div class="course-complete-note" id="ci-cd-complete-note">✅ CI/CD Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Linux for DevOps Course -->
+  <div class="course" id="linux-course">
+    <h2>Linux for DevOps</h2>
+    <p class="progress-info" id="linux-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="linux-progress-message"></p>
+
+    <section id="linux-basics">
+      <h3>1. Linux Basics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="linux" data-key="linux-basics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Master fundamental Linux concepts:</p>
+      <ul>
+        <li>Linux architecture and distributions</li>
+        <li>Command line interface basics</li>
+        <li>Essential commands (ls, cd, pwd, etc.)</li>
+        <li>Getting help (man pages, --help)</li>
+        <li>Linux is an open-source Unix-like operating system that powers most servers, cloud infrastructure, and DevOps tools. Understanding its architecture - kernel, shell, filesystem hierarchy, and user space - is foundational. Popular distributions for DevOps include Ubuntu, CentOS, and Red Hat Enterprise Linux. The command line interface (CLI) is the primary way to interact with Linux servers. Basic navigation commands like ls (list files), cd (change directory), and pwd (print working directory) are essential. Man pages (manual) provide detailed documentation for commands, while --help often gives quick summaries. Linux's philosophy of small, composable tools that do one thing well makes it powerful for automation and scripting. Mastering these basics prepares you for more advanced Linux administration tasks critical in DevOps environments.</li>
+      </ul>
+    </section>
+
+    <section id="linux-filesystem">
+      <h3>2. File System & Directories</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="linux" data-key="linux-filesystem">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Navigate and manage Linux filesystems:</p>
+      <ul>
+        <li>Filesystem hierarchy standard</li>
+        <li>File manipulation commands (cp, mv, rm)</li>
+        <li>Viewing and editing files (cat, less, vim)</li>
+        <li>Finding files (find, locate)</li>
+        <li>Linux organizes files in a hierarchical directory structure starting from root (/). Key directories include /bin (essential binaries), /etc (configuration files), /var (variable data), and /home (user directories). Commands like cp (copy), mv (move/rename), and rm (remove) manage files. Viewing file contents can be done with cat (concatenate), less (page viewer), or editors like vim. The find command searches for files by various criteria, while locate uses a database for faster searches. Understanding permissions, links (symbolic and hard), and special file types (devices, sockets) is also important. These skills are essential for managing servers, configuring applications, and troubleshooting issues in DevOps environments where GUI access is often unavailable.</li>
+      </ul>
+    </section>
+
+    <section id="linux-permissions">
+      <h3>3. Permissions & Ownership</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="linux" data-key="linux-permissions">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Control access to system resources:</p>
+      <ul>
+        <li>User and group management</li>
+        <li>File permissions (chmod, chown)</li>
+        <li>Special permissions (SUID, SGID, sticky bit)</li>
+        <li>Access Control Lists (ACLs)</li>
+        <li>Linux's multi-user design requires robust permission systems. Users and groups are managed with commands like useradd, usermod, and groupadd. File permissions consist of read (r), write (w), and execute (x) bits for owner, group, and others, viewable with ls -l and modifiable with chmod. Ownership is changed with chown/chgrp. Special permissions include SUID (run as owner), SGID (run as group or inherit directory group), and sticky bit (restrict file deletion in directories). ACLs provide finer-grained control beyond standard permissions. Understanding these concepts is crucial for securing systems and ensuring proper access to resources. In DevOps, proper permission management prevents security issues while allowing necessary access for automation tools and team members.</li>
+      </ul>
+    </section>
+
+    <section id="linux-packages">
+      <h3>4. Package Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="linux" data-key="linux-packages">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage software installation and updates:</p>
+      <ul>
+        <li>Package managers (apt, yum, dnf)</li>
+        <li>Repository concepts</li>
+        <li>Installing and removing software</li>
+        <li>Dependency management</li>
+        <li>Linux distributions provide package managers to handle software installation and updates. Debian-based systems (Ubuntu) use apt, while Red Hat-based systems (CentOS) use yum or dnf. Common operations include updating package lists (apt update), installing packages (apt install), and removing software (apt remove). Repositories contain collections of packages maintained by distribution vendors or third parties. Package managers automatically handle dependencies - other required software. Understanding package management is essential for setting up servers, maintaining security updates, and troubleshooting dependency issues. In DevOps, package managers are often used in provisioning scripts and configuration management to ensure consistent software environments across servers.</li>
+      </ul>
+    </section>
+
+    <section id="linux-scripting">
+      <h3>5. Bash Scripting</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="linux" data-key="linux-scripting">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Automate tasks with shell scripts:</p>
+      <ul>
+        <li>Scripting basics (shebang, variables)</li>
+        <li>Control structures (if, for, while)</li>
+        <li>Functions and parameter handling</li>
+        <li>Script debugging</li>
+        <li>Bash scripting automates repetitive tasks and combines Linux commands into reusable programs. Scripts start with a shebang (#!) specifying the interpreter. Variables store data, with special variables like $? (exit status) and $1 (first argument). Control structures include conditionals (if/then/else), loops (for, while), and case statements. Functions encapsulate reusable code. Debugging can be done with -x (print commands) or set -e (exit on error). Shell scripting is fundamental in DevOps for automation, tooling, and glue code between systems. While Python is often preferred for complex tasks, many Linux utilities and DevOps tools rely on shell scripts for lightweight automation and startup processes.</li>
+      </ul>
+    </section>
+
+    <section id="linux-networking">
+      <h3>6. Linux Networking</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="linux" data-key="linux-networking">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Configure and troubleshoot network connections:</p>
+      <ul>
+        <li>Network configuration (ifconfig, ip)</li>
+        <li>Connectivity testing (ping, traceroute)</li>
+        <li>Port and process management (netstat, ss)</li>
+        <li>Secure remote access (SSH)</li>
+        <li>Linux networking commands configure and troubleshoot network interfaces and connections. ifconfig (older) or ip (newer) manage interfaces, while route handles routing tables. Connectivity is tested with ping (reachability) and traceroute (path tracing). netstat or ss examine open ports and connections. SSH provides secure remote access, with key-based authentication preferred over passwords. Firewall configuration (iptables/nftables or firewalld) controls network access. These skills are essential in DevOps for configuring servers, diagnosing connectivity issues, and securing systems. Cloud environments often require manual network configuration or troubleshooting when automated tools fail. Understanding Linux networking enables effective work with containers, clusters, and distributed systems.</li>
+      </ul>
+    </section>
+
+    <section id="linux-monitoring">
+      <h3>7. System Monitoring</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="linux" data-key="linux-monitoring">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Monitor system performance and resources:</p>
+      <ul>
+        <li>Process management (ps, top, htop)</li>
+        <li>Resource usage (free, df, vmstat)</li>
+        <li>Log files and analysis (/var/log, journalctl)</li>
+        <li>Performance troubleshooting</li>
+        <li>Monitoring Linux systems involves tracking processes and resource usage. ps shows running processes, while top/htop provide interactive views. Memory usage is checked with free, disk space with df, and overall system stats with vmstat. Log files in /var/log record system activity, with journalctl querying the systemd journal. Performance issues are diagnosed by identifying resource bottlenecks (CPU, memory, disk I/O, network). DevOps professionals use these tools to troubleshoot application issues, optimize resource usage, and ensure system stability. Monitoring often extends to centralized logging and metrics systems, but command-line tools remain essential for immediate diagnosis and server-level investigation.</li>
+      </ul>
+    </section>
+
+    <button id="linux-certificate-btn" class="certificate-btn" onclick="goToCertificate('Linux for DevOps')">Get Linux Certificate</button>
+    <div class="course-complete-note" id="linux-complete-note">✅ Linux Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'devops-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for first three courses only
+      updateProgress('git');
+      updateProgress('ci-cd');
+      updateProgress('linux');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

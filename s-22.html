@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Development Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Professional Development Courses</h1>
+
+  <!-- Help Desk Ticketing Tools Course -->
+  <div class="course" id="helpdesk-course">
+    <h2>Help Desk Ticketing Tools</h2>
+    <p class="progress-info" id="helpdesk-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="helpdesk-progress-message"></p>
+
+    <section id="ticketing-intro">
+      <h3>1. Introduction to Ticketing</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="helpdesk" data-key="ticketing-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Fundamentals of help desk ticketing systems:</p>
+      <ul>
+        <li>Purpose and benefits of ticketing systems</li>
+        <li>Key features of modern help desk software</li>
+        <li>Types of tickets (incident, service request, problem)</li>
+        <li>Common help desk workflows</li>
+        <li>Help desk ticketing systems are centralized platforms designed to track, manage, and resolve customer or employee issues efficiently. These systems create a structured approach to handling support requests by converting each inquiry into a ticket with a unique identifier. Modern ticketing tools provide automation, knowledge bases, and reporting capabilities that transform chaotic support environments into organized operations. They ensure no request falls through the cracks while enabling measurement of support team performance. Ticketing systems typically categorize issues by type (technical problems, access requests, how-to questions), priority (based on impact and urgency), and status (open, in progress, resolved). Implementation of a ticketing system leads to faster resolution times, better resource allocation, and improved customer satisfaction through transparent communication and consistent handling of requests across all support channels (email, phone, chat, portal).</li>
+      </ul>
+    </section>
+
+    <section id="helpdesk-setup">
+      <h3>2. Setting Up a Help Desk</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="helpdesk" data-key="helpdesk-setup">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Configuring your help desk environment:</p>
+      <ul>
+        <li>User roles and permissions</li>
+        <li>Ticket categories and classification</li>
+        <li>Custom fields and forms</li>
+        <li>Email integration and automation</li>
+        <li>Setting up an effective help desk begins with defining organizational structure through roles (agents, supervisors, administrators) with appropriate permissions. Ticket categorization should reflect your organization's needs (by department, issue type, location). Custom fields capture specific information needed for different request types, while predefined responses (canned responses) ensure consistent communication. Email integration allows tickets to be created directly from email messages, with automated routing based on rules. The help desk portal should be branded and organized for easy navigation, with a knowledge base for self-service. Proper configuration includes setting up notification rules to keep requesters updated on ticket status changes. Initial setup also involves integrating with other business systems (Active Directory for authentication, CRM for customer context) to streamline workflows and provide agents with necessary information to resolve issues efficiently.</li>
+      </ul>
+    </section>
+
+    <section id="ticket-lifecycle">
+      <h3>3. Ticket Lifecycle</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="helpdesk" data-key="ticket-lifecycle">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understanding the complete ticket journey:</p>
+      <ul>
+        <li>Ticket creation and triage</li>
+        <li>Assignment and escalation paths</li>
+        <li>Resolution and closure standards</li>
+        <li>Customer feedback collection</li>
+        <li>The ticket lifecycle begins when a request is submitted through any channel (portal, email, phone converted to ticket). Initial triage involves categorizing, prioritizing, and routing to the appropriate queue or agent based on predefined rules. During the active phase, agents work on the ticket, updating status, adding internal notes, and communicating with the requester. Complex issues may escalate to specialized teams or higher support tiers. Resolution involves verifying the solution with the requester before closure. Post-resolution, many systems automatically solicit customer satisfaction ratings. Closed tickets remain searchable for historical reference and may reopen if the issue recurs. Understanding this lifecycle helps optimize each stage—reducing triage time through automation, improving first-contact resolution rates, minimizing escalations through knowledge sharing, and enhancing closure quality through standardized procedures and documentation.</li>
+      </ul>
+    </section>
+
+    <section id="automation-rules">
+      <h3>4. Automation Rules</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="helpdesk" data-key="automation-rules">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implementing automation for efficiency:</p>
+      <ul>
+        <li>Ticket routing and assignment rules</li>
+        <li>Auto-responses and notifications</li>
+        <li>SLA-based escalations</li>
+        <li>Conditional workflows</li>
+        <li>Help desk automation reduces manual work while ensuring consistent processes. Routing rules automatically assign tickets based on criteria like category, keywords, or requester department. Notifications keep stakeholders informed at key milestones (assignment, status changes, approaching SLA deadlines). Escalation rules highlight aging tickets or those nearing breach of service level agreements. Conditional workflows can automate multi-step processes—for password resets, automatically verify identity then execute the reset if criteria are met. More advanced automation might include categorizing tickets using AI based on content analysis or suggesting solutions from the knowledge base. Effective automation balances efficiency with personalization—while automating routine tasks, it should still allow for human judgment in complex cases. Regular review of automation rules ensures they remain aligned with evolving business needs and don't create unintended bottlenecks or misrouting.</li>
+      </ul>
+    </section>
+
+    <section id="sla-management">
+      <h3>5. SLA Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="helpdesk" data-key="sla-management">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Managing Service Level Agreements:</p>
+      <ul>
+        <li>Defining SLA metrics and targets</li>
+        <li>Priority-based response times</li>
+        <li>Breach prevention and handling</li>
+        <li>SLA reporting and improvement</li>
+        <li>Service Level Agreements (SLAs) define expected response and resolution times for different ticket priorities (e.g., critical: 1-hour response/4-hour resolution; low: 24-hour response/5-day resolution). Effective SLA management requires clear definitions of when the clock starts (acknowledgment vs first meaningful response) and stops (when resolution is communicated). Systems track SLA compliance in real-time, triggering alerts for approaching breaches. Escalation paths ensure management awareness of potential misses. Reporting analyzes SLA performance trends by team, ticket type, or period to identify improvement opportunities. SLAs should balance customer expectations with realistic capacity planning—setting unachievable targets leads to constant breaches and team frustration. Regular SLA reviews with stakeholders ensure they remain relevant as business needs evolve. Well-managed SLAs create accountability while providing flexibility for complex cases through exception processes.</li>
+      </ul>
+    </section>
+
+    <section id="helpdesk-analytics">
+      <h3>6. Reporting and Analytics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="helpdesk" data-key="helpdesk-analytics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Measuring and improving help desk performance:</p>
+      <ul>
+        <li>Key performance indicators (KPIs)</li>
+        <li>Ticket volume and trend analysis</li>
+        <li>Agent productivity metrics</li>
+        <li>Customer satisfaction measurement</li>
+        <li>Help desk analytics transform operational data into actionable insights. Common KPIs include first response time, resolution time, first contact resolution rate, ticket backlog, and customer satisfaction (CSAT) scores. Trend analysis identifies seasonal patterns or the impact of changes (new systems, policies). Agent metrics should balance quantity (tickets handled) with quality (resolution effectiveness, customer feedback). Advanced analytics might examine ticket root causes to identify problem areas needing systemic fixes rather than repeated individual resolutions. Dashboard visualizations help managers monitor real-time operations while historical reports support capacity planning and process improvement. Effective reporting focuses on metrics that drive desired behaviors—emphasizing customer experience over just ticket closure speed. Regular review sessions with the team foster data-driven discussions about workflow improvements, training needs, and resource allocation.</li>
+      </ul>
+    </section>
+
+    <section id="helpdesk-integrations">
+      <h3>7. Integration with Other Tools</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="helpdesk" data-key="helpdesk-integrations">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Connecting your help desk to other systems:</p>
+      <ul>
+        <li>CRM and customer data integration</li>
+        <li>IT asset management connections</li>
+        <li>Chat and collaboration tools</li>
+        <li>API-based custom integrations</li>
+        <li>Modern help desks maximize efficiency by integrating with other business systems. CRM integration provides agents with complete customer history and context. IT asset management links help associate tickets with specific devices or software licenses. Chat integration allows seamless transition from live chat to ticket creation. Knowledge base integration suggests relevant articles during ticket handling. Directory services integration (like Active Directory) simplifies authentication and automates user provisioning tickets. More advanced integrations might connect with monitoring tools to create tickets automatically from alerts or with project management systems for change requests. API-enabled platforms allow custom integrations tailored to unique business processes. Well-designed integrations reduce agent workload by auto-populating information and eliminating system-switching while improving resolution quality through comprehensive context. Security considerations remain paramount, ensuring integrated systems maintain appropriate data access controls.</li>
+      </ul>
+    </section>
+
+    <button id="helpdesk-certificate-btn" class="certificate-btn" onclick="goToCertificate('Help Desk Ticketing Tools')">Get Help Desk Certificate</button>
+    <div class="course-complete-note" id="helpdesk-complete-note">✅ Help Desk Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- ServiceNow for IT Support Course -->
+  <div class="course" id="servicenow-course">
+    <h2>ServiceNow for IT Support</h2>
+    <p class="progress-info" id="servicenow-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="servicenow-progress-message"></p>
+
+    <section id="servicenow-intro">
+      <h3>1. Introduction to ServiceNow</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="servicenow" data-key="servicenow-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Overview of the ServiceNow platform:</p>
+      <ul>
+        <li>ServiceNow product history and evolution</li>
+        <li>Key capabilities and modules</li>
+        <li>ServiceNow architecture overview</li>
+        <li>ITSM best practices in ServiceNow</li>
+        <li>ServiceNow is a cloud-based platform that delivers enterprise IT service management (ITSM) solutions built on a single system of record. Originally focused on IT support, it has expanded to cover HR, customer service, security operations, and more through its flexible workflow automation capabilities. The platform combines ticketing, knowledge management, and service catalog functionalities with powerful configuration options that don't require coding (though scripting allows advanced customization). ServiceNow's strength lies in unifying disparate IT processes into a cohesive system with shared data and consistent interfaces. Its IT Service Management (ITSM) application implements ITIL best practices out-of-the-box while remaining adaptable to organizational needs. The platform's single-codebase approach ensures all instances stay current with quarterly updates that deliver new features while maintaining backward compatibility.</li>
+      </ul>
+    </section>
+
+    <section id="servicenow-ui">
+      <h3>2. Navigating the UI</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="servicenow" data-key="servicenow-ui">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Working with the ServiceNow interface:</p>
+      <ul>
+        <li>Main navigation and application modules</li>
+        <li>List views and form layouts</li>
+        <li>Personalizing your workspace</li>
+        <li>Using filters and saved searches</li>
+        <li>The ServiceNow interface provides role-based access to applications through a customizable navigation menu. The platform uses list-view tables with configurable columns and filters for managing records like incidents or changes. Form views display complete record details with related items and activity streams. Key UI elements include the navigation filter (quick application access), banner frame (notifications and user menu), and content frame (main work area). Users can personalize their experience through preferences like default homepages, list row limits, and table coloring rules. Saved searches and filters create personalized quick-access views to frequently used data. The UI Builder tool allows administrators to create custom interfaces for specific roles or processes. Mastering ServiceNow navigation involves learning keyboard shortcuts, understanding breadcrumb trails, and utilizing the powerful global search that spans across tables and applications.</li>
+      </ul>
+    </section>
+
+    <section id="incident-management">
+      <h3>3. Incident Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="servicenow" data-key="incident-management">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Managing IT incidents in ServiceNow:</p>
+      <ul>
+        <li>Incident creation and classification</li>
+        <li>Assignment groups and queues</li>
+        <li>Major incident handling</li>
+        <li>Incident resolution workflows</li>
+        <li>ServiceNow's Incident Management application provides structured processes for restoring normal service operation quickly. Incidents can be created manually or through integrations with monitoring tools. Classification fields (category, subcategory, priority) ensure proper routing while description templates standardize documentation. Assignment rules route tickets to appropriate groups based on classification or other criteria. Major incident handling features include special designation, conference bridges, and post-mortem documentation. The platform supports incident resolution through task creation, knowledge base integration for known errors, and service outage tracking. Workflow automations can enforce processes like management approval for certain resolutions. Integrated communication tools keep stakeholders informed throughout the incident lifecycle. ServiceNow's incident management aligns with ITIL practices while allowing customization to organizational needs through business rules, UI policies, and client scripts.</li>
+      </ul>
+    </section>
+
+    <section id="change-problem-mgmt">
+      <h3>4. Change and Problem Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="servicenow" data-key="change-problem-mgmt">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Advanced IT service management processes:</p>
+      <ul>
+        <li>Change request workflows</li>
+        <li>Standard, normal, and emergency changes</li>
+        <li>Problem identification and root cause analysis</li>
+        <li>Known error database management</li>
+        <li>ServiceNow's Change Management application provides controlled processes for implementing changes while minimizing risk. Change requests follow configurable workflows with tasks for approval, implementation, and review. Different change types have distinct paths—standard changes (pre-approved, low-risk) may automate through while emergency changes might require CAB chair approval only. Problem Management focuses on identifying root causes of recurring incidents through techniques like Ishikawa diagrams. The Known Error Database documents workarounds and permanent fixes linked to problem records. Integration between modules ensures problems can be created from incident trends, while changes reference problems they aim to resolve. ServiceNow facilitates collaboration through related records, work notes, and activity streams that maintain full audit trails of all changes and problem investigations for compliance and knowledge retention.</li>
+      </ul>
+    </section>
+
+    <section id="service-catalog">
+      <h3>5. Service Catalog Setup</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="servicenow" data-key="service-catalog">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Creating and managing service offerings:</p>
+      <ul>
+        <li>Catalog item categories and organization</li>
+        <li>Variable sets and order guides</li>
+        <li>Request fulfillment workflows</li>
+        <li>User experience considerations</li>
+        <li>The Service Catalog provides a user-friendly interface for requesting standard services. Catalog items can be organized hierarchically with categories and subcategories. Each item uses variable sets to collect necessary information through forms that show/hide fields based on previous responses. Order guides bundle related items for complex requests. Behind each catalog item, request workflows automate fulfillment through tasks, approvals, and integrations. Service portals can be branded and customized with featured items, knowledge articles, and request status tracking. Effective catalog design focuses on user experience—clear naming, intuitive organization, minimal required fields, and previews of what will happen after submission. The catalog becomes more valuable as it expands beyond IT to include HR, facilities, and other enterprise services through ServiceNow's cross-functional capabilities.</li>
+      </ul>
+    </section>
+
+    <section id="servicenow-reporting">
+      <h3>6. Reporting and Dashboards</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="servicenow" data-key="servicenow-reporting">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Creating insights from ServiceNow data:</p>
+      <ul>
+        <li>Out-of-the-box reports and metrics</li>
+        <li>Building custom reports</li>
+        <li>Dashboard creation and sharing</li>
+        <li>Performance analytics configuration</li>
+        <li>ServiceNow provides extensive reporting capabilities across all applications. Prebuilt reports cover common metrics like incident volume by priority or change success rates. Custom reports can be created using list views with filters or through the report builder for graphical representations. Dashboards combine multiple reports, KPIs, and visualizations on shareable homepages. Performance Analytics offers advanced capabilities like trend analysis, benchmarks, and predictive indicators. Scheduled reports distribute automatically via email while report snapshots preserve historical data. Effective reporting in ServiceNow requires understanding the data model—which tables store relevant information and how they relate. For large implementations, consider report performance impact through proper filtering and indexed fields. Shared dashboards with role-based access ensure stakeholders see relevant metrics without information overload.</li>
+      </ul>
+    </section>
+
+    <section id="servicenow-automation">
+      <h3>7. Automation and Workflows</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="servicenow" data-key="servicenow-automation">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Streamlining processes through automation:</p>
+      <ul>
+        <li>Workflow editor fundamentals</li>
+        <li>Business rules and client scripts</li>
+        <li>Scheduled jobs and event management</li>
+        <li>Integration with external systems</li>
+        <li>ServiceNow provides multiple automation tools suited for different scenarios. Workflow editor visually creates process flows with approvals, notifications, and tasks. Business rules execute server-side scripts when records are displayed, queried, inserted, updated, or deleted. Client scripts run in the user's browser to validate data or modify form behavior. Scheduled jobs perform recurring tasks like data imports or cleanup. Event management triggers actions in response to system occurrences. IntegrationHub simplifies connections to external systems through prebuilt spokes. Effective automation follows principles of maintainability—clear documentation, minimal complexity, and consideration for upgrade impacts. ServiceNow's Flow Designer combines workflow and integration capabilities in a low-code environment while still allowing JavaScript for advanced scenarios. Well-designed automation reduces manual work, enforces processes, and accelerates service delivery while maintaining auditability.</li>
+      </ul>
+    </section>
+
+    <button id="servicenow-certificate-btn" class="certificate-btn" onclick="goToCertificate('ServiceNow for IT Support')">Get ServiceNow Certificate</button>
+    <div class="course-complete-note" id="servicenow-complete-note">✅ ServiceNow Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- ITIL Foundation Course -->
+  <div class="course" id="itil-course">
+    <h2>ITIL Foundation</h2>
+    <p class="progress-info" id="itil-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="itil-progress-message"></p>
+
+    <section id="itil-overview">
+      <h3>1. ITIL Overview</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="itil" data-key="itil-overview">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Introduction to IT Service Management framework:</p>
+      <ul>
+        <li>History and evolution of ITIL</li>
+        <li>Key concepts of service management</li>
+        <li>ITIL 4 framework components</li>
+        <li>Benefits of ITIL adoption</li>
+        <li>ITIL (Information Technology Infrastructure Library) is the most widely adopted framework for IT service management, providing best practice guidance for aligning IT services with business needs. Originally developed by the UK government in the 1980s, ITIL has evolved through several versions, with ITIL 4 (2019) incorporating modern practices like Agile, DevOps, and digital transformation. The framework defines a service as a means of enabling value co-creation by facilitating outcomes customers want to achieve. ITIL 4 introduces the Service Value System (SVS) which describes how all organizational components work together to create value. Key concepts include the Four Dimensions of Service Management (Organizations & People, Information & Technology, Partners & Suppliers, Value Streams & Processes) and the Service Value Chain (six activities that create value). ITIL adoption improves service quality, efficiency, and business-IT alignment while providing common terminology and measurable processes.</li>
+      </ul>
+    </section>
+
+    <section id="guiding-principles">
+      <h3>2. The 7 Guiding Principles</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="itil" data-key="guiding-principles">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Core principles for effective service management:</p>
+      <ul>
+        <li>Focus on value</li>
+        <li>Start where you are</li>
+        <li>Progress iteratively with feedback</li>
+        <li>Collaborate and promote visibility</li>
+        <li>Think and work holistically</li>
+        <li>Keep it simple and practical</li>
+        <li>Optimize and automate</li>
+        <li>The seven ITIL guiding principles are universal recommendations that apply to all initiatives and relationships. Focus on Value emphasizes understanding and delivering what the service consumer truly values. Start Where You Are means assessing existing services and processes before building new ones. Progress Iteratively advocates small, manageable improvements with frequent feedback rather than large transformations. Collaborate and Promote Visibility breaks down silos through transparent communication. Think and Work Holistically considers how all parts of the organization interact. Keep It Simple and Practical avoids unnecessary complexity. Optimize and Automate seeks efficiency through technology after first optimizing processes. These principles guide decision-making at all levels, helping organizations adapt ITIL concepts to their specific context while maintaining alignment with the framework's core philosophy of value co-creation through services.</li>
+      </ul>
+    </section>
+
+    <section id="service-value-system">
+      <h3>3. Service Value System</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="itil" data-key="service-value-system">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understanding how value is created:</p>
+      <ul>
+        <li>Components of the SVS</li>
+        <li>Service value chain activities</li>
+        <li>Opportunities and demand</li>
+        <li>Value streams and processes</li>
+        <li>The ITIL Service Value System (SVS) describes how all organizational components and activities work together to create value through services. Central to the SVS is the Service Value Chain—six interconnected activities: Plan (ensure shared understanding), Improve (continual enhancement), Engage (stakeholder needs), Design & Transition (products/services), Obtain/Build (service components), Deliver & Support (services). These activities combine in various patterns called value streams for specific scenarios. The SVS also includes Guiding Principles, Governance (decision-making framework), Service Management Practices (processes), and Continual Improvement. Inputs (opportunity and demand) flow through the SVS to create outputs (value). Understanding the SVS helps organizations view service management holistically rather than as isolated processes, ensuring all elements work cohesively to transform demand into value through effective service relationships.</li>
+      </ul>
+    </section>
+
+    <section id="itil-practices">
+      <h3>4. ITIL Practices</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="itil" data-key="itil-practices">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Key practices for service management:</p>
+      <ul>
+        <li>General management practices</li>
+        <li>Service management practices</li>
+        <li>Technical management practices</li>
+        <li>Continual improvement practice</li>
+        <li>ITIL 4 defines 34 practices (replacing the "processes" concept from earlier versions) as sets of organizational resources for performing work. General management practices include strategy management, risk management, and knowledge management. Service management practices (the core of ITIL) encompass service desk, incident management, problem management, service request management, service level management, and more. Technical management practices like deployment management and infrastructure management focus on technical resources. The continual improvement practice provides structured approaches for assessing and enhancing all services and practices. Each practice description includes purpose, key terms, success factors, and how it integrates with the service value chain. Organizations select and adapt relevant practices based on their needs rather than implementing all 34. Effective practice implementation requires considering the four dimensions of service management to ensure balanced, sustainable approaches.</li>
+      </ul>
+    </section>
+
+    <section id="continual-improvement">
+      <h3>5. Continual Improvement</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="itil" data-key="continual-improvement">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Embedding improvement into the organization:</p>
+      <ul>
+        <li>Continual improvement model</li>
+        <li>Identifying improvement opportunities</li>
+        <li>Measuring and evaluating improvements</li>
+        <li>Creating a culture of improvement</li>
+        <li>The ITIL continual improvement model provides a structured approach for improvement initiatives at all levels: What is the vision? (Align with objectives) Where are we now? (Baseline assessment) Where do we want to be? (Define measurable targets) How do we get there? (Plan actions) Take action (Implement) Did we get there? (Evaluate) How do we keep momentum? (Sustain improvements). Improvement opportunities come from various sources: metrics analysis, audits, feedback, benchmarking. The practice emphasizes small, incremental changes rather than only large transformations. Successful continual improvement requires leadership commitment, employee empowerment, and integration into daily work rather than being treated as separate projects. Tools like improvement registers track initiatives while methods like the Plan-Do-Check-Act cycle provide execution frameworks. Ultimately, continual improvement becomes cultural when organizations value learning from successes and failures at all levels.</li>
+      </ul>
+    </section>
+
+    <section id="service-mgmt-concepts">
+      <h3>6. Service Management Concepts</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="itil" data-key="service-mgmt-concepts">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Core concepts and terminology:</p>
+      <ul>
+        <li>Value, outcome, cost, risk</li>
+        <li>Service relationships</li>
+        <li>Service offerings and service level agreements</li>
+        <li>Utility and warranty</li>
+        <li>ITIL establishes precise definitions for key service management concepts. Value is the perceived benefits from a service by stakeholders. Outcomes are what consumers achieve (business objectives), while outputs are tangible deliverables. Costs include both financial and non-financial investments. Risks are possible events that could impact objectives, which can be both positive (opportunities) and negative (threats). Service relationships involve service provision (provider activities), service consumption (consumer activities), and service relationship management (joint activities). Service offerings describe packages of goods, access to resources, and service actions available to consumers. Service level agreements (SLAs) document agreed service quality targets. Utility refers to a service's functionality ("fitness for purpose"), while warranty addresses availability, capacity, security, etc. ("fitness for use"). Understanding these concepts ensures clear communication about service expectations and performance across the organization.</li>
+      </ul>
+    </section>
+
+    <section id="itil-certification">
+      <h3>7. Preparing for Certification</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="itil" data-key="itil-certification">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Getting ready for the ITIL 4 Foundation exam:</p>
+      <ul>
+        <li>Exam format and requirements</li>
+        <li>Key areas of focus</li>
+        <li>Study techniques and resources</li>
+        <li>Practice test strategies</li>
+        <li>The ITIL 4 Foundation certification exam tests understanding of key concepts through 40 multiple-choice questions to be completed in 60 minutes (26/40 required to pass). The exam focuses on the ITIL service value system, four dimensions, service value chain, practices, and guiding principles. Effective preparation combines studying the official syllabus, taking accredited training (classroom or online), and using practice exams to identify weak areas. Study techniques include creating concept maps linking components, flashcards for terminology, and explaining concepts to others. During the exam, read questions carefully—some describe scenarios requiring application of concepts rather than direct recall. Time management is generally not an issue, allowing careful consideration of each question. Certification provides a foundation for higher-level ITIL modules (like ITIL Specialist or Strategist) and demonstrates commitment to service management best practices valued by employers worldwide.</li>
+      </ul>
+    </section>
+
+    <button id="itil-certificate-btn" class="certificate-btn" onclick="goToCertificate('ITIL Foundation')">Get ITIL Certificate</button>
+    <div class="course-complete-note" id="itil-complete-note">✅ ITIL Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'professional-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('helpdesk');
+      updateProgress('servicenow');
+      updateProgress('itil');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thank You - DreamsPlus</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f8ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .thank-you-box {
+      background-color: #ffffff;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .thank-you-box h1 {
+      color: #2e8b57;
+      margin-bottom: 20px;
+    }
+
+    .thank-you-box p {
+      font-size: 18px;
+      margin: 10px 0;
+    }
+
+    .home-button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #2e8b57;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .home-button:hover {
+      background-color: #246b45;
+    }
+  </style>
+</head>
+<body>
+  <div class="thank-you-box">
+    <h1>🎉 Thank You for Enrolling!</h1>
+    <p><strong>Name:</strong> <span id="userName"></span></p>
+    <p><strong>Course:</strong> <span id="userCourse"></span></p>
+
+    <button class="home-button" onclick="goToCourse()">Go to Course</button>
+  </div>
+
+  <script>
+    // Get enrollment info from localStorage
+    const name = localStorage.getItem("userName") || "Student";
+    const course = localStorage.getItem("selectedCourse") || "Course";
+
+    document.getElementById("userName").textContent = name;
+    document.getElementById("userCourse").textContent = course;
+
+    function goToCourse() {
+      window.location.href = "course-content.html"; // loads chapters
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AWS Cloud Practitioner - Course Materials</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2 {
+      color: #333;
+    }
+    section {
+      background: #fff;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    #course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>AWS Cloud Practitioner - Full Course Content</h1>
+  <p id="progress-count"></p>
+  <p id="progress-message"></p>
+
+  <section>
+    <h2>1. Cloud Concepts Overview</h2>
+    <div class="progress-box">
+      <label><input type="checkbox" class="progress-checkbox" data-key="cloud_concepts" /> Mark as Completed ✅</label>
+    </div>
+    <p>Cloud computing is the on-demand delivery of IT resources over the Internet. It allows for scalable, elastic resources provided as a service.</p>
+    <ul>
+      <li>Definition of cloud computing</li>
+      <li>Benefits of cloud: agility, elasticity, cost-efficiency, global deployment</li>
+      <li>Types of cloud models: Public, Private, Hybrid</li>
+      <li>Service models: IaaS, PaaS, SaaS</li>
+      <li>Basic architecture principles in the cloud</li>
+      <li>Cloud adoption frameworks and migration strategies</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. AWS Core Services</h2>
+    <div class="progress-box">
+      <label><input type="checkbox" class="progress-checkbox" data-key="core_services" /> Mark as Completed ✅</label>
+    </div>
+    <p>AWS offers a wide range of cloud computing services across various domains.</p>
+    <ul>
+      <li><strong>Compute:</strong> EC2, Lambda, Elastic Beanstalk</li>
+      <li><strong>Storage:</strong> S3, EBS, Glacier</li>
+      <li><strong>Databases:</strong> RDS, DynamoDB, Redshift</li>
+      <li><strong>Networking:</strong> VPC, Route 53, ELB</li>
+      <li><strong>Management Tools:</strong> CloudWatch, CloudTrail, Config</li>
+      <li><strong>Developer Tools:</strong> CodeCommit, CodeBuild, CodeDeploy</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. AWS Global Infrastructure</h2>
+    <div class="progress-box">
+      <label><input type="checkbox" class="progress-checkbox" data-key="global_infra" /> Mark as Completed ✅</label>
+    </div>
+    <p>AWS infrastructure is distributed globally for availability and resilience.</p>
+    <ul>
+      <li>Regions: Geographically separated areas</li>
+      <li>Availability Zones: Isolated locations within each region</li>
+      <li>Edge Locations: Used by CloudFront to cache content closer to users</li>
+      <li>Local Zones and Wavelength Zones for ultra-low latency</li>
+      <li>Benefits: Redundancy, fault tolerance, and scalability</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Security and Compliance</h2>
+    <div class="progress-box">
+      <label><input type="checkbox" class="progress-checkbox" data-key="security_compliance" /> Mark as Completed ✅</label>
+    </div>
+    <p>AWS provides a secure infrastructure and shared responsibility model.</p>
+    <ul>
+      <li>Shared Responsibility Model: AWS secures the cloud, users secure what’s in it</li>
+      <li>IAM (Identity and Access Management)</li>
+      <li>Encryption: KMS, SSE-S3, SSE-KMS</li>
+      <li>Compliance certifications: ISO, SOC, PCI-DSS, HIPAA</li>
+      <li>Best practices: MFA, strong password policies, audit trails</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. Billing and Pricing</h2>
+    <div class="progress-box">
+      <label><input type="checkbox" class="progress-checkbox" data-key="billing_pricing" /> Mark as Completed ✅</label>
+    </div>
+    <p>AWS uses a pay-as-you-go model with multiple pricing options.</p>
+    <ul>
+      <li>On-Demand, Reserved, and Spot Instances</li>
+      <li>AWS Free Tier and cost allocation tags</li>
+      <li>Total Cost of Ownership (TCO) calculator</li>
+      <li>Billing dashboard and consolidated billing</li>
+      <li>Budgets and alerts</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. AWS Support Plans</h2>
+    <div class="progress-box">
+      <label><input type="checkbox" class="progress-checkbox" data-key="support_plans" /> Mark as Completed ✅</label>
+    </div>
+    <p>AWS offers multiple support tiers to suit different needs.</p>
+    <ul>
+      <li>Basic: Included for all AWS users</li>
+      <li>Developer: Recommended for early development</li>
+      <li>Business: For production workloads</li>
+      <li>Enterprise: For mission-critical workloads</li>
+      <li>Tools: AWS Trusted Advisor, Personal Health Dashboard</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>7. Review and Assessment</h2>
+    <div class="progress-box">
+      <label><input type="checkbox" class="progress-checkbox" data-key="review_assessment" /> Mark as Completed ✅</label>
+    </div>
+    <p>Review all modules and assess your readiness for the AWS Cloud Practitioner exam.</p>
+    <ul>
+      <li>Key takeaways from each topic</li>
+      <li>Sample exam questions and answers</li>
+      <li>Preparation tips and strategies</li>
+      <li>Time management and practice tests</li>
+    </ul>
+  </section>
+
+  <button id="nextBtn" style="display: none;" onclick="goToCertificate()">Next ➡ Go to Certificate</button>
+  <div id="course-complete-note">✅ Course Completed! You may now proceed to download your certificate.</div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'aws-cloud-practitioner.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate() {
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      const progressCount = document.getElementById("progress-count");
+      const progressMessage = document.getElementById("progress-message");
+      const nextBtn = document.getElementById("nextBtn");
+      const courseCompleteNote = document.getElementById("course-complete-note");
+
+      checkboxes.forEach(checkbox => {
+        const key = checkbox.getAttribute("data-key");
+        if (localStorage.getItem(key) === "true") {
+          checkbox.checked = true;
+        }
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(key, checkbox.checked);
+          updateProgressCount();
+        });
+      });
+
+      function updateProgressCount() {
+        const total = checkboxes.length;
+        const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+        progressCount.textContent = `Progress: ${completed} / ${total} chapters completed ✅`;
+
+        if (completed === total) {
+          progressMessage.textContent = "🎉 Congratulations! You have completed all chapters of this course.";
+          nextBtn.style.display = "inline-block";
+          courseCompleteNote.style.display = "block";
+        } else {
+          progressMessage.textContent = "";
+          nextBtn.style.display = "none";
+          courseCompleteNote.style.display = "none";
+        }
+      }
+
+      updateProgressCount();
+    });
+  </script>
+</body>
+</html>

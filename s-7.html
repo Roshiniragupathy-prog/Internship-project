@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Development Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Professional Development Courses</h1>
+
+  <!-- Agile for Developers Course -->
+  <div class="course" id="agile-dev-course">
+    <h2>Agile for Developers</h2>
+    <p class="progress-info" id="agile-dev-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="agile-dev-progress-message"></p>
+
+    <section id="agile-manifesto">
+      <h3>1. Agile Manifesto & Principles</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile-dev" data-key="agile-manifesto">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the core values and principles of Agile development:</p>
+      <ul>
+        <li>The four values of the Agile Manifesto</li>
+        <li>Twelve supporting principles</li>
+        <li>How these differ from traditional approaches</li>
+        <li>Applying principles in development work</li>
+        <li>The Agile Manifesto, created in 2001 by software development thought leaders, emphasizes individuals and interactions over processes and tools, working software over comprehensive documentation, customer collaboration over contract negotiation, and responding to change over following a plan. The twelve principles elaborate on these values, focusing on early delivery, welcoming changing requirements, frequent delivery of working software, close collaboration between business and developers, motivated individuals, face-to-face communication, working software as the primary measure of progress, sustainable development, technical excellence, simplicity, self-organizing teams, and regular reflection for improvement. For developers, this means shifting from a "big design up front" mentality to iterative development, from comprehensive documentation to just-enough documentation, and from rigid plans to adaptable approaches that respond to feedback and changing requirements.</li>
+      </ul>
+    </section>
+
+    <section id="scrum-kanban">
+      <h3>2. Scrum vs Kanban</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile-dev" data-key="scrum-kanban">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Compare and contrast these popular Agile frameworks:</p>
+      <ul>
+        <li>Scrum roles, artifacts, and ceremonies</li>
+        <li>Kanban workflow and visualization</li>
+        <li>When to use each approach</li>
+        <li>Combining Scrum and Kanban (Scrumban)</li>
+        <li>Scrum is an iterative framework with fixed-length sprints (typically 2-4 weeks), predefined roles (Product Owner, Scrum Master, Development Team), and specific ceremonies (Sprint Planning, Daily Standup, Sprint Review, Sprint Retrospective). Kanban is a flow-based system focusing on visualizing work, limiting work in progress (WIP), and optimizing workflow. Scrum provides more structure with its time-boxed iterations and defined roles, while Kanban offers more flexibility with continuous delivery. Developers might prefer Scrum when working on projects with relatively stable requirements that can be broken into sprint-sized chunks, while Kanban works well for maintenance work or projects with frequently changing priorities. Many teams use Scrumban, combining Scrum's structure with Kanban's visualization and WIP limits, creating a hybrid approach that offers the benefits of both frameworks.</li>
+      </ul>
+    </section>
+
+    <section id="agile-ceremonies">
+      <h3>3. Agile Ceremonies</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile-dev" data-key="agile-ceremonies">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Participate effectively in Agile meetings:</p>
+      <ul>
+        <li>Sprint planning meetings</li>
+        <li>Daily standups (daily scrums)</li>
+        <li>Sprint reviews and retrospectives</li>
+        <li>Backlog refinement sessions</li>
+        <li>Agile ceremonies provide rhythm and opportunities for inspection and adaptation. Sprint Planning kicks off each iteration where the team selects work from the product backlog and creates a sprint backlog. Daily Standups (15-minute time-boxed meetings) keep the team aligned on progress and obstacles. Sprint Reviews demonstrate completed work to stakeholders for feedback. Retrospectives allow the team to reflect on their process and identify improvements. Backlog Refinement ensures upcoming work is well-defined and estimated. For developers, active participation in these ceremonies is crucial - contributing to planning discussions, providing honest updates in standups, demonstrating working software in reviews, and suggesting process improvements in retrospectives. Effective ceremonies maintain team alignment, surface issues early, and foster continuous improvement.</li>
+      </ul>
+    </section>
+
+    <section id="user-stories">
+      <h3>4. Agile User Stories</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile-dev" data-key="user-stories">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create and work with effective user stories:</p>
+      <ul>
+        <li>INVEST criteria for good stories</li>
+        <li>Writing acceptance criteria</li>
+        <li>Splitting large stories (epics)</li>
+        <li>Story mapping techniques</li>
+        <li>User stories are short, simple descriptions of a feature told from the perspective of the user following the format: "As a [type of user], I want [some goal] so that [some reason]." Good stories follow the INVEST criteria: Independent, Negotiable, Valuable, Estimable, Small, and Testable. Acceptance criteria define the conditions that must be met for the story to be considered complete. Developers often need to split large stories (epics) into smaller, manageable pieces using techniques like workflow steps, business rules variations, or data boundaries. Story mapping helps visualize the user journey and prioritize work. For developers, understanding user stories means focusing on delivering value rather than just completing tasks, asking clarifying questions during refinement, and ensuring technical considerations are accounted for in story breakdowns and acceptance criteria.</li>
+      </ul>
+    </section>
+
+    <section id="backlog-management">
+      <h3>5. Managing Backlogs</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile-dev" data-key="backlog-management">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Work effectively with product and sprint backlogs:</p>
+      <ul>
+        <li>Product backlog structure and prioritization</li>
+        <li>Sprint backlog creation and management</li>
+        <li>Backlog refinement techniques</li>
+        <li>Technical debt management</li>
+        <li>The product backlog is an ordered list of everything needed in the product, maintained by the Product Owner but understood by the whole team. Developers contribute by estimating items, suggesting technical stories, and helping refine requirements. The sprint backlog contains items selected for the current sprint plus the team's plan for delivering them. Effective backlog management requires regular refinement to split, clarify, and estimate items. Developers play a key role in identifying and managing technical debt - work that needs to be done to maintain code quality but doesn't deliver direct user value. Techniques like "the boy scout rule" (leave the code cleaner than you found it) and dedicating a percentage of each sprint to technical debt help maintain code health without creating a separate backlog that competes with feature work.</li>
+      </ul>
+    </section>
+
+    <section id="agile-metrics">
+      <h3>6. Agile Metrics & Velocity</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile-dev" data-key="agile-metrics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Use metrics to improve team performance:</p>
+      <ul>
+        <li>Velocity tracking and forecasting</li>
+        <li>Burn-down and burn-up charts</li>
+        <li>Cumulative flow diagrams</li>
+        <li>Cycle time and lead time</li>
+        <li>Agile metrics should inform improvement rather than punish teams. Velocity measures how much work a team completes in a sprint (typically in story points) and helps forecast future capacity. Burn-down charts show remaining work in a sprint, while burn-up charts track completed work against total scope. Cumulative flow diagrams visualize work moving through different states, highlighting bottlenecks. Cycle time (work start to finish) and lead time (request to delivery) measure process efficiency. For developers, these metrics help identify improvement opportunities - perhaps stories are too large, testing is a bottleneck, or technical debt is slowing delivery. However, metrics should never be used as individual performance indicators or compared across teams, as this can lead to gaming the system rather than genuine improvement.</li>
+      </ul>
+    </section>
+
+    <section id="continuous-improvement">
+      <h3>7. Continuous Feedback & Improvement</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile-dev" data-key="continuous-improvement">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement feedback loops for constant improvement:</p>
+      <ul>
+        <li>Retrospective techniques</li>
+        <li>Pair programming and code reviews</li>
+        <li>Continuous integration practices</li>
+        <li>Kaizen (continuous improvement) mindset</li>
+        <li>Continuous improvement is at the heart of Agile. Retrospectives provide dedicated time for teams to reflect on their process and identify improvements. Developers contribute through practices like pair programming (two developers working together at one workstation), which improves code quality and knowledge sharing, and code reviews, which catch issues early and spread understanding. Continuous integration (frequently merging code changes into a shared repository with automated builds and tests) prevents integration headaches and provides rapid feedback. The Kaizen mindset encourages small, incremental improvements rather than waiting for major overhauls. For developers, this means being open to feedback, suggesting improvements, and taking ownership of both the product and the process. Over time, these small improvements compound into significant gains in quality, speed, and team satisfaction.</li>
+      </ul>
+    </section>
+
+    <button id="agile-dev-certificate-btn" class="certificate-btn" onclick="goToCertificate('Agile for Developers')">Get Agile Certificate</button>
+    <div class="course-complete-note" id="agile-dev-complete-note">✅ Agile Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- JIRA for Dev Teams Course -->
+  <div class="course" id="jira-course">
+    <h2>JIRA for Dev Teams</h2>
+    <p class="progress-info" id="jira-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="jira-progress-message"></p>
+
+    <section id="jira-intro">
+      <h3>1. Introduction to JIRA</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="jira-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand JIRA's role in Agile development:</p>
+      <ul>
+        <li>JIRA's purpose and capabilities</li>
+        <li>Key concepts: issues, projects, boards</li>
+        <li>JIRA interface navigation</li>
+        <li>JIRA in the development lifecycle</li>
+        <li>JIRA is a powerful issue tracking and project management tool widely used by development teams to plan, track, and release software. It helps teams implement Agile methodologies by providing digital boards (Scrum and Kanban), backlog management, sprint planning tools, and reporting capabilities. Key concepts include issues (individual work items like stories, bugs, or tasks), projects (collections of issues), and boards (visual displays of issues). The JIRA interface includes a top navigation bar, project sidebar, and main content area showing issues or boards. For developers, JIRA serves as the central hub for understanding work priorities, tracking progress, and collaborating with teammates. While powerful, JIRA works best when configured to match the team's workflow rather than forcing the team to adapt to rigid tool constraints.</li>
+      </ul>
+    </section>
+
+    <section id="jira-projects">
+      <h3>2. Creating Projects & Boards</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="jira-projects">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Set up JIRA projects and boards for development work:</p>
+      <ul>
+        <li>Project types and templates</li>
+        <li>Scrum vs Kanban board setup</li>
+        <li>Board configuration options</li>
+        <li>Managing multiple projects</li>
+        <li>JIRA offers different project templates for Scrum, Kanban, or bug tracking. When creating a project, teams should select the template that matches their workflow. Scrum boards display sprints and backlogs, while Kanban boards visualize workflow stages. Configuration options include setting up columns (To Do, In Progress, Done), swimlanes (by assignee, priority, or issue type), and filters to determine which issues appear. Developers often work across multiple projects, so understanding how to navigate between them and use quick filters is important. Good board setup makes the team's workflow visible - columns should match actual process steps, and work in progress (WIP) limits can be set to prevent bottlenecks. Teams should regularly review and adjust their board configuration as their process evolves.</li>
+      </ul>
+    </section>
+
+    <section id="jira-issues">
+      <h3>3. Creating and Assigning Issues</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="jira-issues">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Work effectively with JIRA issues:</p>
+      <ul>
+        <li>Issue types: stories, bugs, tasks, epics</li>
+        <li>Creating and editing issues</li>
+        <li>Assigning and transitioning issues</li>
+        <li>Linking related issues</li>
+        <li>JIRA supports different issue types to track various work items. Stories represent user-facing functionality, bugs track defects, tasks capture technical or administrative work, and epics group related stories. When creating issues, developers should provide clear, concise descriptions and include acceptance criteria for stories. Key fields include summary, description, priority, labels, and components. Assigning issues to team members and transitioning them through workflow states (e.g., To Do → In Progress → Done) keeps work visible. Linking related issues (like connecting a bug to the story that introduced it) helps maintain traceability. Developers should update issues regularly - logging time spent, adding comments about progress or blockers, and attaching relevant files or pull requests. Consistent issue management makes standups more efficient and reporting more accurate.</li>
+      </ul>
+    </section>
+
+    <section id="jira-workflows">
+      <h3>4. Custom Workflows</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="jira-workflows">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Configure workflows to match your development process:</p>
+      <ul>
+        <li>Understanding workflow states</li>
+        <li>Creating custom workflows</li>
+        <li>Statuses and transitions</li>
+        <li>Automation rules</li>
+        <li>Workflows define the lifecycle of an issue through various statuses (like Open, In Progress, Resolved) and the transitions between them. Default workflows may not match a team's actual process, so JIRA allows customization. For developers, common customizations include adding statuses like "In Review" or "Ready for QA," creating transitions with conditions (e.g., only allow moving to "Done" when all subtasks are complete), or setting up post-functions (automatic actions when issues transition, like triggering notifications). Automation rules can save time by automatically assigning issues based on component, transitioning issues after inactivity, or creating sub-tasks when certain conditions are met. Well-designed workflows make the team's process visible while reducing manual overhead, but they should evolve as the process improves.</li>
+      </ul>
+    </section>
+
+    <section id="jira-scrum">
+      <h3>5. Scrum & Sprint Planning in JIRA</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="jira-scrum">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Use JIRA for Scrum ceremonies:</p>
+      <ul>
+        <li>Creating and managing sprints</li>
+        <li>Sprint planning with backlog grooming</li>
+        <li>Capacity planning and estimation</li>
+        <li>Running sprint reports</li>
+        <li>JIRA supports Scrum through its backlog and sprint management features. Teams can create sprints, drag issues from the backlog to the sprint, and estimate work using story points or time. During planning, the backlog can be filtered and ordered to focus on priority items. Capacity planning helps ensure the team doesn't overcommit by showing available hours versus estimated work. Developers contribute by providing accurate estimates, breaking down large stories, and identifying dependencies. During the sprint, the active sprint board shows progress, and burndown charts track work remaining. After the sprint, velocity reports show how much work was completed, helping with future planning. JIRA's Scrum features work best when teams use them consistently - regularly updating issue statuses, logging work, and completing ceremonies within the tool to maintain accurate data.</li>
+      </ul>
+    </section>
+
+    <section id="jira-reporting">
+      <h3>6. Reporting and Dashboards</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="jira-reporting">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create meaningful reports and dashboards:</p>
+      <ul>
+        <li>Built-in reports: velocity, burn-down, cumulative flow</li>
+        <li>Creating custom dashboards</li>
+        <li>Filters and JQL (JIRA Query Language)</li>
+        <li>Sharing reports with stakeholders</li>
+        <li>JIRA offers various reports to track team performance and project health. Velocity charts show completed work over several sprints, helping with forecasting. Burn-down charts track remaining work during a sprint. Cumulative flow diagrams reveal bottlenecks in the workflow. Developers can create custom dashboards with gadgets displaying relevant information like assigned issues, recent activity, or sprint progress. Filters using JQL (JIRA's query language) allow creating saved searches for specific issue sets (e.g., all bugs in a component). Reports can be shared with stakeholders to provide visibility into progress. For developers, understanding these reports helps identify process improvements and communicate status without manual updates. However, reports are only as good as the underlying data, so consistent issue management is essential.</li>
+      </ul>
+    </section>
+
+    <section id="jira-best-practices">
+      <h3>7. Best Practices for Dev Teams</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="jira-best-practices">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Optimize JIRA usage for development teams:</p>
+      <ul>
+        <li>Linking code commits to issues</li>
+        <li>Integrating with development tools</li>
+        <li>Maintaining data quality</li>
+        <li>Common pitfalls to avoid</li>
+        <li>To maximize JIRA's value, development teams should integrate it with their other tools. Linking code commits to JIRA issues (through commit message tags) creates traceability between work and code changes. Integrations with CI/CD pipelines can automatically transition issues when builds pass or fail. Maintaining data quality means using consistent naming conventions, keeping descriptions up-to-date, and regularly cleaning up old issues. Common pitfalls include creating too many custom fields (which complicate the interface), using overly complex workflows (which frustrate users), or treating estimates as commitments (rather than forecasts). Developers should balance JIRA usage with direct communication - the tool should support, not replace, team collaboration. Regular retrospectives on tool usage can help identify improvements to make JIRA work better for the team.</li>
+      </ul>
+    </section>
+
+    <button id="jira-certificate-btn" class="certificate-btn" onclick="goToCertificate('JIRA for Dev Teams')">Get JIRA Certificate</button>
+    <div class="course-complete-note" id="jira-complete-note">✅ JIRA Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Scrum Master Essentials Course -->
+  <div class="course" id="scrum-master-course">
+    <h2>Scrum Master Essentials</h2>
+    <p class="progress-info" id="scrum-master-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="scrum-master-progress-message"></p>
+
+    <section id="what-is-scrum">
+      <h3>1. What is Scrum?</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="scrum-master" data-key="what-is-scrum">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the Scrum framework fundamentals:</p>
+      <ul>
+        <li>Scrum theory and pillars</li>
+        <li>Empirical process control</li>
+        <li>Scrum values</li>
+        <li>When to use Scrum</li>
+        <li>Scrum is a lightweight framework for managing complex work, based on empirical process control (transparency, inspection, and adaptation). The three pillars of Scrum are transparency (visible progress and challenges), inspection (frequent reviews of artifacts and progress), and adaptation (adjusting based on what's learned). The five Scrum values—commitment, courage, focus, openness, and respect—create the foundation for the team's culture. Scrum works best for complex problems where requirements are uncertain or likely to change, and where creative solutions are needed. As a Scrum Master, understanding these fundamentals helps you explain why Scrum works the way it does, and guide the team in applying the framework effectively rather than just going through the motions. Scrum isn't a methodology with prescribed steps, but a framework that reveals opportunities for improvement through its events and artifacts.</li>
+      </ul>
+    </section>
+
+    <section id="scrum-roles">
+      <h3>2. Scrum Roles and Responsibilities</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="scrum-master" data-key="scrum-roles">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Master the three Scrum roles:</p>
+      <ul>
+        <li>Scrum Master as servant-leader</li>
+        <li>Product Owner accountabilities</li>
+        <li>Development Team characteristics</li>
+        <li>Stakeholder management</li>
+        <li>Scrum defines three specific roles. The Scrum Master is a servant-leader who ensures Scrum is understood and enacted, removes impediments, and fosters an environment for high-performing teams. Key responsibilities include coaching the team, facilitating Scrum events, and shielding the team from distractions. The Product Owner maximizes product value by managing the Product Backlog—prioritizing, clarifying, and ensuring transparency. The Development Team is cross-functional and self-organizing, with all skills needed to deliver increments. As a Scrum Master, you help each role understand their accountabilities without overstepping—for example, the team owns how work gets done, while the Product Owner owns what gets built. You also facilitate effective stakeholder collaboration while protecting the team from undue interference.</li>
+      </ul>
+    </section>
+
+    <section id="scrum-events">
+      <h3>3. Scrum Events</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="scrum-master" data-key="scrum-events">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Facilitate effective Scrum ceremonies:</p>
+      <ul>
+        <li>Sprint Planning</li>
+        <li>Daily Scrum</li>
+        <li>Sprint Review</li>
+        <li>Sprint Retrospective</li>
+        <li>Scrum events create regularity and opportunities for inspection and adaptation. The Sprint is a container for all other events, typically 1-4 weeks long. Sprint Planning initiates the Sprint where the team determines what to deliver and how. The Daily Scrum is a 15-minute synchronization for developers to plan the next day's work. The Sprint Review inspects the Increment with stakeholders and adjusts the Product Backlog. The Sprint Retrospective helps the team improve its process. As Scrum Master, you facilitate these events to ensure they're productive and time-boxed—for example, preventing the Daily Scrum from becoming a status meeting, or ensuring the Retrospective leads to actionable improvements. You coach the team on the purpose of each event and help them adapt the ceremonies to their needs while maintaining Scrum's integrity.</li>
+      </ul>
+    </section>
+
+    <section id="scrum-artifacts">
+      <h3>4. Scrum Artifacts</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="scrum-master" data-key="scrum-artifacts">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Work with Scrum's key artifacts:</p>
+      <ul>
+        <li>Product Backlog management</li>
+        <li>Sprint Backlog creation</li>
+        <li>Increment and Definition of Done</li>
+        <li>Transparency in artifacts</li>
+        <li>Scrum artifacts represent work or value to enable transparency and inspection. The Product Backlog is an ordered list of everything needed in the product, constantly refined as more is learned. The Sprint Backlog contains items selected for the current Sprint plus the team's delivery plan. The Increment is the sum of all completed Product Backlog items at the Sprint's end, meeting the Definition of Done—a shared standard for quality. As Scrum Master, you ensure these artifacts are transparent and understood—for example, that the Product Backlog is ordered by value, that the Sprint Backlog is owned by developers, and that the Definition of Done is rigorous enough to maintain quality. You help the Product Owner with backlog refinement techniques and the team with breaking down work into manageable pieces.</li>
+      </ul>
+    </section>
+
+    <section id="servant-leadership">
+      <h3>5. Servant Leadership</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="scrum-master" data-key="servant-leadership">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Develop your servant-leadership skills:</p>
+      <ul>
+        <li>Characteristics of servant-leaders</li>
+        <li>Coaching vs directing</li>
+        <li>Conflict resolution</li>
+        <li>Empowering teams</li>
+        <li>Servant leadership focuses on serving the team's needs to help them perform at their best. Key characteristics include listening, empathy, awareness, persuasion, and commitment to growth. As Scrum Master, you coach rather than command—asking powerful questions to help the team find solutions rather than providing answers. You facilitate conflict resolution by creating safe spaces for discussion and helping team members understand different perspectives. Empowerment means helping the team build decision-making muscles—for example, letting them determine how to address a sprint goal rather than prescribing solutions. You serve the Product Owner by helping with backlog techniques, and the organization by leading Scrum adoption. This leadership style builds team ownership and capability rather than dependence on the Scrum Master.</li>
+      </ul>
+    </section>
+
+    <section id="scrum-challenges">
+      <h3>6. Scrum Master Challenges</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="scrum-master" data-key="scrum-challenges">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Address common Scrum Master difficulties:</p>
+      <ul>
+        <li>Resistance to change</li>
+        <li>Organizational impediments</li>
+        <li>Hybrid Agile-Waterfall environments</li>
+        <li>Measuring Scrum success</li>
+        <li>Scrum Masters often face challenges like resistance to self-organization ("just tell us what to do"), organizational impediments (rigid policies, functional silos), or hybrid environments trying to mix Agile and Waterfall. Addressing resistance requires patience, education, and demonstrating Scrum's benefits through small wins. Organizational impediments may need escalation and creative problem-solving—perhaps finding workarounds while advocating for broader change. In hybrid environments, you help protect the team's Agile practices while finding ways to interface with Waterfall processes. Measuring success goes beyond velocity to focus on value delivery, quality, and team health. As Scrum Master, you maintain a growth mindset through these challenges, viewing each as an opportunity to coach and improve the organization's Agile maturity.</li>
+      </ul>
+    </section>
+
+    <section id="scaling-scrum">
+      <h3>7. Scaling Scrum</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="scrum-master" data-key="scaling-scrum">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Apply Scrum in large or complex environments:</p>
+      <ul>
+        <li>Scrum of Scrums</li>
+        <li>Scaled Agile frameworks overview</li>
+        <li>Coordinating multiple teams</li>
+        <li>Maintaining Agile principles at scale</li>
+        <li>When multiple teams work on the same product, scaling frameworks like Scrum of Scrums (where team representatives coordinate), Nexus, or LeSS provide approaches while maintaining Scrum's essence. Key challenges include minimizing dependencies between teams, ensuring consistent Definition of Done, and coordinating backlog refinement. As Scrum Master in scaled environments, you facilitate cross-team coordination while guarding against over-engineering the process. Scaling works best when teams first master single-team Scrum, then grow organically rather than imposing a large framework prematurely. Regardless of scale, the focus remains on delivering value through working software, with ceremonies and artifacts adapted only as needed to maintain transparency and inspection. Your role includes helping the organization understand that scaling isn't about adding layers of control, but enabling more teams to deliver value effectively.</li>
+      </ul>
+    </section>
+
+    <button id="scrum-master-certificate-btn" class="certificate-btn" onclick="goToCertificate('Scrum Master Essentials')">Get Scrum Master Certificate</button>
+    <div class="course-complete-note" id="scrum-master-complete-note">✅ Scrum Master Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'professional-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('agile-dev');
+      updateProgress('jira');
+      updateProgress('scrum-master');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

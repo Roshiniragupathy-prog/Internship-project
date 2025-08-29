@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Professional Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Cloud Professional Courses</h1>
+
+  <!-- Cloud Adoption Strategies Course -->
+  <div class="course" id="cloud-adoption-course">
+    <h2>Cloud Adoption Strategies</h2>
+    <p class="progress-info" id="cloud-adoption-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="cloud-adoption-progress-message"></p>
+
+    <section id="cloud-intro">
+      <h3>1. Introduction to Cloud</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cloud-adoption" data-key="cloud-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Fundamentals of cloud computing and adoption:</p>
+      <ul>
+        <li>Cloud computing models (IaaS, PaaS, SaaS)</li>
+        <li>Benefits of cloud adoption</li>
+        <li>Cloud service providers overview</li>
+        <li>Cloud deployment models (public, private, hybrid)</li>
+        <li>Cloud computing represents a paradigm shift in how organizations consume and manage IT resources. This introduction covers the essential characteristics of cloud computing: on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service. We explore the three main service models - Infrastructure as a Service (IaaS) provides virtualized computing resources, Platform as a Service (PaaS) offers development environments, and Software as a Service (SaaS) delivers ready-to-use applications. The module also examines deployment models, helping organizations choose between public clouds (shared infrastructure), private clouds (dedicated infrastructure), and hybrid approaches. Key benefits include cost savings through operational expenditure models, scalability to handle variable workloads, and access to cutting-edge technologies without upfront investments.</li>
+      </ul>
+    </section>
+
+    <section id="business-drivers">
+      <h3>2. Business Drivers for Cloud</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cloud-adoption" data-key="business-drivers">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understanding why organizations move to the cloud:</p>
+      <ul>
+        <li>Cost optimization and CAPEX vs OPEX</li>
+        <li>Business agility and time-to-market</li>
+        <li>Digital transformation initiatives</li>
+        <li>Competitive advantage through cloud</li>
+        <li>Organizations adopt cloud computing for various strategic reasons beyond just technology modernization. The shift from capital expenditures (CAPEX) to operational expenditures (OPEX) allows for better financial flexibility and aligns costs with actual usage. Cloud enables unprecedented business agility, letting companies quickly scale resources up or down based on demand, and rapidly deploy new applications or services. Digital transformation initiatives often leverage cloud capabilities like AI, machine learning, and big data analytics that would be prohibitively expensive to implement on-premises. The cloud also supports global expansion with regionally distributed infrastructure, compliance with local regulations, and improved disaster recovery capabilities.</li>
+      </ul>
+    </section>
+
+    <section id="strategy-planning">
+      <h3>3. Strategy and Planning</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cloud-adoption" data-key="strategy-planning">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Developing a comprehensive cloud adoption strategy:</p>
+      <ul>
+        <li>Assessing current IT landscape</li>
+        <li>Cloud readiness assessment</li>
+        <li>Creating a cloud adoption roadmap</li>
+        <li>Stakeholder alignment and buy-in</li>
+        <li>Successful cloud adoption requires careful planning aligned with business objectives. This module guides organizations through assessing their current IT environment, identifying workloads suitable for cloud migration, and evaluating technical and organizational readiness. We cover frameworks for prioritizing migration candidates based on complexity, business value, and technical feasibility. The strategy development process includes defining target architectures, selecting appropriate cloud models, and establishing governance frameworks. Participants learn to create phased adoption roadmaps that balance quick wins with long-term transformation.</li>
+      </ul>
+    </section>
+
+    <section id="org-readiness">
+      <h3>4. Organizational Readiness</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cloud-adoption" data-key="org-readiness">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Preparing your organization for cloud transformation:</p>
+      <ul>
+        <li>Skills assessment and gap analysis</li>
+        <li>Cloud roles and responsibilities</li>
+        <li>Change management strategies</li>
+        <li>Cultural aspects of cloud adoption</li>
+        <li>Technical readiness alone doesn't guarantee successful cloud adoption; organizations must prepare people and processes. This module focuses on assessing current skills against cloud requirements and developing training plans to address gaps. We examine key cloud roles (Cloud Architects, DevOps Engineers, Cloud Security Specialists) and how traditional IT roles evolve in cloud environments. Change management strategies address resistance to change through clear communication, training, and demonstrating quick wins. The cultural shift includes embracing failure as learning opportunities, collaborative cross-functional teams, and continuous improvement mindsets.</li>
+      </ul>
+    </section>
+
+    <section id="migration-frameworks">
+      <h3>5. Migration Frameworks</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cloud-adoption" data-key="migration-frameworks">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Approaches to migrating workloads to the cloud:</p>
+      <ul>
+        <li>6 R's of migration (Rehost, Refactor, Revise, Rebuild, Replace, Retain)</li>
+        <li>Lift-and-shift vs. cloud-native approaches</li>
+        <li>Migration waves and prioritization</li>
+        <li>Tools and services for cloud migration</li>
+        <li>This module provides structured approaches to migrating applications and data to the cloud. The 6 R's framework helps determine the appropriate migration strategy for each workload - from simple rehosting (lift-and-shift) to complete rebuilding as cloud-native applications. We compare the tradeoffs between migration speed and long-term cloud benefits, helping organizations balance quick wins with transformational changes. Migration waves organize workloads into logical groups for phased migration, while tools like AWS Migration Hub, Azure Migrate, and Google Cloud Migrate streamline the process. Practical considerations include dependency mapping, cutover planning, and minimizing business disruption during migration.</li>
+      </ul>
+    </section>
+
+    <section id="governance">
+      <h3>6. Governance in Cloud</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cloud-adoption" data-key="governance">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Establishing cloud governance and controls:</p>
+      <ul>
+        <li>Cloud governance frameworks</li>
+        <li>Cost management and optimization</li>
+        <li>Security and compliance policies</li>
+        <li>Monitoring and auditing</li>
+        <li>Effective governance ensures cloud resources are used securely, efficiently, and in alignment with business objectives. This module covers establishing policies for resource provisioning, identity and access management, and spending controls. Cost management techniques include budgeting, tagging strategies, and right-sizing resources. Security governance addresses shared responsibility models, data protection requirements, and compliance standards (GDPR, HIPAA, PCI DSS). Monitoring and auditing provide visibility into cloud usage and ensure adherence to policies. Cloud Center of Excellence (CCoE) models help institutionalize governance while enabling innovation.</li>
+      </ul>
+    </section>
+
+    <section id="change-management">
+      <h3>7. Change Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cloud-adoption" data-key="change-management">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Managing organizational change during cloud adoption:</p>
+      <ul>
+        <li>Stakeholder communication plans</li>
+        <li>Training and skills development</li>
+        <li>Measuring adoption success</li>
+        <li>Sustaining cloud transformation</li>
+        <li>Cloud adoption fundamentally changes how IT operates and delivers value. This module provides frameworks for managing the people side of cloud transformation. Stakeholder analysis identifies groups affected by the change and their concerns. Communication plans keep all parties informed and engaged throughout the journey. Training programs address both technical skills (cloud platforms, DevOps practices) and new ways of working (Agile, product-oriented teams). Success metrics go beyond technical implementation to measure business outcomes and user adoption. Continuous improvement processes ensure the organization keeps evolving its cloud capabilities.</li>
+      </ul>
+    </section>
+
+    <button id="cloud-adoption-certificate-btn" class="certificate-btn" onclick="goToCertificate('Cloud Adoption Strategies')">Get Cloud Adoption Certificate</button>
+    <div class="course-complete-note" id="cloud-adoption-complete-note">✅ Cloud Adoption Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Cost Management in Cloud Course -->
+  <div class="course" id="cost-management-course">
+    <h2>Cost Management in Cloud</h2>
+    <p class="progress-info" id="cost-management-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="cost-management-progress-message"></p>
+
+    <section id="cost-intro">
+      <h3>1. Introduction to Cloud Cost Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cost-management" data-key="cost-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Fundamentals of cloud financial management:</p>
+      <ul>
+        <li>Cloud cost models and pricing structures</li>
+        <li>Total Cost of Ownership (TCO) analysis</li>
+        <li>Shared responsibility for cost management</li>
+        <li>Cloud financial operations (FinOps) overview</li>
+        <li>Cloud cost management requires understanding the unique economics of cloud computing. This module explains pay-as-you-go pricing, reserved instances, and spot pricing models. TCO analysis compares cloud costs with traditional infrastructure, considering both direct and indirect costs. The shared responsibility model extends to cost management, where cloud providers manage infrastructure costs while customers control resource usage and configuration. FinOps practices bring financial accountability to cloud spending, aligning technical teams with business objectives. Key concepts include unit economics, showback/chargeback models, and the importance of tagging for cost allocation.</li>
+      </ul>
+    </section>
+
+    <section id="pricing">
+      <h3>2. Understanding Cloud Pricing</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cost-management" data-key="pricing">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Navigating cloud provider pricing models:</p>
+      <ul>
+        <li>Compute, storage, and network pricing</li>
+        <li>Data transfer and egress costs</li>
+        <li>Discount options (reserved instances, savings plans)</li>
+        <li>Multi-cloud cost comparisons</li>
+        <li>Cloud pricing can be complex with hundreds of services and pricing variables. This module breaks down pricing components for core services: virtual machines (per-second or per-minute billing), storage (different tiers for access frequency), and networking (especially data egress charges). We examine discount programs like AWS Reserved Instances, Azure Reserved VM Instances, and Google Committed Use Discounts. Pricing calculators and third-party tools help estimate costs and compare providers. The module also covers hidden costs like API requests, managed services premiums, and support plans that can significantly impact total spending.</li>
+      </ul>
+    </section>
+
+    <section id="budgets">
+      <h3>3. Setting Budgets</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cost-management" data-key="budgets">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Creating and managing cloud budgets:</p>
+      <ul>
+        <li>Budgeting methodologies</li>
+        <li>Organizational budget allocation</li>
+        <li>Budget controls and guardrails</li>
+        <li>Anomaly detection</li>
+        <li>Effective budgeting prevents cost overruns while enabling innovation. This module covers top-down (allocated by leadership) and bottom-up (team-estimated) budgeting approaches. We explore allocating budgets by business unit, project, or environment (production vs. development). Budget controls include soft limits (notifications) and hard limits (automatic shutdowns). Anomaly detection identifies unexpected spending patterns early, while forecasting predicts future costs based on usage trends. Practical exercises help create budget templates and implement them using cloud provider tools.</li>
+      </ul>
+    </section>
+
+    <section id="cost-analysis">
+      <h3>4. Cost Analysis Tools</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cost-management" data-key="cost-analysis">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Tools and techniques for cloud cost visibility:</p>
+      <ul>
+        <li>Native cost management consoles</li>
+        <li>Cost allocation tags</li>
+        <li>Third-party cost management tools</li>
+        <li>Custom reporting and dashboards</li>
+        <li>Visibility is the foundation of cost control. This module explores AWS Cost Explorer, Azure Cost Management, and Google Cloud Billing reports. Tagging strategies enable accurate cost allocation to departments, projects, or cost centers. Advanced techniques include custom cost allocation keys and cross-service cost aggregation. Third-party tools provide multi-cloud visibility, advanced analytics, and optimization recommendations. Participants learn to create custom reports and dashboards that highlight key metrics for different stakeholders, from engineers to executives.</li>
+      </ul>
+    </section>
+
+    <section id="optimization">
+      <h3>5. Cost Optimization Techniques</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cost-management" data-key="optimization">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Strategies for reducing cloud costs:</p>
+      <ul>
+        <li>Right-sizing resources</li>
+        <li>Automated scaling</li>
+        <li>Spot and preemptible instances</li>
+        <li>Storage lifecycle policies</li>
+        <li>Cost optimization is an ongoing process, not a one-time activity. This module covers identifying underutilized resources and selecting appropriately sized instances. Auto-scaling matches capacity to actual demand, while spot instances (AWS), low-priority VMs (Azure), and preemptible VMs (GCP) offer significant savings for interruptible workloads. Storage optimization includes tiering (moving less-accessed data to cheaper storage classes) and lifecycle policies for automatic archival or deletion. Other techniques include serverless architectures, containerization, and turning off non-production resources during off-hours.</li>
+      </ul>
+    </section>
+
+    <section id="alerts">
+      <h3>6. Alerts and Thresholds</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cost-management" data-key="alerts">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Proactive cost monitoring and alerting:</p>
+      <ul>
+        <li>Setting cost anomaly alerts</li>
+        <li>Budget threshold notifications</li>
+        <li>Automated response to cost spikes</li>
+        <li>Forecasting future spend</li>
+        <li>Proactive monitoring prevents budget surprises. This module teaches configuring alerts for unusual spending patterns, such as services exceeding typical usage or regions with unexpected activity. Budget threshold notifications warn when spending reaches certain percentages (50%, 75%, 90%) of allocated budgets. Advanced implementations include automated responses to cost spikes, like disabling unused resources or notifying responsible teams. Forecasting tools predict future costs based on historical trends and planned usage changes, helping organizations plan budgets and identify potential overruns early.</li>
+      </ul>
+    </section>
+
+    <section id="enterprise-agreements">
+      <h3>7. Enterprise Agreements</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cost-management" data-key="enterprise-agreements">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Managing cloud costs at enterprise scale:</p>
+      <ul>
+        <li>Enterprise Discount Programs (EDP)</li>
+        <li>Custom pricing agreements</li>
+        <li>Commitment-based discounts</li>
+        <li>Multi-account/multi-project cost management</li>
+        <li>Large organizations have additional cost management options and challenges. Enterprise agreements provide volume discounts but require careful commitment management. This module covers AWS Enterprise Discount Program (EDP), Microsoft Enterprise Agreement (EA), and Google Cloud Committed Use Contracts. We examine strategies for optimizing enterprise-wide spending, including centralized billing, consolidated billing across multiple accounts/projects, and showback/chargeback mechanisms. Participants learn to negotiate with cloud providers, structure enterprise agreements for flexibility, and manage commitments across business units to maximize savings without limiting agility.</li>
+      </ul>
+    </section>
+
+    <button id="cost-management-certificate-btn" class="certificate-btn" onclick="goToCertificate('Cost Management in Cloud')">Get Cost Management Certificate</button>
+    <div class="course-complete-note" id="cost-management-complete-note">✅ Cost Management Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Managing Cloud Teams Course -->
+  <div class="course" id="cloud-teams-course">
+    <h2>Managing Cloud Teams</h2>
+    <p class="progress-info" id="cloud-teams-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="cloud-teams-progress-message"></p>
+
+    <section id="building-teams">
+      <h3>1. Building Cloud Teams</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cloud-teams" data-key="building-teams">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Creating effective cloud teams:</p>
+      <ul>
+        <li>Team structures for cloud operations</li>
+        <li>Skills and competencies required</li>
+        <li>Hiring cloud professionals</li>
+        <li>Building vs. buying talent</li>
+        <li>Cloud computing requires new team structures and skills. This module explores various organizational models: centralized cloud teams, embedded cloud experts, and hybrid approaches. We identify key cloud competencies across technical (cloud platforms, infrastructure as code, security) and soft skills (collaboration, adaptability). Hiring strategies address the competitive cloud talent market, including evaluating certifications vs. experience. Upskilling existing staff through training programs and hands-on cloud adoption often proves more sustainable than relying solely on external hiring. The module also covers team sizing, balancing generalists and specialists, and creating career paths for cloud professionals.</li>
+      </ul>
+    </section>
+
+    <section id="team-roles">
+      <h3>2. Cloud Team Roles</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cloud-teams" data-key="team-roles">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Key roles in cloud teams:</p>
+      <ul>
+        <li>Cloud architects</li>
+        <li>DevOps engineers</li>
+        <li>Site reliability engineers (SRE)</li>
+        <li>Cloud security specialists</li>
+        <li>Modern cloud teams require clearly defined but flexible roles. Cloud architects design overall solutions balancing technical and business requirements. DevOps engineers bridge development and operations, implementing CI/CD pipelines and infrastructure as code. SREs apply software engineering to operations problems, focusing on reliability and automation. Cloud security specialists ensure compliance and protect cloud environments. Other roles include cloud financial analysts (FinOps), data engineers, and platform engineers. This module clarifies responsibilities, required skills, and collaboration patterns between roles. We also examine how traditional IT roles (network engineers, DBAs) evolve in cloud environments, often requiring broader skill sets and more automation expertise.</li>
+      </ul>
+    </section>
+
+    <section id="collaboration-tools">
+      <h3>3. Remote Collaboration Tools</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cloud-teams" data-key="collaboration-tools">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Tools for distributed cloud teams:</p>
+      <ul>
+        <li>Communication platforms</li>
+        <li>Documentation and knowledge sharing</li>
+        <li>Pair programming and collaborative coding</li>
+        <li>Incident management tools</li>
+        <li>Cloud teams often work distributed across locations and time zones. This module evaluates tools for asynchronous communication (Slack, Microsoft Teams), documentation (Confluence, Notion), and collaborative development (GitHub Codespaces, VS Code Live Share). Incident management tools like PagerDuty and OpsGenie ensure reliable response to cloud outages. We examine best practices for remote standups, virtual whiteboarding, and maintaining team cohesion without physical proximity. Security considerations for remote work include secure access to cloud environments and protecting sensitive credentials. The module also covers measuring remote team productivity and identifying when teams need additional support or tools.</li>
+      </ul>
+    </section>
+
+    <section id="agile-practices">
+      <h3>4. Agile Practices for Cloud</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cloud-teams" data-key="agile-practices">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Applying Agile methodologies to cloud teams:</p>
+      <ul>
+        <li>Scrum for cloud development</li>
+        <li>Kanban for cloud operations</li>
+        <li>DevOps and Agile integration</li>
+        <li>Continuous improvement cycles</li>
+        <li>Agile methodologies complement cloud's iterative nature. This module adapts Scrum for cloud development, with sprints focused on delivering cloud-native features or infrastructure improvements. Kanban works well for cloud operations teams managing ongoing work like incidents and service requests. DevOps extends Agile principles to operations, emphasizing automation and continuous delivery. Retrospectives and blameless postmortems foster continuous improvement in both technical systems and team processes. We explore metrics like lead time, deployment frequency, and mean time to recovery (MTTR) that measure cloud team agility. Practical patterns include feature flags for gradual rollouts, canary deployments, and A/B testing in cloud environments.</li>
+      </ul>
+    </section>
+
+    <section id="measuring-productivity">
+      <h3>5. Measuring Team Productivity</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cloud-teams" data-key="measuring-productivity">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Metrics for cloud team performance:</p>
+      <ul>
+        <li>Engineering productivity metrics</li>
+        <li>Cloud-specific KPIs</li>
+        <li>Balancing velocity and quality</li>
+        <li>Team health indicators</li>
+        <li>Measuring cloud team productivity requires balanced metrics that consider both output and outcomes. Engineering metrics include deployment frequency, lead time for changes, and change failure rate. Cloud-specific KPIs track cost efficiency, resource utilization, and availability. We caution against vanity metrics like lines of code or story points that can incentivize the wrong behaviors. Team health surveys assess job satisfaction, burnout risk, and collaboration effectiveness. The module provides frameworks for setting meaningful goals, conducting performance reviews in technical teams, and creating improvement plans based on metrics. We emphasize that metrics should inform conversations, not replace them, and should never be used punitively.</li>
+      </ul>
+    </section>
+
+    <section id="communication-strategies">
+      <h3>6. Communication Strategies</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cloud-teams" data-key="communication-strategies">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Effective communication in cloud teams:</p>
+      <ul>
+        <li>Technical documentation standards</li>
+        <li>Runbooks and operational procedures</li>
+        <li>Stakeholder communication</li>
+        <li>Cross-team collaboration</li>
+        <li>Clear communication prevents misunderstandings in complex cloud environments. This module establishes standards for architecture decision records (ADRs), infrastructure documentation, and API specifications. Runbooks provide step-by-step operational procedures for common tasks and incidents. Stakeholder communication translates technical cloud concepts for business leaders, focusing on value and risk management. Cross-team collaboration patterns include platform teams supporting product teams, cloud centers of excellence, and community of practice groups. We cover meeting strategies that respect engineers' time, writing effective asynchronous updates, and conducting productive postmortems that lead to real improvements.</li>
+      </ul>
+    </section>
+
+    <section id="conflict-resolution">
+      <h3>7. Handling Conflict Remotely</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cloud-teams" data-key="conflict-resolution">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Managing team conflicts in distributed environments:</p>
+      <ul>
+        <li>Identifying conflict sources in cloud teams</li>
+        <li>Virtual conflict resolution techniques</li>
+        <li>Building psychological safety</li>
+        <li>Managing stress in high-pressure cloud environments</li>
+        <li>Cloud teams face unique conflict sources like on-call fatigue, blame over outages, or disagreements about technical approaches. This module provides frameworks for identifying conflict early in remote settings where cues are less visible. Virtual resolution techniques include active listening, separating people from problems, and focusing on interests rather than positions. Psychological safety enables teams to admit mistakes and propose ideas without fear. We address stress management for teams handling production incidents and 24/7 operations. Scenario-based exercises help practice difficult conversations about performance issues, architectural disagreements, or workload distribution in cloud teams.</li>
+      </ul>
+    </section>
+
+    <button id="cloud-teams-certificate-btn" class="certificate-btn" onclick="goToCertificate('Managing Cloud Teams')">Get Cloud Teams Certificate</button>
+    <div class="course-complete-note" id="cloud-teams-complete-note">✅ Cloud Teams Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'cloud-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('cloud-adoption');
+      updateProgress('cost-management');
+      updateProgress('cloud-teams');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps Professional Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>DevOps Professional Courses</h1>
+
+  <!-- CI/CD with Jenkins Course -->
+  <div class="course" id="jenkins-course">
+    <h2>CI/CD with Jenkins</h2>
+    <p class="progress-info" id="jenkins-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="jenkins-progress-message"></p>
+
+    <section id="jenkins-overview">
+      <h3>1. Jenkins Overview</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jenkins" data-key="jenkins-overview">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the fundamentals of Jenkins:</p>
+      <ul>
+        <li>What is Jenkins and its role in CI/CD</li>
+        <li>Key features and capabilities</li>
+        <li>Jenkins architecture and components</li>
+        <li>Benefits of using Jenkins</li>
+        <li>Jenkins is an open-source automation server that enables developers to reliably build, test, and deploy their software. As a leading CI/CD tool, Jenkins provides hundreds of plugins to support building, deploying and automating any project. It serves as the backbone of modern DevOps pipelines, allowing teams to implement continuous integration by automatically building and testing code changes. Jenkins supports continuous delivery by automating the deployment process to various environments. Its distributed architecture allows it to handle projects of any size by distributing workloads across multiple machines. With its extensive plugin ecosystem, Jenkins integrates with virtually every tool in the DevOps toolchain, from version control systems to deployment platforms.</li>
+      </ul>
+    </section>
+
+    <section id="installing-jenkins">
+      <h3>2. Installing Jenkins</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jenkins" data-key="installing-jenkins">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Set up Jenkins in your environment:</p>
+      <ul>
+        <li>System requirements and prerequisites</li>
+        <li>Installation methods (native, Docker, Kubernetes)</li>
+        <li>Initial setup and configuration</li>
+        <li>Securing your Jenkins instance</li>
+        <li>Jenkins can be installed on various platforms including Windows, Linux, and macOS, or run in containerized environments like Docker. The installation process typically involves downloading the appropriate package for your system, running the installer, and completing the initial setup wizard. For production environments, it's recommended to run Jenkins on a dedicated server or in a container orchestration platform like Kubernetes. After installation, the first-run wizard guides you through creating an admin user and installing recommended plugins. Security configuration includes setting up authentication, configuring authorization strategies, and setting up HTTPS. Proper resource allocation is important - Jenkins requires adequate memory and CPU, especially when running multiple builds concurrently.</li>
+      </ul>
+    </section>
+
+    <section id="jenkins-pipelines">
+      <h3>3. Jenkins Pipelines</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jenkins" data-key="jenkins-pipelines">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create and manage Jenkins pipelines:</p>
+      <ul>
+        <li>Pipeline concepts and benefits</li>
+        <li>Declarative vs Scripted pipelines</li>
+        <li>Writing pipeline scripts (Jenkinsfile)</li>
+        <li>Pipeline syntax and structure</li>
+        <li>Jenkins Pipelines are a suite of plugins that support implementing and integrating continuous delivery pipelines into Jenkins. A Pipeline is a user-defined model of the CD pipeline, expressed as code (typically in a Jenkinsfile) and checked into source control. Declarative Pipeline provides a simplified, opinionated syntax for defining pipelines, while Scripted Pipeline offers more flexibility with a full Groovy-based DSL. Pipelines consist of stages (logical divisions of work) and steps (individual tasks within stages). Key features include: the ability to restart from specific stages, parallel execution, integration with various tools, and visualization of the entire pipeline.</li>
+      </ul>
+    </section>
+
+    <section id="configuring-jobs">
+      <h3>4. Configuring Jobs</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jenkins" data-key="configuring-jobs">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Set up and manage Jenkins jobs:</p>
+      <ul>
+        <li>Different job types (Freestyle, Pipeline, etc.)</li>
+        <li>Parameterized builds</li>
+        <li>Build triggers and scheduling</li>
+        <li>Post-build actions and artifacts</li>
+        <li>Jenkins provides several job types to accommodate different needs. Freestyle projects offer a simple, UI-based approach for basic builds. Pipeline jobs use Jenkinsfiles for complex workflows. Multi-configuration jobs run builds across multiple environments in parallel. When configuring jobs, you can define source code locations, build triggers, build steps, and post-build actions. Parameterized builds allow runtime inputs that customize build behavior. Environment variables can be injected to provide context to builds. Workspace management ensures clean environments for reproducible builds.</li>
+      </ul>
+    </section>
+
+    <section id="integrating-git">
+      <h3>5. Integrating with Git</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jenkins" data-key="integrating-git">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Connect Jenkins with Git repositories:</p>
+      <ul>
+        <li>Setting up Git plugins</li>
+        <li>Configuring webhooks for automatic builds</li>
+        <li>Branch source configuration</li>
+        <li>Handling merge conflicts</li>
+        <li>Jenkins integrates seamlessly with Git version control systems to enable automated builds triggered by code changes. The Git plugin allows Jenkins to clone repositories, check out branches, and detect new commits. Webhooks can be configured to notify Jenkins immediately when changes are pushed, enabling true continuous integration. For projects with multiple branches, Jenkins can be configured to automatically create jobs for each branch or specific branch naming patterns. Credentials management ensures secure access to private repositories. Advanced configurations include shallow cloning to save time and space, submodule support, and custom merge strategies.</li>
+      </ul>
+    </section>
+
+    <section id="automated-builds">
+      <h3>6. Automated Builds</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jenkins" data-key="automated-builds">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement automated build processes:</p>
+      <ul>
+        <li>Build tools integration (Maven, Gradle, etc.)</li>
+        <li>Dependency management</li>
+        <li>Build environment configuration</li>
+        <li>Build optimization techniques</li>
+        <li>Jenkins supports all major build tools through dedicated plugins or command-line execution. Builds can be configured to run in isolated environments using containers or virtual machines to ensure consistency. Dependency management ensures build reproducibility by caching dependencies or using tools like Artifactory. Parallel build execution reduces overall build time for large projects. Build pipelines can be optimized through techniques like incremental builds, distributed builds across multiple agents, and artifact caching. Build status visualization helps teams quickly identify problems.</li>
+      </ul>
+    </section>
+
+    <section id="notifications-reports">
+      <h3>7. Notifications & Reports</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jenkins" data-key="notifications-reports">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Configure alerts and reporting in Jenkins:</p>
+      <ul>
+        <li>Email and chat notifications</li>
+        <li>Test reporting and visualization</li>
+        <li>Code quality metrics</li>
+        <li>Build trend analysis</li>
+        <li>Jenkins provides extensive reporting capabilities to keep teams informed about build status and code quality. Notifications can be sent via email, Slack, Microsoft Teams, or other collaboration tools when builds fail or recover. Test results are aggregated and visualized to track test coverage and failure trends over time. Code quality plugins integrate with tools like SonarQube to analyze code metrics. Build trend charts show historical performance, helping identify patterns or degradation in build times. Custom dashboards can be created to display key metrics relevant to different team members.</li>
+      </ul>
+    </section>
+
+    <button id="jenkins-certificate-btn" class="certificate-btn" onclick="goToCertificate('CI/CD with Jenkins')">Get Jenkins Certificate</button>
+    <div class="course-complete-note" id="jenkins-complete-note">✅ Jenkins Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Kubernetes Hands-on Course -->
+  <div class="course" id="kubernetes-course">
+    <h2>Kubernetes Hands-on</h2>
+    <p class="progress-info" id="kubernetes-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="kubernetes-progress-message"></p>
+
+    <section id="kubernetes-basics">
+      <h3>1. Kubernetes Basics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="kubernetes" data-key="kubernetes-basics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand Kubernetes fundamentals:</p>
+      <ul>
+        <li>Container orchestration concepts</li>
+        <li>Kubernetes architecture and components</li>
+        <li>Cluster structure and nodes</li>
+        <li>Kubernetes API and objects</li>
+        <li>Kubernetes is an open-source container orchestration platform that automates deployment, scaling, and management of containerized applications. At its core, Kubernetes provides a framework to run distributed systems resiliently, handling scaling and failover for applications. The control plane components (API server, scheduler, controller manager, etcd) manage the cluster state, while worker nodes run the actual workloads. Kubernetes objects like Pods, Deployments, and Services abstract away infrastructure details, allowing developers to focus on application needs. The declarative API enables users to specify desired state while Kubernetes works to maintain that state automatically. Kubernetes can run on various infrastructures from local development machines to cloud providers and bare-metal servers.</li>
+      </ul>
+    </section>
+
+    <section id="pods-deployments">
+      <h3>2. Pods and Deployments</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="kubernetes" data-key="pods-deployments">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Work with basic Kubernetes workloads:</p>
+      <ul>
+        <li>Pod concepts and lifecycle</li>
+        <li>Creating and managing deployments</li>
+        <li>ReplicaSets and scaling</li>
+        <li>Rolling updates and rollbacks</li>
+        <li>Pods are the smallest deployable units in Kubernetes, typically running one or more tightly coupled containers. Deployments provide declarative updates for Pods and ReplicaSets, enabling features like rolling updates, rollbacks, and scaling. A ReplicaSet ensures a specified number of pod replicas are running at any time. Deployments manage ReplicaSets to enable sophisticated update strategies while maintaining application availability. Rolling updates gradually replace old pods with new ones, while rollbacks allow reverting to previous versions if issues arise. Horizontal Pod Autoscaling can automatically adjust the number of replicas based on CPU utilization or custom metrics.</li>
+      </ul>
+    </section>
+
+    <section id="services-networking">
+      <h3>3. Services and Networking</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="kubernetes" data-key="services-networking">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Configure networking in Kubernetes:</p>
+      <ul>
+        <li>Service types and use cases</li>
+        <li>ClusterIP, NodePort, and LoadBalancer</li>
+        <li>DNS and service discovery</li>
+        <li>Network policies and security</li>
+        <li>Kubernetes Services provide stable IP addresses and DNS names for dynamic sets of Pods, enabling loose coupling between microservices. ClusterIP services provide internal cluster communication, NodePort exposes services on node IPs, and LoadBalancer integrates with cloud providers' load balancers. Ingress resources provide HTTP-level routing and SSL termination. Kubernetes includes a built-in DNS service for automatic service discovery. Network Policies allow fine-grained control over pod-to-pod communication. The Container Network Interface (CNI) enables various networking solutions to be plugged into Kubernetes, supporting different network topologies and policies.</li>
+      </ul>
+    </section>
+
+    <section id="configmaps-secrets">
+      <h3>4. ConfigMaps and Secrets</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="kubernetes" data-key="configmaps-secrets">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage configuration data in Kubernetes:</p>
+      <ul>
+        <li>Creating and using ConfigMaps</li>
+        <li>Managing sensitive data with Secrets</li>
+        <li>Environment variables vs mounted volumes</li>
+        <li>Security best practices</li>
+        <li>ConfigMaps allow decoupling configuration artifacts from container images, making applications portable across environments. They can store configuration as key-value pairs or entire configuration files. Secrets are similar but specifically designed to hold sensitive data like passwords and API keys. Both can be exposed to containers as environment variables or mounted as files in volumes. Best practices include: using separate ConfigMaps for different environments, avoiding hardcoded values in manifests, rotating secrets regularly, and considering external secret management solutions for enhanced security. RBAC policies should limit access to sensitive configuration data.</li>
+      </ul>
+    </section>
+
+    <section id="volumes-storage">
+      <h3>5. Volumes and Storage</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="kubernetes" data-key="volumes-storage">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement persistent storage in Kubernetes:</p>
+      <ul>
+        <li>Volume types and use cases</li>
+        <li>PersistentVolumes and PersistentVolumeClaims</li>
+        <li>Storage classes and dynamic provisioning</li>
+        <li>StatefulSets for stateful applications</li>
+        <li>Kubernetes volumes enable data persistence beyond container lifecycles. PersistentVolumes (PVs) represent storage resources in the cluster, while PersistentVolumeClaims (PVCs) request storage with specific requirements. StorageClasses enable dynamic provisioning of storage. StatefulSets manage stateful applications, providing stable network identities and persistent storage. Volume types include hostPath (development only), NFS, cloud provider volumes (EBS, Azure Disk, GCE PD), and distributed storage solutions (Ceph, GlusterFS). Data recovery strategies should be considered for critical data, including regular snapshots and backups.</li>
+      </ul>
+    </section>
+
+    <section id="helm-packages">
+      <h3>6. Helm and Package Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="kubernetes" data-key="helm-packages">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage Kubernetes applications with Helm:</p>
+      <ul>
+        <li>Helm architecture and components</li>
+        <li>Creating and using charts</li>
+        <li>Chart repositories and releases</li>
+        <li>Template functions and values</li>
+        <li>Helm is the package manager for Kubernetes, allowing applications to be defined, installed, and upgraded as charts. Charts are packages of pre-configured Kubernetes resources that can be parameterized. Helm consists of a client (helm) and server component (Tiller in v2, removed in v3). Charts can be stored in repositories and shared across teams. Helm templates use Go templating language with access to built-in functions for string manipulation, math operations, and Kubernetes-specific helpers. Values files allow customization of chart deployments for different environments. Helm hooks enable operations at specific points in the release lifecycle.</li>
+      </ul>
+    </section>
+
+    <section id="monitoring-logging">
+      <h3>7. Monitoring and Logging</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="kubernetes" data-key="monitoring-logging">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement observability in Kubernetes:</p>
+      <ul>
+        <li>Metrics collection with Metrics Server</li>
+        <li>Cluster monitoring solutions</li>
+        <li>Log aggregation strategies</li>
+        <li>Distributed tracing</li>
+        <li>Kubernetes provides built-in monitoring through the Metrics API and Metrics Server for basic resource metrics. More comprehensive monitoring solutions like Prometheus can collect and store metrics from Kubernetes components and applications. The Kubernetes dashboard provides a web-based UI for cluster management. For logging, the standard approach is to aggregate logs from all containers using solutions like Fluentd, Elasticsearch, and Kibana (EFK stack). Distributed tracing tools like Jaeger help track requests across microservices. Alerting should be configured for critical cluster and application metrics. Monitoring should cover both infrastructure (node health, resource usage) and application-level metrics (request rates, error rates, latency).</li>
+      </ul>
+    </section>
+
+    <button id="kubernetes-certificate-btn" class="certificate-btn" onclick="goToCertificate('Kubernetes Hands-on')">Get Kubernetes Certificate</button>
+    <div class="course-complete-note" id="kubernetes-complete-note">✅ Kubernetes Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Monitoring with Prometheus Course -->
+  <div class="course" id="prometheus-course">
+    <h2>Monitoring with Prometheus</h2>
+    <p class="progress-info" id="prometheus-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="prometheus-progress-message"></p>
+
+    <section id="prometheus-intro">
+      <h3>1. Introduction to Prometheus</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="prometheus" data-key="prometheus-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand Prometheus fundamentals:</p>
+      <ul>
+        <li>What is Prometheus and its architecture</li>
+        <li>Time series data model</li>
+        <li>Pull vs push monitoring</li>
+        <li>Prometheus use cases and limitations</li>
+        <li>Prometheus is an open-source systems monitoring and alerting toolkit originally built at SoundCloud. It collects and stores metrics as time series data, meaning metrics include a timestamp when recorded. The Prometheus server scrapes metrics from configured targets at defined intervals, evaluates rule expressions, and can trigger alerts. Key components include the main server (for scraping and storing), client libraries (for instrumenting code), push gateway (for short-lived jobs), and exporters (for existing systems). Prometheus is particularly well-suited for recording purely numeric time series, monitoring highly dynamic service-oriented architectures, and supporting multi-dimensional data collection and querying. It works best for metrics rather than event logging or tracing.</li>
+      </ul>
+    </section>
+
+    <section id="setting-up-prometheus">
+      <h3>2. Setting Up Prometheus</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="prometheus" data-key="setting-up-prometheus">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Install and configure Prometheus:</p>
+      <ul>
+        <li>Installation methods (binaries, containers, packages)</li>
+        <li>Configuration file structure</li>
+        <li>Scrape configurations and targets</li>
+        <li>Service discovery options</li>
+        <li>Prometheus can be installed via precompiled binaries, Docker images, or system packages. The main configuration file defines scrape configurations (which endpoints to monitor at what intervals), recording rules, and alerting rules. Targets can be statically defined or discovered dynamically using service discovery mechanisms (Kubernetes, Consul, AWS EC2, etc.). The Prometheus server should be configured with appropriate retention periods for time series data based on storage capacity. Security considerations include configuring TLS for scraped endpoints and basic authentication for the Prometheus web UI. Resource limits should be set to prevent excessive memory usage during query execution.</li>
+      </ul>
+    </section>
+
+    <section id="metrics-instrumentation">
+      <h3>3. Metrics and Instrumentation</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="prometheus" data-key="metrics-instrumentation">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement metrics in your applications:</p>
+      <ul>
+        <li>Metric types (Counter, Gauge, Histogram, Summary)</li>
+        <li>Client libraries for different languages</li>
+        <li>Instrumentation best practices</li>
+        <li>Exporters for existing systems</li>
+        <li>Prometheus supports four metric types: Counters (monotonically increasing values), Gauges (values that can go up or down), Histograms (bucketed observations), and Summaries (similar to histograms but client-side calculated quantiles). Official client libraries exist for Go, Java, Python, and Ruby, with unofficial libraries for other languages. Instrumentation should focus on key service-level metrics (request rates, error rates, latency) and resource metrics (CPU, memory). Exporters allow monitoring of existing systems like databases, hardware, and third-party services by converting their metrics to Prometheus format. Metric naming should follow conventions (snake_case, units in suffixes) and labels should be used judiciously to avoid high cardinality.</li>
+      </ul>
+    </section>
+
+    <section id="promql-queries">
+      <h3>4. Writing PromQL Queries</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="prometheus" data-key="promql-queries">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Query data with PromQL:</p>
+      <ul>
+        <li>PromQL syntax and operators</li>
+        <li>Filtering and aggregation</li>
+        <li>Rate calculations and counters</li>
+        <li>Recording rules for common queries</li>
+        <li>PromQL (Prometheus Query Language) allows selecting and aggregating time series data in real time. Basic queries can select metrics by name and filter using label matchers. Aggregation operators (sum, avg, min, max, etc.) combine multiple series. The rate() function is crucial for counters, calculating per-second increase over time ranges. Recording rules allow precomputing frequently needed or expensive queries. Alerting rules use PromQL expressions to define alert conditions. Functions provide capabilities for prediction (predict_linear), smoothing (holt_winters), and mathematical operations. Query results can be visualized in the expression browser or integrated dashboards. Understanding PromQL is essential for creating meaningful alerts and visualizations.</li>
+      </ul>
+    </section>
+
+    <section id="alerting-rules">
+      <h3>5. Alerting Rules</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="prometheus" data-key="alerting-rules">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Configure alerts in Prometheus:</p>
+      <ul>
+        <li>Alerting rule syntax</li>
+        <li>Alert severity levels</li>
+        <li>Alertmanager configuration</li>
+        <li>Notification receivers and routing</li>
+        <li>Prometheus alerting rules define conditions that trigger alerts using PromQL expressions. Each rule includes an alert name, expression, optional duration the condition must persist, and labels/annotations for context. Alertmanager handles alerts by deduplicating, grouping, and routing them to receivers (email, Slack, PagerDuty, etc.). Routing trees can route different alerts to different teams based on labels. Inhibition rules suppress certain alerts when others are firing to prevent notification storms. Alert templates customize notification content with relevant metric values and context. Best practices include: setting meaningful alert thresholds, avoiding alert fatigue, including runbook links in annotations, and regularly reviewing alert effectiveness.</li>
+      </ul>
+    </section>
+
+    <section id="exporters-integrations">
+      <h3>6. Exporters and Integrations</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="prometheus" data-key="exporters-integrations">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Extend Prometheus monitoring:</p>
+      <ul>
+        <li>Common exporters (Node, Blackbox, SNMP, etc.)</li>
+        <li>Writing custom exporters</li>
+        <li>Service discovery integrations</li>
+        <li>Remote storage options</li>
+        <li>Exporters bridge Prometheus with systems that don't natively expose Prometheus metrics. The Node Exporter provides hardware and OS metrics. Blackbox Exporter probes endpoints for availability and response metrics. Other exporters exist for databases, message queues, web servers, and cloud services. Custom exporters can be written in any language that exposes metrics via HTTP in Prometheus format. Service discovery integrations automatically detect monitoring targets in dynamic environments. For long-term storage, Prometheus can integrate with remote storage systems like Thanos, Cortex, or M3DB. The Pushgateway allows ephemeral jobs to expose metrics before terminating. Federation enables hierarchical monitoring architectures.</li>
+      </ul>
+    </section>
+
+    <section id="grafana-visualization">
+      <h3>7. Visualization with Grafana</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="prometheus" data-key="grafana-visualization">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create dashboards with Grafana:</p>
+      <ul>
+        <li>Grafana setup and configuration</li>
+        <li>Connecting Prometheus as data source</li>
+        <li>Dashboard design best practices</li>
+        <li>Variables and templating</li>
+        <li>Grafana is a popular open-source platform for visualizing time series data from Prometheus and other sources. After setting up Grafana and adding Prometheus as a data source, users can create dashboards with various panel types (graphs, gauges, tables, etc.). Effective dashboards follow principles like: showing related metrics together, using appropriate visualizations, including thresholds and annotations, and organizing for different audiences (operations vs business). Dashboard variables enable interactive exploration of data across different services or environments. Grafana supports alerting based on dashboard queries, though Prometheus alerting is typically preferred for more complex rules. Dashboards can be exported as JSON and shared across teams or publicly in the Grafana dashboard repository.</li>
+      </ul>
+    </section>
+
+    <button id="prometheus-certificate-btn" class="certificate-btn" onclick="goToCertificate('Monitoring with Prometheus')">Get Prometheus Certificate</button>
+    <div class="course-complete-note" id="prometheus-complete-note">✅ Prometheus Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'devops-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('jenkins');
+      updateProgress('kubernetes');
+      updateProgress('prometheus');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

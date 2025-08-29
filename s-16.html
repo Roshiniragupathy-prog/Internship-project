@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Professional Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Data Professional Courses</h1>
+
+  <!-- BigQuery for Analysts Course -->
+  <div class="course" id="bigquery-course">
+    <h2>BigQuery for Analysts</h2>
+    <p class="progress-info" id="bigquery-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="bigquery-progress-message"></p>
+
+    <section id="bigquery-basics">
+      <h3>1. BigQuery Basics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="bigquery" data-key="bigquery-basics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Introduction to Google BigQuery fundamentals:</p>
+      <ul>
+        <li>Overview of BigQuery architecture</li>
+        <li>Serverless data warehouse concepts</li>
+        <li>BigQuery web UI and command-line tools</li>
+        <li>Understanding projects, datasets, and tables</li>
+        <li>BigQuery is Google's fully-managed, serverless data warehouse that enables scalable analysis over petabytes of data. It uses a columnar storage format and a tree architecture that makes queries fast and cost-effective. Analysts can run SQL queries on massive datasets without managing infrastructure. The service automatically scales to handle any size dataset and executes queries using Google's infrastructure. BigQuery separates storage and compute, allowing them to scale independently. It supports both batch and streaming data ingestion, with data stored in Google's proprietary columnar format for efficient querying. The web UI provides an easy way to run queries, while the command-line tool and client libraries offer programmatic access. Understanding these fundamentals helps analysts work efficiently with BigQuery's unique architecture and capabilities.</li>
+      </ul>
+    </section>
+
+    <section id="setting-datasets">
+      <h3>2. Setting Up Datasets</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="bigquery" data-key="setting-datasets">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Creating and managing datasets in BigQuery:</p>
+      <ul>
+        <li>Creating new datasets and tables</li>
+        <li>Data loading methods (batch, streaming)</li>
+        <li>Table schema design best practices</li>
+        <li>Partitioning and clustering strategies</li>
+        <li>Datasets in BigQuery are top-level containers for tables and views. When setting up datasets, analysts should consider logical grouping of related data, access control requirements, and geographic location for data storage. BigQuery supports various data loading methods including batch loading from Cloud Storage, streaming inserts, and federated queries. Schema design is crucial for performance and cost optimization - analysts should define appropriate data types, consider nested and repeated fields for hierarchical data, and plan for schema evolution. Partitioning tables (by time or integer range) and clustering (organizing data based on column values) can significantly improve query performance and reduce costs. Proper dataset setup establishes a foundation for efficient analysis while controlling costs through optimized storage and query patterns.</li>
+      </ul>
+    </section>
+
+    <section id="writing-sql">
+      <h3>3. Writing SQL in BigQuery</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="bigquery" data-key="writing-sql">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>SQL techniques specific to BigQuery:</p>
+      <ul>
+        <li>Standard SQL vs legacy SQL</li>
+        <li>BigQuery-specific functions and syntax</li>
+        <li>Working with arrays and structs</li>
+        <li>Query optimization techniques</li>
+        <li>BigQuery supports Standard SQL (ANSI-compliant) with extensions for working with semi-structured data. Analysts should use Standard SQL for new projects as it offers better performance and more features. BigQuery provides specialized functions for working with geographic data (GIS functions), machine learning (BigQuery ML), and JSON data. The array and struct data types allow storing complex hierarchical data directly in tables. Query optimization techniques include selecting only needed columns, using WHERE clauses to filter early, and leveraging partitioning to scan less data. Understanding BigQuery's SQL dialect and capabilities enables analysts to write more efficient queries and handle complex data structures that would require multiple steps in traditional databases.</li>
+      </ul>
+    </section>
+
+    <section id="working-tables">
+      <h3>4. Working with Tables</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="bigquery" data-key="working-tables">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Advanced table operations in BigQuery:</p>
+      <ul>
+        <li>Table copy and snapshot operations</li>
+        <li>Time travel (accessing historical data)</li>
+        <li>External tables and federated queries</li>
+        <li>Materialized views</li>
+        <li>BigQuery provides powerful table management capabilities beyond basic CRUD operations. Table snapshots preserve point-in-time copies of data without additional storage costs until changes occur. The time travel feature allows querying data as it existed up to 7 days in the past. External tables enable querying data stored in Google Cloud Storage, Google Drive, or other databases without loading into BigQuery. Materialized views pre-compute and store query results for improved performance while being automatically maintained as base tables change. These advanced features help analysts work more efficiently with large datasets while optimizing costs. Understanding these capabilities allows for implementing sophisticated data architectures directly within BigQuery.</li>
+      </ul>
+    </section>
+
+    <section id="analytics-functions">
+      <h3>5. Analytics Functions</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="bigquery" data-key="analytics-functions">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Advanced analytical capabilities:</p>
+      <ul>
+        <li>Window functions and analytical queries</li>
+        <li>Statistical analysis functions</li>
+        <li>Geospatial analysis</li>
+        <li>User-defined functions (JavaScript, SQL)</li>
+        <li>BigQuery provides comprehensive analytical functions for sophisticated data analysis. Window functions enable calculations across related rows without collapsing groups (e.g., running totals, rankings). Statistical functions support correlation, regression, and distribution analysis. Geospatial functions allow processing geographic data and performing GIS operations. For specialized calculations, analysts can create user-defined functions in JavaScript or SQL. These analytical capabilities enable complex data investigations directly in BigQuery without moving data to other systems. Mastering these functions allows analysts to perform advanced analytics while leveraging BigQuery's scalable processing power, often with simpler code than equivalent solutions in other platforms.</li>
+      </ul>
+    </section>
+
+    <section id="performance-optimization">
+      <h3>6. Performance Optimization</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="bigquery" data-key="performance-optimization">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Techniques to improve query performance:</p>
+      <ul>
+        <li>Query execution plan analysis</li>
+        <li>Slot utilization and resource management</li>
+        <li>Best practices for joins and subqueries</li>
+        <li>Caching strategies</li>
+        <li>Optimizing BigQuery performance requires understanding its distributed execution model. Analyzing query execution plans helps identify expensive operations. Slot utilization insights show how computational resources are allocated. Join strategies like placing larger tables on the right side can improve performance. BigQuery automatically caches results, but analysts can leverage materialized views for frequently used aggregations. Partition pruning and cluster elimination reduce data scanned. Proper denormalization (using nested/repeated fields) often outperforms normalized schemas in BigQuery. These optimization techniques help control costs while improving query responsiveness, especially important when working with massive datasets where small improvements can translate to significant savings.</li>
+      </ul>
+    </section>
+
+    <section id="exporting-reporting">
+      <h3>7. Exporting and Reporting</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="bigquery" data-key="exporting-reporting">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Sharing results and integrating with other tools:</p>
+      <ul>
+        <li>Exporting query results to various formats</li>
+        <li>Connecting visualization tools (Data Studio, Tableau)</li>
+        <li>Scheduled queries and query automation</li>
+        <li>Sharing datasets and authorized views</li>
+        <li>BigQuery integrates with various tools for sharing and visualizing results. Analysts can export data to Google Sheets, CSV, JSON, or Avro formats. Direct connections to visualization tools like Looker (formerly Data Studio) and Tableau enable interactive dashboards. Scheduled queries automate regular reporting tasks. Authorized views allow sharing specific data subsets without exposing entire tables. BigQuery's BI Engine provides sub-second response times for dashboards. These capabilities help analysts transition from data exploration to production reporting while maintaining appropriate data governance. Understanding these features ensures analysis results can be effectively shared with stakeholders across the organization.</li>
+      </ul>
+    </section>
+
+    <button id="bigquery-certificate-btn" class="certificate-btn" onclick="goToCertificate('BigQuery for Analysts')">Get BigQuery Certificate</button>
+    <div class="course-complete-note" id="bigquery-complete-note">✅ BigQuery Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Cloud Data Warehousing Course -->
+  <div class="course" id="dw-course">
+    <h2>Cloud Data Warehousing</h2>
+    <p class="progress-info" id="dw-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="dw-progress-message"></p>
+
+    <section id="dw-concepts">
+      <h3>1. Introduction to DW Concepts</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="dw" data-key="dw-concepts">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Fundamentals of data warehousing:</p>
+      <ul>
+        <li>Data warehouse architecture components</li>
+        <li>ETL vs ELT processes</li>
+        <li>Star and snowflake schemas</li>
+        <li>Data warehouse vs data lake vs data mart</li>
+        <li>Data warehousing involves collecting, storing, and managing data from various sources to enable analysis and reporting. Modern cloud data warehouses differ from traditional systems by separating storage and compute, enabling elastic scaling. Key concepts include dimensional modeling (facts and dimensions), slowly changing dimensions, and the difference between operational and analytical workloads. Understanding these fundamentals helps in designing effective data warehouse solutions that balance performance, cost, and flexibility. Cloud data warehouses also introduce new capabilities like near-unlimited scalability, built-in machine learning, and reduced administrative overhead compared to on-premises solutions.</li>
+      </ul>
+    </section>
+
+    <section id="cloud-architecture">
+      <h3>2. Architecture in Cloud DW</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="dw" data-key="cloud-architecture">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Cloud-specific data warehouse architectures:</p>
+      <ul>
+        <li>Serverless vs provisioned resources</li>
+        <li>Multi-cloud and hybrid architectures</li>
+        <li>Data ingestion patterns</li>
+        <li>Security and compliance considerations</li>
+        <li>Cloud data warehouses offer flexible architectural options. Serverless architectures automatically scale resources, while provisioned capacity offers predictable performance. Modern solutions support both structured and semi-structured data, often with built-in transformation capabilities. Security features include encryption at rest and in transit, fine-grained access controls, and integration with cloud IAM services. Understanding these architectural patterns helps in selecting the right approach based on workload characteristics, compliance requirements, and cost constraints. Cloud data warehouses also enable novel architectures like data mesh implementations and real-time analytics pipelines that were difficult with traditional systems.</li>
+      </ul>
+    </section>
+
+    <section id="etl-processes">
+      <h3>3. ETL Processes</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="dw" data-key="etl-processes">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Data integration and transformation:</p>
+      <ul>
+        <li>Batch and streaming data pipelines</li>
+        <li>Change data capture techniques</li>
+        <li>Data quality validation</li>
+        <li>Orchestration tools and workflows</li>
+        <li>ETL (Extract, Transform, Load) processes prepare data for analysis. Cloud data warehouses often use ELT (Extract, Load, Transform) where transformation happens after loading. Modern approaches include CDC (Change Data Capture) for near real-time updates and data validation frameworks to ensure quality. Cloud-native orchestration tools like Airflow and Dataflow help automate complex pipelines. Understanding these processes is crucial for building reliable data pipelines that deliver accurate, timely information to analysts and decision-makers while handling increasing data volumes and velocity.</li>
+      </ul>
+    </section>
+
+    <section id="schema-design">
+      <h3>4. Schema Design</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="dw" data-key="schema-design">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Designing effective data warehouse schemas:</p>
+      <ul>
+        <li>Dimensional modeling techniques</li>
+        <li>Denormalization strategies</li>
+        <li>Handling slowly changing dimensions</li>
+        <li>Optimizing for cloud warehouse features</li>
+        <li>Effective schema design balances query performance with flexibility. Dimensional modeling organizes data into fact tables (measures) and dimension tables (context). Cloud data warehouses often benefit from denormalized schemas that reduce join complexity. Slowly changing dimension techniques track historical changes in dimensional data. Modern approaches also consider nested and repeated fields for hierarchical data. Good schema design leverages cloud-specific features like partitioning and clustering while maintaining clarity for end users. These design decisions significantly impact query performance, storage efficiency, and ease of use for analysts.</li>
+      </ul>
+    </section>
+
+    <section id="cloud-dw-tools">
+      <h3>5. Using Cloud DW Tools</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="dw" data-key="cloud-dw-tools">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Working with cloud data warehouse platforms:</p>
+      <ul>
+        <li>BigQuery, Redshift, Snowflake comparison</li>
+        <li>Managed ETL services</li>
+        <li>Data catalog and metadata management</li>
+        <li>Integrated machine learning capabilities</li>
+        <li>Major cloud data warehouses each have unique strengths. BigQuery offers serverless operation with strong GIS and ML integration. Redshift provides PostgreSQL compatibility and strong performance for complex queries. Snowflake excels in multi-cloud deployments with near-zero management. Understanding these platforms' capabilities helps select the right tool for specific use cases. Modern cloud data warehouses also provide integrated tools for data discovery, lineage tracking, and collaborative analytics, reducing the need for separate metadata management solutions.</li>
+      </ul>
+    </section>
+
+    <section id="query-optimization">
+      <h3>6. Query Optimization</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="dw" data-key="query-optimization">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Techniques for efficient querying:</p>
+      <ul>
+        <li>Materialized views and caching</li>
+        <li>Workload management</li>
+        <li>Query performance tuning</li>
+        <li>Cost control strategies</li>
+        <li>Cloud data warehouse query optimization requires different approaches than traditional databases. Materialized views pre-compute common aggregations. Workload management features prevent resource contention. Query tuning focuses on reducing data scanned through partitioning and predicate pushdown. Cost control involves monitoring query patterns and setting budgets. Understanding these techniques helps balance performance and cost in pay-as-you-go cloud environments where inefficient queries can quickly become expensive at scale.</li>
+      </ul>
+    </section>
+
+    <section id="visualization-reporting">
+      <h3>7. Visualization & Reporting</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="dw" data-key="visualization-reporting">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Connecting to BI and visualization tools:</p>
+      <ul>
+        <li>Direct query vs extract approaches</li>
+        <li>Dashboard performance considerations</li>
+        <li>Embedded analytics</li>
+        <li>Sharing and collaboration features</li>
+        <li>Cloud data warehouses integrate with various BI tools through ODBC/JDBC or native connectors. Direct query provides real-time data but requires optimization for interactive dashboards. Extract approaches can improve performance but may stale data. Embedded analytics capabilities allow integrating insights directly into applications. Understanding these options helps deliver effective data products that meet user needs while leveraging the full capabilities of modern cloud data warehousing platforms.</li>
+      </ul>
+    </section>
+
+    <button id="dw-certificate-btn" class="certificate-btn" onclick="goToCertificate('Cloud Data Warehousing')">Get Data Warehousing Certificate</button>
+    <div class="course-complete-note" id="dw-complete-note">✅ Data Warehousing Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- AWS Athena Basics Course -->
+  <div class="course" id="athena-course">
+    <h2>AWS Athena Basics</h2>
+    <p class="progress-info" id="athena-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="athena-progress-message"></p>
+
+    <section id="athena-overview">
+      <h3>1. Overview of Athena</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="athena" data-key="athena-overview">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Introduction to AWS Athena:</p>
+      <ul>
+        <li>Serverless query service fundamentals</li>
+        <li>Athena architecture and components</li>
+        <li>Use cases and limitations</li>
+        <li>Pricing model and cost considerations</li>
+        <li>AWS Athena is an interactive query service that makes it easy to analyze data in Amazon S3 using standard SQL. Being serverless, there's no infrastructure to manage, and you pay only for the queries you run. Athena uses Presto under the hood and works directly with data stored in S3 in various formats like CSV, JSON, ORC, Avro, and Parquet. It's ideal for ad-hoc querying, log analysis, and ETL operations on large datasets. However, it's not suitable for transactional workloads or high-concurrency scenarios. Understanding Athena's capabilities and limitations helps determine when it's the right tool for your analytics needs.</li>
+      </ul>
+    </section>
+
+    <section id="creating-querying">
+      <h3>2. Creating and Querying Tables</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="athena" data-key="creating-querying">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Working with tables in Athena:</p>
+      <ul>
+        <li>DDL operations in Athena</li>
+        <li>Schema-on-read approach</li>
+        <li>Supported data formats and serdes</li>
+        <li>Querying partitioned data</li>
+        <li>In Athena, tables are defined as metadata that describes the data stored in S3. You can create tables using DDL statements in Athena's console or through AWS Glue Data Catalog. Athena uses schema-on-read, meaning the schema is applied when the data is queried rather than when it's loaded. This provides flexibility but requires proper schema definition. Athena supports various data formats, with columnar formats like Parquet and ORC offering significant performance benefits. Understanding how to properly define and query tables is essential for effective Athena usage, especially when working with partitioned datasets where proper partition definition can dramatically improve query performance and reduce costs.</li>
+      </ul>
+    </section>
+
+    <section id="s3-integration">
+      <h3>3. Using S3 with Athena</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="athena" data-key="s3-integration">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Integrating Athena with Amazon S3:</p>
+      <ul>
+        <li>S3 bucket organization strategies</li>
+        <li>Data layout optimizations</li>
+        <li>Working with compressed data</li>
+        <li>Handling nested data structures</li>
+        <li>Since Athena queries data directly in S3, how you organize and format your S3 data significantly impacts performance and cost. Effective strategies include partitioning data by common query filters (like date), using columnar file formats, and compressing data. The S3 bucket and prefix structure should align with your query patterns. Athena can handle complex nested data structures in formats like JSON and Parquet, but proper schema definition is crucial. Understanding these S3 integration patterns enables efficient Athena queries while minimizing the amount of data scanned (and thus costs).</li>
+      </ul>
+    </section>
+
+    <section id="partitioning-performance">
+      <h3>4. Partitioning & Performance</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="athena" data-key="partitioning-performance">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Optimizing Athena query performance:</p>
+      <ul>
+        <li>Partitioning strategies and best practices</li>
+        <li>File sizing considerations</li>
+        <li>Predicate pushdown optimization</li>
+        <li>Monitoring and analyzing query performance</li>
+        <li>Proper partitioning is the most significant factor in Athena performance. Partitions should align with common query filters to enable partition pruning. Other optimizations include using columnar formats, compressing data, and ensuring appropriate file sizes (neither too small nor too large). Predicate pushdown allows filtering data early in the query execution. Athena's query execution details and AWS CloudWatch metrics help identify performance bottlenecks. These optimization techniques can dramatically improve query speed and reduce costs, especially when working with large datasets.</li>
+      </ul>
+    </section>
+
+    <section id="sql-functions">
+      <h3>5. SQL Functions in Athena</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="athena" data-key="sql-functions">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Athena's SQL capabilities:</p>
+      <ul>
+        <li>Standard SQL support and extensions</li>
+        <li>Window functions and complex analytics</li>
+        <li>Geospatial functions</li>
+        <li>User-defined functions</li>
+        <li>Athena supports ANSI SQL with Presto extensions, including advanced analytical functions. Window functions enable calculations across related rows (like running totals). Geospatial functions allow working with geographic data. For specialized calculations, you can create user-defined functions in JavaScript or (through Lambda) in other languages. Athena also supports federated queries to other data sources. Understanding these SQL capabilities allows you to perform sophisticated analysis directly in Athena without moving data to other systems.</li>
+      </ul>
+    </section>
+
+    <section id="integrations-apis">
+      <h3>6. Integrations and APIs</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="athena" data-key="integrations-apis">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Connecting Athena with other services:</p>
+      <ul>
+        <li>Integration with AWS Glue Data Catalog</li>
+        <li>Using Athena with QuickSight</li>
+        <li>JDBC/ODBC connections</li>
+        <li>Athena API for programmatic access</li>
+        <li>Athena integrates with various AWS services. AWS Glue Data Catalog provides a centralized metadata repository across services. QuickSight can connect directly to Athena for visualization. JDBC/ODBC drivers allow BI tools to query Athena. The Athena API enables programmatic query execution and management. These integrations make Athena a versatile component in broader data analytics architectures, connecting to visualization tools, ETL processes, and custom applications.</li>
+      </ul>
+    </section>
+
+    <section id="use-cases">
+      <h3>7. Real-World Use Cases</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="athena" data-key="use-cases">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Practical applications of Athena:</p>
+      <ul>
+        <li>Log analysis and troubleshooting</li>
+        <li>Ad-hoc business intelligence</li>
+        <li>ETL pipeline component</li>
+        <li>Cost-effective data exploration</li>
+        <li>Common Athena use cases include analyzing CloudTrail logs, ELB logs, and other S3-stored log files for troubleshooting and security analysis. It's ideal for ad-hoc business intelligence where setting up a traditional data warehouse would be overkill. Athena can serve as a transformation step in ETL pipelines, processing data between S3 buckets. Its serverless nature makes it cost-effective for exploratory analysis of large datasets. Understanding these patterns helps determine when Athena is the right solution and how to architect systems to leverage its strengths while mitigating its limitations.</li>
+      </ul>
+    </section>
+
+    <button id="athena-certificate-btn" class="certificate-btn" onclick="goToCertificate('AWS Athena Basics')">Get Athena Certificate</button>
+    <div class="course-complete-note" id="athena-complete-note">✅ Athena Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- JIRA for Data Teams Course -->
+  <div class="course" id="jira-course">
+    <h2>JIRA for Data Teams</h2>
+    <p class="progress-info" id="jira-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="jira-progress-message"></p>
+
+    <section id="jira-intro">
+      <h3>1. Introduction to JIRA</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="jira-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>JIRA fundamentals for data professionals:</p>
+      <ul>
+        <li>Overview of JIRA capabilities</li>
+        <li>Key concepts: issues, projects, workflows</li>
+        <li>JIRA for Agile vs traditional project management</li>
+        <li>Setting up a JIRA account</li>
+        <li>JIRA is a powerful issue tracking and project management tool that helps teams plan, track, and manage work. For data teams, it provides structure for data projects, analytics requests, and pipeline development. Key concepts include issues (individual work items), projects (collections of issues), and workflows (lifecycles issues follow). JIRA supports both Agile methodologies (like Scrum and Kanban) and traditional project management approaches. Understanding these fundamentals helps data teams implement JIRA effectively to improve visibility, collaboration, and delivery tracking for data initiatives.</li>
+      </ul>
+    </section>
+
+    <section id="projects-boards">
+      <h3>2. Creating Projects & Boards</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="projects-boards">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Setting up JIRA for data projects:</p>
+      <ul>
+        <li>Project templates for data teams</li>
+        <li>Kanban vs Scrum boards</li>
+        <li>Configuring board columns</li>
+        <li>Team and permission management</li>
+        <li>When setting up JIRA for data projects, selecting the right project template establishes an appropriate workflow structure. Kanban boards work well for ongoing data operations and support tasks, while Scrum boards suit planned development sprints. Board columns should reflect the team's actual workflow stages (e.g., "To Do," "In Development," "In Review," "Done"). Data teams often need custom columns like "Data Validation" or "QA Testing." Proper permission management ensures stakeholders have appropriate access while protecting sensitive data project details. Thoughtful project and board setup creates a foundation for effective work tracking tailored to data team needs.</li>
+      </ul>
+    </section>
+
+    <section id="managing-backlogs">
+      <h3>3. Managing Backlogs</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="managing-backlogs">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Prioritizing and grooming data work items:</p>
+      <ul>
+        <li>Creating effective user stories for data tasks</li>
+        <li>Epics and themes for data initiatives</li>
+        <li>Backlog refinement techniques</li>
+        <li>Prioritization frameworks for data work</li>
+        <li>Data team backlogs often include diverse items like pipeline development, report creation, and data quality fixes. Writing clear user stories with well-defined acceptance criteria is crucial. Epics can group related data work (e.g., "Implement Customer 360 View"). Backlog refinement sessions help keep items properly sized and prioritized. Data teams may use prioritization frameworks balancing business value, technical debt reduction, and regulatory requirements. Effective backlog management ensures the team works on the most valuable data deliverables while maintaining visibility into upcoming work.</li>
+      </ul>
+    </section>
+
+    <section id="sprint-planning">
+      <h3>4. Sprint Planning & Execution</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="sprint-planning">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Running sprints for data projects:</p>
+      <ul>
+        <li>Sprint planning for data work</li>
+        <li>Estimating data tasks</li>
+        <li>Tracking sprint progress</li>
+        <li>Handling scope changes mid-sprint</li>
+        <li>Sprint planning for data teams requires accounting for data dependencies and potential unknowns. Estimation techniques like story points account for complexity rather than time. Burndown charts track progress, though data work sometimes shows nonlinear completion patterns. Mid-sprint scope changes may be needed when data quality issues emerge. Daily standups help surface blockers like data access problems or infrastructure limitations. Adapting standard Agile practices to data work realities helps teams maintain rhythm while accommodating the exploratory nature of some data projects.</li>
+      </ul>
+    </section>
+
+    <section id="reporting-dashboards">
+      <h3>5. Reporting & Dashboards</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="reporting-dashboards">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Tracking and communicating progress:</p>
+      <ul>
+        <li>JIRA reports for data teams</li>
+        <li>Creating custom dashboards</li>
+        <li>Velocity tracking and capacity planning</li>
+        <li>Communicating status to stakeholders</li>
+        <li>JIRA provides various reports useful for data teams: velocity charts, sprint reports, cumulative flow diagrams, and control charts. Custom dashboards can highlight metrics specific to data work like "data quality issues resolved" or "reports delivered." Velocity tracking helps with capacity planning, though data teams often have more variable velocity than software teams due to unpredictable data issues. Effective reporting communicates progress to stakeholders while providing the team insights to improve their processes. Tailoring JIRA's reporting capabilities to data team needs enhances visibility and decision-making.</li>
+      </ul>
+    </section>
+
+    <section id="issue-types">
+      <h3>6. Issue Types & Workflows</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="issue-types">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Customizing JIRA for data work:</p>
+      <ul>
+        <li>Custom issue types for data projects</li>
+        <li>Designing data-specific workflows</li>
+        <li>Statuses and transitions</li>
+        <li>Automation rules</li>
+        <li>Data teams often benefit from custom issue types like "Data Request,"
+             "Pipeline Task," or "Report Development." Workflows can include statuses like "Data Validation" or "Awaiting Source Data." Transition rules can automate status updates when dependencies are met. Custom fields can track data-specific attributes like affected systems or data domains. These customizations make JIRA
+        <section id="customization-data">
+      <h3>7. Customization for Data Projects</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="jira" data-key="customization-data">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Tailoring JIRA for data-specific needs:</p>
+      <ul>
+        <li>Custom fields for data attributes</li>
+        <li>Data-specific workflow states</li>
+        <li>Automation for common data tasks</li>
+        <li>Integrations with data tools</li>
+        <li>Data teams can customize JIRA to better fit their specific needs by adding custom fields for data-specific attributes like "Data Source," "Affected Tables," or "Quality Metrics." Workflows can be enhanced with states like "Data Validation," "ETL Processing," or "Report Generation." Automation rules can trigger actions when certain conditions are met—for example, automatically assigning data quality issues to the appropriate team member. Integrations with data tools like SQL IDEs, BI platforms, or data quality tools create a more seamless workflow. These customizations make JIRA more effective for tracking data work by aligning it with the team's actual processes and terminology. The goal is to reduce friction in tracking work while capturing all necessary information about data projects.</li>
+      </ul>
+    </section>
+
+    <button id="jira-certificate-btn" class="certificate-btn" onclick="goToCertificate('JIRA for Data Teams')">Get JIRA Certificate</button>
+    <div class="course-complete-note" id="jira-complete-note">✅ JIRA Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'data-professional-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('bigquery');
+      updateProgress('dw');
+      updateProgress('athena');
+      updateProgress('jira');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

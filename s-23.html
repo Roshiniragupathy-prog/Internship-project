@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Development Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Professional Development Courses</h1>
+
+  <!-- Infrastructure as Code Course -->
+  <div class="course" id="iac-course">
+    <h2>Infrastructure as Code</h2>
+    <p class="progress-info" id="iac-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="iac-progress-message"></p>
+
+    <section id="iac-intro">
+      <h3>1. Intro to IaC</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="iac" data-key="iac-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the fundamentals of Infrastructure as Code:</p>
+      <ul>
+        <li>Definition and principles of IaC</li>
+        <li>Benefits of managing infrastructure through code</li>
+        <li>Evolution from manual to automated provisioning</li>
+        <li>Key concepts: idempotency, declarative vs imperative</li>
+        <li>Infrastructure as Code (IaC) is the practice of managing and provisioning computing infrastructure through machine-readable definition files, rather than physical hardware configuration or interactive configuration tools. It treats infrastructure setup similarly to application code, enabling version control, testing, and reuse. IaC emerged as cloud computing became prevalent, addressing challenges of managing large-scale, dynamic environments. Core principles include consistency (same environment every time), reproducibility (recreate infrastructure reliably), and auditability (track changes over time). IaC brings software development best practices to infrastructure management, allowing teams to deploy faster with fewer errors. It supports both declarative approaches (defining desired end state) and imperative approaches (specifying commands to reach state). By codifying infrastructure, organizations achieve greater efficiency, reliability, and scalability while reducing manual errors and configuration drift between environments.</li>
+      </ul>
+    </section>
+
+    <section id="iac-vs-traditional">
+      <h3>2. IaC vs Traditional Provisioning</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="iac" data-key="iac-vs-traditional">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Compare IaC with traditional infrastructure management:</p>
+      <ul>
+        <li>Manual processes and their limitations</li>
+        <li>Speed and efficiency comparisons</li>
+        <li>Consistency and repeatability benefits</li>
+        <li>Cost implications of each approach</li>
+        <li>Traditional infrastructure provisioning relies on manual processes—clicking through UI consoles, running one-off scripts, or following documentation to configure servers and networks. This approach becomes error-prone, slow, and inconsistent at scale, with environments often drifting from their intended state. IaC replaces these manual steps with automated, version-controlled definitions that can be executed repeatedly to produce identical environments. While traditional methods might take days to provision infrastructure, IaC can do it in minutes. The table below highlights key differences:</li>
+        <li>Traditional: Slow deployment, Inconsistent results, Difficult to audit, Hard to scale, Manual documentation</li>
+        <li>IaC: Rapid deployment, Consistent environments, Full change history, Easy scaling, Self-documenting</li>
+        <li>IaC reduces human error, enables disaster recovery through reproducible environments, and allows infrastructure changes to follow the same CI/CD pipelines as application code. While initial IaC setup requires investment, it pays off through reduced operational overhead and improved reliability, especially for dynamic cloud environments.</li>
+      </ul>
+    </section>
+
+    <section id="iac-tools">
+      <h3>3. Tools Overview: Terraform, CloudFormation</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="iac" data-key="iac-tools">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore popular IaC tools and platforms:</p>
+      <ul>
+        <li>Terraform features and workflow</li>
+        <li>AWS CloudFormation characteristics</li>
+        <li>Other tools: Pulumi, Ansible, Chef</li>
+        <li>Choosing the right tool for your needs</li>
+        <li>The IaC ecosystem offers various tools with different approaches. Terraform (by HashiCorp) is a widely adopted open-source tool using declarative configuration files (HCL syntax) to manage infrastructure across multiple cloud providers. Its state management and plan/apply workflow help safely manage changes. AWS CloudFormation is Amazon's native service using JSON/YAML templates to provision AWS resources. Key differences include:</li>
+        <li>Terraform: Multi-cloud support, HCL language, Community modules, State files</li>
+        <li>CloudFormation: AWS-only, JSON/YAML, AWS-managed, No state files</li>
+        <li>Pulumi offers IaC using general-purpose languages (Python, JavaScript, etc.). Ansible is more procedural and agentless, while Chef/Puppet focus on configuration management. Selection depends on factors like cloud provider, team skills, existing tooling, and need for multi-cloud support. Terraform's flexibility makes it popular for heterogeneous environments, while CloudFormation integrates tightly with AWS services. All modern IaC tools support modularity, reuse, and integration with version control and CI/CD pipelines.</li>
+      </ul>
+    </section>
+
+    <section id="iac-basic-configs">
+      <h3>4. Writing Basic Configs</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="iac" data-key="iac-basic-configs">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create your first infrastructure definitions:</p>
+      <ul>
+        <li>Terraform HCL syntax basics</li>
+        <li>CloudFormation template structure</li>
+        <li>Defining resources and their properties</li>
+        <li>Simple examples: EC2 instances, storage buckets</li>
+        <li>Writing IaC configurations begins with understanding the tool's syntax and structure. In Terraform, configurations use HashiCorp Configuration Language (HCL) with .tf files containing resource blocks, variables, and outputs. A basic Terraform file might define an AWS EC2 instance with specified AMI, instance type, and tags. CloudFormation uses JSON/YAML templates with Resources section declaring AWS services and their configurations. Both follow similar patterns:</li>
+        <li>1. Specify provider/cloud platform</li>
+        <li>2. Define resources with required properties</li>
+        <li>3. Add configuration parameters (size, type, etc.)</li>
+        <li>4. Include metadata like tags or names</li>
+        <li>For example, creating an S3 bucket requires different syntax but similar conceptual approach in each tool. Best practices include starting small, validating syntax frequently, and using tool-specific commands (terraform validate, AWS CloudFormation template validation) to catch errors early. Documentation and examples from providers help construct proper resource definitions.</li>
+      </ul>
+    </section>
+
+    <section id="iac-version-control">
+      <h3>5. Version Control in IaC</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="iac" data-key="iac-version-control">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage infrastructure code with version control:</p>
+      <ul>
+        <li>Git workflows for infrastructure code</li>
+        <li>Branching strategies for IaC</li>
+        <li>Commit message best practices</li>
+        <li>Handling sensitive data in version control</li>
+        <li>Version control is essential for IaC, providing change history, collaboration capabilities, and rollback options. Standard Git workflows (feature branches, pull requests) apply to infrastructure code but require special considerations. Infrastructure changes often impact multiple teams, so rigorous review processes are crucial. Commit messages should clearly explain why changes were made, especially for potentially disruptive modifications. Branching strategies might mirror application development (Git flow) or use environment-specific branches (dev/stage/prod). Key practices include:</li>
+        <li>- Small, focused commits for individual components</li>
+        <li>- Descriptive messages linking to tickets or docs</li>
+        <li>- Pre-commit hooks to validate syntax</li>
+        <li>- Never storing secrets/credentials in code</li>
+        <li>Sensitive data should be managed through secret stores (AWS Secrets Manager, HashiCorp Vault) or environment variables. Terraform state files (containing sensitive info) should be stored securely (S3 with encryption) rather than in version control. Proper version control transforms IaC from a convenience to a powerful audit and collaboration tool.</li>
+      </ul>
+    </section>
+
+    <section id="iac-testing-cicd">
+      <h3>6. Testing and CI/CD Integration</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="iac" data-key="iac-testing-cicd">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement quality checks and automation:</p>
+      <ul>
+        <li>Unit and integration testing for IaC</li>
+        <li>Linting and static analysis tools</li>
+        <li>CI/CD pipeline integration</li>
+        <li>Safe deployment strategies</li>
+        <li>Robust IaC implementations include testing and automation similar to application code. Testing strategies include:</li>
+        <li>- Static analysis (checkov, tfsec) for security/compliance</li>
+        <li>- Linting (tflint) for style and syntax</li>
+        <li>- Unit tests validating configuration logic</li>
+        <li>- Integration tests verifying resource creation</li>
+        <li>CI/CD pipelines for IaC typically include steps for plan/validate, security scanning, cost estimation, and progressive deployment across environments. Terraform Cloud, GitHub Actions, and Jenkins can automate this workflow. Safe deployment practices include:</li>
+        <li>- Preview changes (terraform plan) before apply</li>
+        <li>- Gradual rollouts with canary deployments</li>
+        <li>- Automated rollback procedures</li>
+        <li>- Environment parity (dev/stage/prod)</li>
+        <li>Advanced teams implement policy-as-code (Open Policy Agent) to enforce organizational rules automatically. Comprehensive testing and automation catch issues early, prevent outages, and maintain infrastructure reliability at scale.</li>
+      </ul>
+    </section>
+
+    <section id="iac-case-studies">
+      <h3>7. Case Studies</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="iac" data-key="iac-case-studies">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Real-world IaC implementations:</p>
+      <ul>
+        <li>Large-scale cloud migration using IaC</li>
+        <li>Multi-cloud management patterns</li>
+        <li>Disaster recovery scenarios</li>
+        <li>Lessons from IaC failures</li>
+        <li>Examining real-world IaC implementations reveals both successes and valuable lessons. A financial institution migrated 500+ servers to AWS using Terraform, reducing provisioning time from weeks to hours while improving compliance through codified standards. A media company manages hybrid cloud (AWS/Azure) with shared Terraform modules, ensuring consistent networking across platforms. Common successful patterns include:</li>
+        <li>- Modular design for reusable components</li>
+        <li>- Environment-specific variables files</li>
+        <li>- Automated drift detection</li>
+        <li>- Immutable infrastructure practices</li>
+        <li>Failure cases teach important lessons: a retailer's Black Friday outage traced to untested Terraform changes, emphasizing need for staging environments. A startup's credential leak via state file showed importance of secure secret management. Successful organizations treat infrastructure code with same rigor as application code—peer reviews, comprehensive testing, and gradual deployments. These cases demonstrate IaC's transformative potential when implemented thoughtfully.</li>
+      </ul>
+    </section>
+
+    <button id="iac-certificate-btn" class="certificate-btn" onclick="goToCertificate('Infrastructure as Code')">Get IaC Certificate</button>
+    <div class="course-complete-note" id="iac-complete-note">✅ IaC Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Monitoring with Grafana Course -->
+  <div class="course" id="grafana-course">
+    <h2>Monitoring with Grafana</h2>
+    <p class="progress-info" id="grafana-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="grafana-progress-message"></p>
+
+    <section id="grafana-intro">
+      <h3>1. Introduction to Grafana</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="grafana" data-key="grafana-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand Grafana's purpose and capabilities:</p>
+      <ul>
+        <li>What is Grafana and its core features</li>
+        <li>Grafana's role in observability stacks</li>
+        <li>Key concepts: dashboards, panels, data sources</li>
+        <li>Grafana vs other visualization tools</li>
+        <li>Grafana is an open-source analytics and monitoring platform that enables querying, visualizing, and alerting on metrics from various data sources. It specializes in time-series data visualization, making it ideal for infrastructure monitoring, application performance tracking, and IoT analytics. Core features include:</li>
+        <li>- Interactive dashboards with multiple panel types</li>
+        <li>- Support for numerous data sources (Prometheus, InfluxDB, etc.)</li>
+        <li>- Flexible alerting with notification integrations</li>
+        <li>- Templating for dynamic dashboard creation</li>
+        <li>Grafana complements time-series databases and monitoring tools like Prometheus, often serving as the visualization layer in modern observability stacks. Unlike business intelligence tools (Tableau, Power BI), Grafana focuses on operational metrics with features tailored for real-time monitoring. It's highly extensible through plugins and supports both on-premises and cloud deployments. Grafana Labs offers enterprise features, but the open-source version remains fully functional for most use cases. Its intuitive interface and powerful visualization options have made Grafana a standard tool for DevOps and SRE teams worldwide.</li>
+      </ul>
+    </section>
+
+    <section id="grafana-setup">
+      <h3>2. Setting Up Grafana</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="grafana" data-key="grafana-setup">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Install and configure Grafana:</p>
+      <ul>
+        <li>Installation methods (Docker, packages, cloud)</li>
+        <li>Initial configuration and security</li>
+        <li>User interface overview</li>
+        <li>Performance considerations</li>
+        <li>Grafana can be installed via multiple methods depending on environment needs. Common approaches include:</li>
+        <li>- Docker containers for quick testing</li>
+        <li>- Native packages (DEB/RPM) for Linux servers</li>
+        <li>- Kubernetes Helm charts for containerized environments</li>
+        <li>- Managed cloud services (Grafana Cloud)</li>
+        <li>Initial setup involves configuring the server (default port 3000), setting up authentication (local users, LDAP, OAuth), and establishing data source connections. The web interface consists of:</li>
+        <li>- Home dashboard showing recent activity</li>
+        <li>- Navigation sidebar for dashboards/data sources</li>
+        <li>- Search functionality for finding resources</li>
+        <li>Performance considerations include sizing the server appropriately (2-4 vCPUs and 4-8GB RAM for moderate loads), enabling caching for frequently accessed dashboards, and optimizing queries at the data source level. Grafana's stateless architecture makes it horizontally scalable for high-availability deployments. Proper initial setup ensures stable operation as monitoring needs grow.</li>
+      </ul>
+    </section>
+
+    <section id="grafana-data-sources">
+      <h3>3. Connecting Data Sources</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="grafana" data-key="grafana-data-sources">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Integrate Grafana with monitoring systems:</p>
+      <ul>
+        <li>Supported data source types</li>
+        <li>Configuring Prometheus, InfluxDB, Elasticsearch</li>
+        <li>Cloud monitoring integrations (AWS, Azure, GCP)</li>
+        <li>Custom data source plugins</li>
+        <li>Grafana's power comes from its ability to connect to numerous data sources. Common integrations include:</li>
+        <li>- Time-series databases: Prometheus, InfluxDB, TimescaleDB</li>
+        <li>- Logging systems: Loki, Elasticsearch</li>
+        <li>- Cloud services: AWS CloudWatch, Azure Monitor</li>
+        <li>- SQL databases: MySQL, PostgreSQL</li>
+        <li>Each data source requires specific configuration—URLs, authentication credentials, and sometimes custom query parameters. Prometheus setup involves pointing Grafana to the Prometheus server URL. Cloud integrations typically require IAM roles or API keys with proper permissions. Grafana's plugin architecture allows extending supported data sources, with community plugins available for specialized systems. Best practices include:</li>
+        <li>- Using consistent naming for data source connections</li>
+        <li>- Configuring appropriate query timeouts</li>
+        <li>- Setting default data sources for dashboards</li>
+        <li>- Regularly testing connections</li>
+        <li>Proper data source configuration ensures dashboards display accurate, up-to-date information from all monitored systems.</li>
+      </ul>
+    </section>
+
+    <section id="grafana-dashboards">
+      <h3>4. Building Dashboards</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="grafana" data-key="grafana-dashboards">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create effective monitoring dashboards:</p>
+      <ul>
+        <li>Dashboard components and layout</li>
+        <li>Panel types: graphs, gauges, tables, heatmaps</li>
+        <li>Query editors for different data sources</li>
+        <li>Dashboard templating and variables</li>
+        <li>Grafana dashboards consist of multiple panels arranged on a grid. Creating effective dashboards involves:</li>
+        <li>1. Defining the dashboard's purpose (overview, troubleshooting, etc.)</li>
+        <li>2. Selecting appropriate panel types for each metric</li>
+        <li>3. Configuring queries using the data source's query language</li>
+        <li>4. Organizing panels logically with proper sizing</li>
+        <li>Common panel types include time series graphs for trends, gauges for threshold monitoring, stat panels for single values, and tables for detailed data. Each panel connects to a data source with queries written in the appropriate language (PromQL for Prometheus, InfluxQL for InfluxDB). Dashboard variables allow creating interactive dashboards that can filter by host, service, or other dimensions. Best practices include:</li>
+        <li>- Grouping related metrics together</li>
+        <li>- Using consistent color schemes</li>
+        <li>- Adding descriptive text annotations</li>
+        <li>- Setting appropriate Y-axis ranges</li>
+        <li>Well-designed dashboards provide actionable insights at a glance while supporting deeper investigation when needed.</li>
+      </ul>
+    </section>
+
+    <section id="grafana-alerts">
+      <h3>5. Creating Alerts</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="grafana" data-key="grafana-alerts">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Configure alert rules and notifications:</p>
+      <ul>
+        <li>Alert rule configuration</li>
+        <li>Notification channels (Email, Slack, PagerDuty)</li>
+        <li>Alert evaluation and states</li>
+        <li>Best practices for effective alerting</li>
+        <li>Grafana's alerting system monitors defined rules and triggers notifications when conditions are met. Setting up alerts involves:</li>
+        <li>1. Defining alert rules with conditions (CPU > 90% for 5m)</li>
+        <li>2. Configuring notification policies (who gets alerted when)</li>
+        <li>3. Setting up contact points (Slack, email, etc.)</li>
+        <li>Alert rules can be created directly in Grafana or (for some data sources like Prometheus) imported from the monitoring system. Notification channels support various integrations:</li>
+        <li>- Communication: Slack, Microsoft Teams</li>
+        <li>- Incident management: PagerDuty, OpsGenie</li>
+        <li>- Email and webhooks for custom integrations</li>
+        <li>Effective alerting follows these principles:</li>
+        <li>- Alert on symptoms, not causes</li>
+        <li>- Set meaningful thresholds (avoid alert fatigue)</li>
+        <li>- Include contextual information in notifications</li>
+        <li>- Distinguish between warning and critical alerts</li>
+        <li>Grafana's alert management UI shows alert state history and allows silencing alerts during maintenance windows.</li>
+      </ul>
+    </section>
+
+    <section id="grafana-access">
+      <h3>6. User Access & Sharing</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="grafana" data-key="grafana-access">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage Grafana users and permissions:</p>
+      <ul>
+        <li>Authentication methods (local, LDAP, OAuth)</li>
+        <li>Role-based access control</li>
+        <li>Dashboard sharing options</li>
+        <li>Team management and collaboration</li>
+        <li>Grafana provides flexible options for user management and access control. Authentication can integrate with:</li>
+        <li>- Local user database (built-in)</li>
+        <li>- LDAP/Active Directory for enterprise</li>
+        <li>- OAuth providers (GitHub, Google, etc.)</li>
+        <li>Roles include Viewer (read-only), Editor (create/modify dashboards), and Admin (full control). Fine-grained permissions can restrict access to specific dashboards, folders, or data sources. Sharing options include:</li>
+        <li>- Direct user/team sharing</li>
+        <li>- Public links (with or without time limits)</li>
+        <li>- Snapshot sharing (read-only static versions)</li>
+        <li>Teams allow grouping users with similar access needs, simplifying permission management at scale. Best practices include:</li>
+        <li>- Using folder structures to organize dashboards</li>
+        <li>- Applying permissions at folder level when possible</li>
+        <li>- Regularly reviewing user access</li>
+        <li>- Avoiding overuse of public links for sensitive data</li>
+        <li>Proper access control ensures stakeholders have appropriate visibility while protecting sensitive monitoring data.</li>
+      </ul>
+    </section>
+
+    <section id="grafana-use-cases">
+      <h3>7. Real-time Monitoring Use Cases</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="grafana" data-key="grafana-use-cases">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Practical applications of Grafana monitoring:</p>
+      <ul>
+        <li>Infrastructure monitoring dashboards</li>
+        <li>Application performance tracking</li>
+        <li>Business metrics visualization</li>
+        <li>IoT and edge device monitoring</li>
+        <li>Grafana serves diverse monitoring needs across industries. Common use cases include:</li>
+        <li><strong>Infrastructure Monitoring:</strong> Track server metrics (CPU, memory, disk), network performance, and cloud resource utilization. Example: Kubernetes cluster dashboard showing pod counts, node resources, and deployment status.</li>
+        <li><strong>Application Performance:</strong> Visualize response times, error rates, and throughput for web services. Example: Microservices dashboard with latency percentiles and dependency graphs.</li>
+        <li><strong>Business Analytics:</strong> Monitor sales metrics, user activity, or operational KPIs. Example: E-commerce dashboard showing conversions, revenue, and cart abandonment rates.</li>
+        <li><strong>IoT Solutions:</strong> Track sensor data from industrial equipment or smart devices. Example: Manufacturing dashboard showing production line temperatures, speeds, and quality metrics.</li>
+        <li>Advanced implementations incorporate machine learning for anomaly detection, correlate metrics with logs and traces for full observability, and use Grafana's reporting features for stakeholder communications. The platform's flexibility makes it adaptable to nearly any time-series data visualization need, from IT operations to scientific research.</li>
+      </ul>
+    </section>
+
+    <button id="grafana-certificate-btn" class="certificate-btn" onclick="goToCertificate('Monitoring with Grafana')">Get Grafana Certificate</button>
+    <div class="course-complete-note" id="grafana-complete-note">✅ Grafana Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Automation with Ansible Course -->
+  <div class="course" id="ansible-course">
+    <h2>Automation with Ansible</h2>
+    <p class="progress-info" id="ansible-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="ansible-progress-message"></p>
+
+    <section id="ansible-intro">
+      <h3>1. Intro to Ansible</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ansible" data-key="ansible-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand Ansible's purpose and architecture:</p>
+      <ul>
+        <li>What is Ansible and how it works</li>
+        <li>Agentless architecture benefits</li>
+        <li>Key components: modules, playbooks, inventory</li>
+        <li>Use cases for configuration management</li>
+        <li>Ansible is an open-source automation tool for configuration management, application deployment, and task automation. Unlike competitors requiring agent software (Chef, Puppet), Ansible uses SSH/WinRM for agentless operation, simplifying setup. Its architecture consists of:</li>
+        <li>- Control Node: Machine running Ansible</li>
+        <li>- Managed Nodes: Systems being configured</li>
+        <li>- Inventory: List of managed nodes</li>
+        <li>- Modules: Discrete units of code executed</li>
+        <li>- Playbooks: Automation workflows in YAML</li>
+        <li>Key features include idempotency (safe repeated execution), simple YAML syntax, and extensive module library. Common use cases:</li>
+        <li>- Server provisioning and configuration</li>
+        <li>- Application deployment</li>
+        <li>- Cloud resource orchestration</li>
+        <li>- Network device automation</li>
+        <li>Ansible's simplicity and powerful automation capabilities have made it popular for DevOps, system administration, and infrastructure management across organizations of all sizes.</li>
+      </ul>
+    </section>
+
+    <section id="ansible-inventory">
+      <h3>2. Inventory Files</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ansible" data-key="ansible-inventory">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage hosts and groups in Ansible:</p>
+      <ul>
+        <li>Static inventory file structure</li>
+        <li>Grouping hosts and variables</li>
+        <li>Dynamic inventory scripts</li>
+        <li>Inventory best practices</li>
+        <li>Ansible inventory defines the hosts and groups of hosts that playbooks operate on. Basic inventory files (INI or YAML format) list hosts with connection details:</li>
+        <li><pre>
+[webservers]
+web1.example.com ansible_user=admin
+web2.example.com
+
+[databases]
+db1.example.com ansible_connection=winrm
+        </pre></li>
+        <li>Groups allow applying configurations to multiple hosts simultaneously. Nested groups create hierarchies for complex environments. Variables can be assigned at host, group, or global levels. Dynamic inventory pulls host lists from cloud providers (AWS, Azure), CMDBs, or custom sources via scripts that return JSON. Best practices include:</li>
+        <li>- Using meaningful group names (by function, environment)</li>
+        <li>- Staging inventory separately for dev/test/prod</li>
+        <li>- Minimizing host-specific variables</li>
+        <li>- Using inventory plugins for cloud environments</li>
+        <li>Well-organized inventory enables scalable, maintainable automation across growing infrastructures.</li>
+      </ul>
+    </section>
+
+    <section id="ansible-playbooks">
+      <h3>3. Writing Playbooks</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ansible" data-key="ansible-playbooks">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create Ansible automation workflows:</p>
+      <ul>
+        <li>Playbook YAML structure</li>
+        <li>Tasks, handlers, and execution flow</li>
+        <li>Common modules: copy, template, package</li>
+        <li>Playbook debugging techniques</li>
+        <li>Playbooks are Ansible's automation workflows written in YAML. A basic playbook includes:</li>
+        <li>- Hosts: Which inventory hosts to target</li>
+        <li>- Tasks: Actions to perform (using modules)</li>
+        <li>- Variables: Custom parameters</li>
+        <li>Example playbook installing Nginx:</li>
+        <li><pre>
+- hosts: webservers
+  become: yes
+  tasks:
+    - name: Install nginx
+      apt:
+        name: nginx
+        state: latest
+    - name: Start nginx service
+      service:
+        name: nginx
+        state: started
+        </pre></li>
+        <li>Handlers trigger actions (like service restarts) only when notified by changed tasks. Common modules manage packages, files, services, and users. Debugging techniques include:</li>
+        <li>- --check (dry run) and --diff (change preview)</li>
+        <li>- Verbose output (-v, -vvv)</li>
+        <li>- Debug module for variable inspection</li>
+        <li>Well-structured playbooks are readable, maintainable, and reusable across environments.</li>
+      </ul>
+    </section>
+
+    <section id="ansible-variables-templates">
+      <h3>4. Variables and Templates</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ansible" data-key="ansible-variables-templates">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Use dynamic data in automation:</p>
+      <ul>
+        <li>Variable types and precedence</li>
+        <li>Jinja2 templating basics</li>
+        <li>Template module for configuration files</li>
+        <li>Facts and magic variables</li>
+        <li>Variables make playbooks flexible and reusable. They can be defined in:</li>
+        <li>- Inventory (host/group vars)</li>
+        <li>- Playbooks (vars section)</li>
+        <li>- External files (vars_files)</li>
+        <li>- Command line (-e)</li>
+        <li>Precedence rules determine which value is used when variables are defined in multiple places. Jinja2 templates enable dynamic file generation, using variables, conditionals, and loops:</li>
+        <li><pre>
+server {
+  listen {{ nginx_port }};
+  server_name {{ server_name }};
+  root {{ web_root }};
+}
+        </pre></li>
+        <li>The template module processes these files on control nodes and copies them to managed nodes. Facts (gathered by setup module) provide system information like IPs, OS details. Magic variables reference inventory (groups), connections (ansible_host), and playbook details. Together, these features enable configuration that adapts to each host's environment.</li>
+      </ul>
+    </section>
+
+    <section id="ansible-roles-modules">
+      <h3>5. Roles and Modules</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ansible" data-key="ansible-roles-modules">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Organize complex automation:</p>
+      <ul>
+        <li>Role directory structure</li>
+        <li>Creating reusable roles</li>
+        <li>Ansible Galaxy for sharing roles</li>
+        <li>Custom module development</li>
+        <li>Roles package playbooks, variables, and files into reusable units. A role's standard structure includes:</li>
+        <li>- tasks/main.yml: Primary tasks</li>
+        <li>- handlers/main.yml: Role handlers</li>
+        <li>- templates/: Configuration templates</li>
+        <li>- files/: Static files to copy</li>
+        <li>- vars/main.yml: Role variables</li>
+        <li>Roles are referenced in playbooks via the roles section. Ansible Galaxy hosts thousands of community roles for common software (nginx, postgresql) that can be installed with ansible-galaxy. Creating effective roles involves:</li>
+        <li>- Defining clear role purposes</li>
+        <li>- Using variables for customization points</li>
+        <li>- Documenting requirements and usage</li>
+        <li>- Testing across different scenarios</li>
+        <li>For specialized needs, custom modules can be developed in Python or any language that returns JSON. Roles and modules enable sharing and scaling automation across teams.</li>
+      </ul>
+    </section>
+
+    <section id="ansible-ad-hoc">
+      <h3>6. Running Ad-Hoc Commands</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ansible" data-key="ansible-ad-hoc">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Execute quick tasks without playbooks:</p>
+      <ul>
+        <li>Ad-hoc command syntax</li>
+        <li>Common use cases for ad-hoc commands</li>
+        <li>Module usage in ad-hoc mode</li>
+        <li>Limitations of ad-hoc execution</li>
+        <li>Ad-hoc commands run single tasks across hosts without writing playbooks. Syntax:</li>
+        <li><pre>ansible [pattern] -m [module] -a "[module options]"</pre></li>
+        <li>Common use cases:</li>
+        <li>- Quick checks (ping all hosts: ansible all -m ping)</li>
+        <li>- Gathering facts (ansible web -m setup)</li>
+        <li>- Package management (ansible db -m apt -a "name=postgresql state=present")</li>
+        <li>- Service control (ansible web -m service -a "name=nginx state=restarted")</li>
+        <li>- File operations (ansible all -m copy -a "src=/file dest=/tmp")</li>
+        <li>Ad-hoc commands are great for:</li>
+        <li>- Learning module syntax</li>
+        <li>- Emergency changes</li>
+        <li>- Simple repetitive tasks</li>
+        <li>Limitations include no task sequencing, limited error handling, and no change tracking. For complex operations, playbooks are more appropriate. However, ad-hoc commands remain valuable for quick operations and troubleshooting.</li>
+      </ul>
+    </section>
+
+    <section id="ansible-use-cases">
+      <h3>7. Real-World Use Cases</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ansible" data-key="ansible-use-cases">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Practical applications of Ansible automation:</p>
+      <ul>
+        <li>Server provisioning and configuration</li>
+        <li>Application deployment workflows</li>
+        <li>Cloud resource orchestration</li>
+        <li>Network device automation</li>
+        <li>Ansible automates diverse IT operations across industries. Common real-world scenarios include:</li>
+        <li><strong>Server Provisioning:</strong> From bare metal to configured systems using roles for OS hardening, user setup, and service installation. Example: Auto-provisioning developer workstations with all required tools.</li>
+        <li><strong>Continuous Deployment:</strong> Multi-tier application rollout coordinating web servers, databases, and load balancers. Example: Blue-green deployments with zero downtime.</li>
+        <li><strong>Cloud Orchestration:</strong> Managing AWS EC2 instances, security groups, and scaling policies. Example: Auto-scaling group configuration with pre-baked AMIs.</li>
+        <li><strong>Network Automation:</strong> Configuring routers and switches across vendors. Example: Standardizing ACLs across Cisco and Juniper devices.</li>
+        <li><strong>Security Compliance:</strong> Enforcing CIS benchmarks across servers. Example: Automated STIG compliance reporting.</li>
+        <li>Advanced implementations integrate Ansible with CI/CD pipelines, service catalogs, and monitoring systems. Case studies show organizations reducing provisioning from days to minutes, eliminating configuration drift, and improving audit compliance through Ansible automation.</li>
+      </ul>
+    </section>
+
+    <button id="ansible-certificate-btn" class="certificate-btn" onclick="goToCertificate('Automation with Ansible')">Get Ansible Certificate</button>
+    <div class="course-complete-note" id="ansible-complete-note">✅ Ansible Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'professional-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('iac');
+      updateProgress('grafana');
+      updateProgress('ansible');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

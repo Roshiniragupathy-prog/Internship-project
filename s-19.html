@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Development Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Professional Development Courses</h1>
+
+  <!-- Power BI Essentials Course -->
+  <div class="course" id="powerbi-course">
+    <h2>Power BI Essentials</h2>
+    <p class="progress-info" id="powerbi-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="powerbi-progress-message"></p>
+
+    <section id="powerbi-intro">
+      <h3>1. Introduction to Power BI</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="powerbi" data-key="powerbi-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Get started with Microsoft Power BI:</p>
+      <ul>
+        <li>Overview of Power BI ecosystem</li>
+        <li>Power BI Desktop vs Service vs Mobile</li>
+        <li>Connecting to data sources</li>
+        <li>Basic data transformation</li>
+        <li>Power BI is a business analytics service by Microsoft that provides interactive visualizations with self-service business intelligence capabilities. The ecosystem consists of Power BI Desktop (for report creation), Power BI Service (cloud-based for sharing and collaboration), and Power BI Mobile (for viewing reports on the go). Users can connect to hundreds of data sources including Excel, SQL Server, and cloud services. The tool's intuitive interface allows even non-technical users to create sophisticated reports and dashboards.</li>
+      </ul>
+    </section>
+
+    <section id="powerbi-data">
+      <h3>2. Data Import & Modeling</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="powerbi" data-key="powerbi-data">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Master data import and modeling techniques:</p>
+      <ul>
+        <li>Connecting to various data sources</li>
+        <li>Data transformation with Power Query</li>
+        <li>Creating relationships between tables</li>
+        <li>Data modeling best practices</li>
+        <li>Effective data modeling is crucial for building efficient Power BI reports. Learn how to shape and transform your data using Power Query Editor, including cleaning messy data, pivoting/unpivoting columns, and creating calculated columns. Understand how to establish proper relationships between tables (one-to-many, many-to-many) and when to use bi-directional filtering. Explore techniques for optimizing data models for performance, including managing date tables and implementing star schema designs.</li>
+      </ul>
+    </section>
+
+    <section id="powerbi-visuals">
+      <h3>3. Creating Visuals</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="powerbi" data-key="powerbi-visuals">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Design compelling visualizations:</p>
+      <ul>
+        <li>Basic chart types (bar, line, pie)</li>
+        <li>Advanced visualizations (maps, gauges)</li>
+        <li>Formatting and styling visuals</li>
+        <li>Interactive visual elements</li>
+        <li>Power BI offers a wide array of visualization options to represent your data effectively. Learn how to choose the right chart type for your data story, customize visual properties, and apply conditional formatting. Explore advanced features like drill-through, tooltips, and bookmarks to create interactive reports. Understand best practices for dashboard design, including layout principles, color selection, and accessibility considerations to ensure your visuals communicate insights clearly to all users.</li>
+      </ul>
+    </section>
+
+    <section id="powerbi-dax">
+      <h3>4. Using DAX for Calculations</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="powerbi" data-key="powerbi-dax">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Master Data Analysis Expressions (DAX):</p>
+      <ul>
+        <li>DAX formula basics</li>
+        <li>Common DAX functions</li>
+        <li>Measures vs calculated columns</li>
+        <li>Time intelligence functions</li>
+        <li>DAX is the formula language that powers calculations in Power BI. Learn the fundamentals of DAX syntax and how to create calculated columns and measures. Explore essential functions like SUM, AVERAGE, FILTER, and CALCULATE. Understand the crucial difference between row context and filter context in DAX. Master time intelligence functions for year-to-date, quarter-to-date, and period-over-period comparisons. These skills will enable you to create sophisticated calculations that drive meaningful business insights.</li>
+      </ul>
+    </section>
+
+    <section id="powerbi-filters">
+      <h3>5. Filters and Slicers</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="powerbi" data-key="powerbi-filters">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement effective filtering:</p>
+      <ul>
+        <li>Filter types and hierarchies</li>
+        <li>Interactive slicers</li>
+        <li>Cross-filtering visuals</li>
+        <li>Advanced filtering techniques</li>
+        <li>Filters and slicers are powerful tools that enable users to interact with your reports. Learn how to implement different types of filters (visual-level, page-level, report-level) and understand filter precedence. Create interactive slicers that allow users to explore data dynamically. Implement advanced techniques like relative date filtering, syncing slicers across pages, and using measures to create dynamic filter logic. These skills will help you build reports that are both comprehensive and user-friendly.</li>
+      </ul>
+    </section>
+
+    <section id="powerbi-publishing">
+      <h3>6. Publishing & Sharing Reports</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="powerbi" data-key="powerbi-publishing">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Share your Power BI content:</p>
+      <ul>
+        <li>Publishing to Power BI Service</li>
+        <li>Creating and sharing dashboards</li>
+        <li>Workspaces and apps</li>
+        <li>Row-level security</li>
+        <li>Learn how to share your Power BI content with colleagues and stakeholders. Understand the publishing process from Power BI Desktop to the Power BI Service. Create and organize workspaces for team collaboration, and package reports into apps for easy distribution. Implement row-level security to ensure users only see data they're authorized to view. Explore sharing options including direct sharing, publishing to web, and embedding in other applications.</li>
+      </ul>
+    </section>
+
+    <section id="powerbi-dashboards">
+      <h3>7. Real-World Dashboards</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="powerbi" data-key="powerbi-dashboards">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Build professional dashboards:</p>
+      <ul>
+        <li>Dashboard design principles</li>
+        <li>KPI visualization</li>
+        <li>Mobile-optimized layouts</li>
+        <li>Performance optimization</li>
+        <li>Combine all your Power BI skills to create professional, real-world dashboards. Learn dashboard design principles that ensure clarity and impact. Implement key performance indicators (KPIs) that highlight critical business metrics. Optimize your dashboards for mobile viewing and ensure they load quickly by applying performance best practices. Learn how to incorporate storytelling elements that guide users through your data narrative, making your dashboards not just informative but truly actionable.</li>
+      </ul>
+    </section>
+
+    <button id="powerbi-certificate-btn" class="certificate-btn" onclick="goToCertificate('Power BI Essentials')">Get Power BI Certificate</button>
+    <div class="course-complete-note" id="powerbi-complete-note">✅ Power BI Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Tableau for Business Course -->
+  <div class="course" id="tableau-course">
+    <h2>Tableau for Business</h2>
+    <p class="progress-info" id="tableau-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="tableau-progress-message"></p>
+
+    <section id="tableau-interface">
+      <h3>1. Tableau Interface Overview</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="tableau" data-key="tableau-interface">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Get familiar with Tableau's workspace:</p>
+      <ul>
+        <li>Tableau Desktop interface components</li>
+        <li>Data pane and analytics pane</li>
+        <li>Shelves and cards</li>
+        <li>Show Me feature</li>
+        <li>Tableau is a powerful data visualization tool that helps businesses see and understand their data. The interface consists of several key components including the data pane (where you connect to and manage data sources), the shelves (where you drag fields to create visualizations), and the cards (which control various aspects of your visualization). The Show Me feature suggests appropriate chart types based on your selected fields. Understanding these interface elements is the first step to creating effective data visualizations in Tableau.</li>
+      </ul>
+    </section>
+
+    <section id="tableau-data">
+      <h3>2. Connecting to Data</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="tableau" data-key="tableau-data">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Connect Tableau to various data sources:</p>
+      <ul>
+        <li>Live connections vs extracts</li>
+        <li>Joining and blending data</li>
+        <li>Data preparation techniques</li>
+        <li>Data source filters</li>
+        <li>Tableau can connect to virtually any data source from simple Excel files to complex databases. Learn when to use live connections versus data extracts for optimal performance. Master techniques for joining related tables and blending data from different sources. Prepare your data for analysis by pivoting, splitting fields, and creating calculated fields. Implement data source filters to improve performance and focus your analysis on relevant data subsets.</li>
+      </ul>
+    </section>
+
+    <section id="tableau-charts">
+      <h3>3. Building Basic Charts</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="tableau" data-key="tableau-charts">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create fundamental visualizations:</p>
+      <ul>
+        <li>Bar charts and line graphs</li>
+        <li>Scatter plots</li>
+        <li>Maps and geographic visualizations</li>
+        <li>Pie charts and donut charts</li>
+        <li>Tableau makes it easy to create a wide variety of charts that reveal patterns and insights in your data. Learn how to build basic but powerful visualizations like bar charts (for comparing categories), line graphs (for showing trends over time), and scatter plots (for revealing relationships between measures). Create geographic visualizations by plotting data on maps. Understand when to use different chart types and how to avoid common visualization pitfalls that can mislead viewers.</li>
+      </ul>
+    </section>
+
+    <section id="tableau-filters">
+      <h3>4. Filters and Parameters</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="tableau" data-key="tableau-filters">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement interactive controls:</p>
+      <ul>
+        <li>Filter types and applications</li>
+        <li>Parameter controls</li>
+        <li>Context filters</li>
+        <li>Top N filtering</li>
+        <li>Filters and parameters make your Tableau visualizations interactive and user-friendly. Learn about different filter types (quick filters, data source filters, context filters) and when to use each. Create parameter controls that allow users to dynamically change aspects of your visualization. Implement top N filtering to focus on the most important data points. These interactive elements transform static reports into powerful analytical tools that users can explore to find their own insights.</li>
+      </ul>
+    </section>
+
+    <section id="tableau-calculations">
+      <h3>5. Calculated Fields</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="tableau" data-key="tableau-calculations">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create custom calculations:</p>
+      <ul>
+        <li>Basic arithmetic calculations</li>
+        <li>Logical functions (IF, CASE)</li>
+        <li>Date calculations</li>
+        <li>Table calculation types</li>
+        <li>Calculated fields extend your analysis capabilities in Tableau by allowing you to create custom metrics and dimensions. Learn how to build basic arithmetic calculations for derived metrics. Use logical functions like IF and CASE to create categorical groupings. Implement date calculations for time-based analysis. Master table calculations (like running totals and percent of total) that compute based on the visualization structure rather than the raw data.</li>
+      </ul>
+    </section>
+
+    <section id="tableau-dashboards">
+      <h3>6. Dashboards and Stories</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="tableau" data-key="tableau-dashboards">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Build comprehensive dashboards:</p>
+      <ul>
+        <li>Dashboard layout and design</li>
+        <li>Interactive dashboard actions</li>
+        <li>Device-specific layouts</li>
+        <li>Data storytelling with stories</li>
+        <li>Dashboards combine multiple visualizations into a cohesive analytical experience. Learn dashboard design principles that ensure clarity and effectiveness. Implement interactive dashboard actions (filtering, highlighting, URL actions) that connect your visualizations. Create device-specific layouts to ensure your dashboards look great on any screen. Use Tableau's story feature to guide viewers through a data narrative with sequenced points and annotations.</li>
+      </ul>
+    </section>
+
+    <section id="tableau-business">
+      <h3>7. Business Use Cases</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="tableau" data-key="tableau-business">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Apply Tableau to business scenarios:</p>
+      <ul>
+        <li>Sales performance analysis</li>
+        <li>Customer segmentation</li>
+        <li>Financial reporting</li>
+        <li>Operational metrics tracking</li>
+        <li>Apply your Tableau skills to real-world business scenarios. Analyze sales performance with cohort analysis and sales funnels. Segment customers using demographic and behavioral attributes. Create financial reports with variance analysis and KPI tracking. Visualize operational metrics to identify bottlenecks and improvement opportunities. These practical applications demonstrate Tableau's value in driving data-informed business decisions across various functional areas.</li>
+      </ul>
+    </section>
+
+    <button id="tableau-certificate-btn" class="certificate-btn" onclick="goToCertificate('Tableau for Business')">Get Tableau Certificate</button>
+    <div class="course-complete-note" id="tableau-complete-note">✅ Tableau Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Advanced Excel Analytics Course -->
+  <div class="course" id="excel-course">
+    <h2>Advanced Excel Analytics</h2>
+    <p class="progress-info" id="excel-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="excel-progress-message"></p>
+
+    <section id="excel-formulas">
+      <h3>1. Advanced Formulas</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="excel" data-key="excel-formulas">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Master complex Excel formulas:</p>
+      <ul>
+        <li>Nested functions</li>
+        <li>Array formulas</li>
+        <li>Text manipulation functions</li>
+        <li>Date and time calculations</li>
+        <li>Excel's formula capabilities go far beyond basic arithmetic. Learn how to combine multiple functions in nested formulas to solve complex problems. Implement powerful array formulas that perform multiple calculations simultaneously. Use text functions to clean and manipulate string data. Create sophisticated date and time calculations for scheduling and duration analysis. These advanced formula techniques will help you tackle more complex analytical challenges in Excel.</li>
+      </ul>
+    </section>
+
+    <section id="excel-lookup">
+      <h3>2. Lookup Functions</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="excel" data-key="excel-lookup">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Retrieve data efficiently:</p>
+      <ul>
+        <li>VLOOKUP and HLOOKUP</li>
+        <li>INDEX-MATCH combination</li>
+        <li>XLOOKUP (newer versions)</li>
+        <li>Error handling with lookups</li>
+        <li>Lookup functions are essential for finding and retrieving specific data from large tables. Master VLOOKUP and HLOOKUP for vertical and horizontal lookups. Learn the more flexible INDEX-MATCH combination that overcomes many limitations of VLOOKUP. Explore XLOOKUP (in newer Excel versions) which combines the best features of previous lookup methods. Implement error handling to make your lookup formulas more robust when data might be missing or invalid.</li>
+      </ul>
+    </section>
+
+    <section id="excel-pivots">
+      <h3>3. Pivot Tables</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="excel" data-key="excel-pivots">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Analyze data with pivot tables:</p>
+      <ul>
+        <li>Creating and modifying pivot tables</li>
+        <li>Grouping and calculated fields</li>
+        <li>Pivot charts</li>
+        <li>Slicers and timelines</li>
+        <li>Pivot tables are Excel's most powerful data analysis feature. Learn how to transform raw data into meaningful summaries with just a few clicks. Group dates into months/quarters and numeric values into ranges. Add calculated fields to extend your analysis capabilities. Create pivot charts that update dynamically with your pivot table. Implement slicers and timelines for interactive filtering that makes your reports user-friendly.</li>
+      </ul>
+    </section>
+
+    <section id="excel-formatting">
+      <h3>4. Conditional Formatting</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="excel" data-key="excel-formatting">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Visualize data with formatting:</p>
+      <ul>
+        <li>Data bars and color scales</li>
+        <li>Icon sets</li>
+        <li>Custom formula rules</li>
+        <li>Dynamic formatting</li>
+        <li>Conditional formatting brings your data to life by visually highlighting patterns and exceptions. Use data bars and color scales to create in-cell bar charts and heat maps. Apply icon sets to categorize data at a glance. Create custom rules using formulas for advanced formatting logic. Implement dynamic formatting that responds to user inputs or changing data conditions, making your spreadsheets more interactive and insightful.</li>
+      </ul>
+    </section>
+
+    <section id="excel-macros">
+      <h3>5. Macros & VBA Basics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="excel" data-key="excel-macros">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Automate tasks with macros:</p>
+      <ul>
+        <li>Recording and running macros</li>
+        <li>Basic VBA programming</li>
+        <li>Automating repetitive tasks</li>
+        <li>User forms and controls</li>
+        <li>Macros and VBA (Visual Basic for Applications) can automate repetitive tasks and extend Excel's functionality. Learn how to record macros that capture your actions for playback. Edit recorded macros to make them more flexible and powerful. Write simple VBA procedures to automate complex workflows. Create user forms with controls (buttons, drop-downs) that make your macros accessible to other users. These automation skills can save hours of manual work.</li>
+      </ul>
+    </section>
+
+    <section id="excel-forecasting">
+      <h3>6. Forecasting Tools</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="excel" data-key="excel-forecasting">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Predict trends and patterns:</p>
+      <ul>
+        <li>Moving averages</li>
+        <li>Exponential smoothing</li>
+        <li>Regression analysis</li>
+        <li>Forecast sheets</li>
+        <li>Excel offers several tools for analyzing trends and making predictions. Calculate moving averages to smooth out short-term fluctuations. Implement exponential smoothing for time-series forecasting. Perform regression analysis to identify relationships between variables. Use Excel's built-in Forecast Sheet feature to automatically generate predictions with confidence intervals. These techniques help you move beyond describing what happened to predicting what might happen next.</li>
+      </ul>
+    </section>
+
+    <section id="excel-dashboards">
+      <h3>7. Dashboards in Excel</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="excel" data-key="excel-dashboards">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create executive dashboards:</p>
+      <ul>
+        <li>Dashboard design principles</li>
+        <li>Interactive controls</li>
+        <li>Dynamic charts</li>
+        <li>Data validation techniques</li>
+        <li>Combine all your advanced Excel skills to create professional dashboards that communicate key metrics at a glance. Apply dashboard design principles for clarity and impact. Add interactive controls (drop-downs, option buttons) that let users customize their view. Create dynamic charts that update based on user selections. Implement data validation to ensure inputs are appropriate. A well-designed Excel dashboard can replace multiple reports and provide executives with real-time insights into business performance.</li>
+      </ul>
+    </section>
+
+    <button id="excel-certificate-btn" class="certificate-btn" onclick="goToCertificate('Advanced Excel Analytics')">Get Excel Certificate</button>
+    <div class="course-complete-note" id="excel-complete-note">✅ Excel Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'professional-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('powerbi');
+      updateProgress('tableau');
+      updateProgress('excel');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

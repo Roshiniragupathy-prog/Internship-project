@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Development Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Professional Development Courses</h1>
+
+  <!-- Azure Admin Basics Course -->
+  <div class="course" id="azure-course">
+    <h2>Azure Admin Basics</h2>
+    <p class="progress-info" id="azure-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="azure-progress-message"></p>
+
+    <section id="azure-intro">
+      <h3>1. Introduction to Azure</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure" data-key="azure-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the fundamentals of Microsoft Azure:</p>
+      <ul>
+        <li>Overview of cloud computing and Azure services</li>
+        <li>Azure global infrastructure (regions, availability zones)</li>
+        <li>Azure portal and command-line interfaces</li>
+        <li>Azure pricing models and cost management</li>
+        <li>Microsoft Azure is a comprehensive cloud computing platform offering over 200 products and services. It provides infrastructure as a service (IaaS), platform as a service (PaaS), and software as a service (SaaS) solutions. Azure operates in 60+ regions worldwide, more than any other cloud provider, with multiple data centers in each region for redundancy. The Azure portal is the web-based interface for managing resources, while Azure CLI and PowerShell offer command-line control. Understanding Azure's consumption-based pricing and tools like the Pricing Calculator and Cost Management helps optimize cloud spending. Azure's hybrid capabilities allow seamless integration between on-premises and cloud environments, making it ideal for organizations transitioning to the cloud.</li>
+      </ul>
+    </section>
+
+    <section id="resource-groups">
+      <h3>2. Resource Groups & Subscriptions</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure" data-key="resource-groups">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Organize and manage Azure resources:</p>
+      <ul>
+        <li>Creating and managing resource groups</li>
+        <li>Subscription management and organization</li>
+        <li>Resource tagging strategies</li>
+        <li>Azure Resource Manager (ARM) templates</li>
+        <li>Resource groups are containers that hold related resources for an Azure solution, typically grouping resources by lifecycle, ownership, or purpose. Subscriptions are fundamental units of management, billing, and scale in Azure, with each having limits and quotas. Effective tagging (key-value pairs) enables better organization, cost tracking, and automation. ARM templates are JSON files that declaratively define infrastructure, enabling Infrastructure as Code (IaC) practices for consistent, repeatable deployments. Proper resource organization is crucial for managing complex environments, implementing governance policies, and controlling costs. Azure Policy and Management Groups help enforce standards across multiple subscriptions in enterprise environments.</li>
+      </ul>
+    </section>
+
+    <section id="identity-services">
+      <h3>3. Azure Identity Services</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure" data-key="identity-services">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage authentication and authorization:</p>
+      <ul>
+        <li>Azure Active Directory (AD) fundamentals</li>
+        <li>User and group management</li>
+        <li>Role-based access control (RBAC)</li>
+        <li>Multi-factor authentication (MFA)</li>
+        <li>Azure AD is Microsoft's cloud-based identity and access management service, central to securing Azure resources. It supports single sign-on (SSO), device management, and application access control. RBAC provides fine-grained access management with built-in roles (Owner, Contributor, Reader) and custom role definitions. Conditional Access policies add security layers by requiring MFA or blocking access from risky locations. Identity protection detects vulnerabilities and suspicious activities. Integrating on-premises AD with Azure AD using Azure AD Connect enables hybrid identity scenarios. Proper identity management is foundational to Azure security, ensuring least-privilege access while maintaining usability.</li>
+      </ul>
+    </section>
+
+    <section id="vm-management">
+      <h3>4. Managing VMs in Azure</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure" data-key="vm-management">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Work with Azure virtual machines:</p>
+      <ul>
+        <li>Creating and configuring VMs</li>
+        <li>VM sizing and performance optimization</li>
+        <li>Availability sets and scale sets</li>
+        <li>Monitoring and maintenance tasks</li>
+        <li>Azure VMs provide on-demand, scalable computing resources with flexible pricing options (pay-as-you-go, reserved instances, spot VMs). Choosing the right VM size (compute, memory, storage optimized) impacts performance and cost. Availability sets distribute VMs across fault domains (hardware failures) and update domains (maintenance events) for high availability. Virtual Machine Scale Sets enable automatic scaling of identical VMs based on demand. Monitoring tools like Azure Monitor and Log Analytics provide insights into performance and health. Regular maintenance includes applying updates, managing disks, and optimizing configurations. Understanding VM lifecycle management helps balance performance, availability, and cost in Azure environments.</li>
+      </ul>
+    </section>
+
+    <section id="storage-backup">
+      <h3>5. Storage & Backup</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure" data-key="storage-backup">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement Azure storage solutions:</p>
+      <ul>
+        <li>Azure storage account types and services</li>
+        <li>Blob, File, Disk, and Queue storage</li>
+        <li>Backup and recovery strategies</li>
+        <li>Storage replication options</li>
+        <li>Azure Storage offers durable, highly available services including Blob (object), File (SMB/NFS), Disk (persistent VM storage), and Queue (messaging) storage. Storage accounts come in different tiers (Standard, Premium) and types (general purpose v2, Blob storage). Backup solutions like Azure Backup protect VMs, files, and databases with configurable retention policies. Azure Site Recovery provides disaster recovery by replicating workloads to secondary regions. Storage replication options range from locally redundant (LRS) to geo-redundant (GRS) with varying durability and cost tradeoffs. Implementing proper storage solutions ensures data availability, protection, and compliance while optimizing costs based on access patterns and business requirements.</li>
+      </ul>
+    </section>
+
+    <section id="network-config">
+      <h3>6. Network Configuration</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure" data-key="network-config">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Configure Azure networking components:</p>
+      <ul>
+        <li>Virtual networks (VNet) and subnets</li>
+        <li>Network security groups (NSGs)</li>
+        <li>Load balancers and application gateways</li>
+        <li>VPN and ExpressRoute connections</li>
+        <li>Azure networking services enable secure communication between Azure resources, on-premises datacenters, and the internet. Virtual networks (VNets) are isolated networks segmented into subnets with configurable IP ranges. Network Security Groups (NSGs) filter traffic with rules for inbound/outbound communication. Azure Load Balancer distributes traffic across VMs, while Application Gateway provides layer 7 load balancing. Site-to-site VPNs connect on-premises networks to Azure, and ExpressRoute offers private, high-speed connections. Proper network design considers security, performance, and connectivity requirements, implementing principles like least privilege access and defense-in-depth for robust cloud architectures.</li>
+      </ul>
+    </section>
+
+    <section id="monitoring-alerts">
+      <h3>7. Monitoring and Alerts</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure" data-key="monitoring-alerts">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement monitoring solutions:</p>
+      <ul>
+        <li>Azure Monitor and Log Analytics</li>
+        <li>Metric alerts and activity logs</li>
+        <li>Azure Service Health</li>
+        <li>Dashboards and workbooks</li>
+        <li>Azure Monitor provides comprehensive monitoring for applications, infrastructure, and networks by collecting metrics, logs, and traces. Log Analytics enables querying and analyzing log data with Kusto Query Language (KQL). Metric alerts notify administrators about performance thresholds being crossed, while activity logs track subscription-level events. Azure Service Health reports service issues and planned maintenance. Custom dashboards visualize key metrics, and workbooks create interactive reports. Effective monitoring establishes baselines, detects anomalies, and enables proactive issue resolution. Alert rules should balance responsiveness with avoiding noise, focusing on actionable events that impact service availability or performance.</li>
+      </ul>
+    </section>
+
+    <button id="azure-certificate-btn" class="certificate-btn" onclick="goToCertificate('Azure Admin Basics')">Get Azure Certificate</button>
+    <div class="course-complete-note" id="azure-complete-note">✅ Azure Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Managing VMs on AWS Course -->
+  <div class="course" id="aws-course">
+    <h2>Managing VMs on AWS</h2>
+    <p class="progress-info" id="aws-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="aws-progress-message"></p>
+
+    <section id="ec2-instances">
+      <h3>1. Launching EC2 Instances</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws" data-key="ec2-instances">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create and configure EC2 instances:</p>
+      <ul>
+        <li>EC2 instance types and families</li>
+        <li>Choosing the right AMI (Amazon Machine Image)</li>
+        <li>Instance launch wizard walkthrough</li>
+        <li>Instance lifecycle management</li>
+        <li>Amazon EC2 (Elastic Compute Cloud) provides scalable virtual servers in the AWS cloud. EC2 offers various instance types optimized for different workloads - compute-optimized, memory-optimized, storage-optimized, and accelerated computing instances. When launching an instance, you select an AMI which contains the software configuration (OS, application server, applications). The launch wizard guides you through selecting instance type, configuring networking, adding storage, and setting security. Understanding instance lifecycle states (pending, running, stopping, stopped, terminating, terminated) helps manage costs and availability. EC2 provides flexible pricing models including On-Demand, Reserved Instances, and Spot Instances to optimize costs based on usage patterns.</li>
+      </ul>
+    </section>
+
+    <section id="security-groups">
+      <h3>2. Security Groups and Key Pairs</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws" data-key="security-groups">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Secure your EC2 instances:</p>
+      <ul>
+        <li>Security group configuration and rules</li>
+        <li>Creating and managing key pairs</li>
+        <li>Network access control best practices</li>
+        <li>Instance metadata service protection</li>
+        <li>Security groups act as virtual firewalls controlling inbound and outbound traffic to EC2 instances. They operate at the instance level (not subnet level) and support allow rules only. Key pairs (public and private keys) authenticate users when connecting to instances. Best practices include: using SSH (port 22) for Linux and RDP (port 3389) for Windows, restricting access to specific IPs, implementing the principle of least privilege, and regularly rotating keys. The Instance Metadata Service (IMDS) provides instance-specific configuration data and should be secured, especially in multi-tenant environments. Proper security configuration prevents unauthorized access while allowing legitimate traffic to your instances.</li>
+      </ul>
+    </section>
+
+    <section id="connecting-instances">
+      <h3>3. Connecting to Instances</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws" data-key="connecting-instances">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Access your EC2 instances:</p>
+      <ul>
+        <li>SSH for Linux instances</li>
+        <li>RDP for Windows instances</li>
+        <li>EC2 Instance Connect</li>
+        <li>Session Manager for secure access</li>
+        <li>Linux instances are typically accessed via SSH using terminal clients like PuTTY or the native SSH command. Windows instances use Remote Desktop Protocol (RDP). AWS Systems Manager Session Manager provides secure, auditable instance access without needing open inbound ports or bastion hosts. EC2 Instance Connect offers browser-based SSH access with temporary credentials. Best practices include using SSH key pairs instead of passwords, implementing multi-factor authentication where possible, and logging all access attempts. Proper connection methods ensure secure administration while maintaining compliance with organizational security policies.</li>
+      </ul>
+    </section>
+
+    <section id="using-amis">
+      <h3>4. Using AMIs</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws" data-key="using-amis">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Work with Amazon Machine Images:</p>
+      <ul>
+        <li>Public vs. private AMIs</li>
+        <li>Creating custom AMIs</li>
+        <li>AMI sharing and permissions</li>
+        <li>AMI lifecycle management</li>
+        <li>Amazon Machine Images (AMIs) are templates containing the software configuration for instances. AWS provides public AMIs with common OS configurations, while you can create private AMIs with your custom configurations. Custom AMIs are created by launching an instance, configuring it, and then creating an image. AMIs can be shared across AWS accounts or made public. AMI lifecycle management includes deprecating old images and maintaining patch levels. Using custom AMIs enables consistent deployments, faster launch times, and adherence to organizational standards. AMIs are region-specific and can be copied across regions as needed.</li>
+      </ul>
+    </section>
+
+    <section id="elastic-ips">
+      <h3>5. Elastic IPs and Storage</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws" data-key="elastic-ips">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage networking and storage:</p>
+      <ul>
+        <li>Elastic IP address allocation</li>
+        <li>EC2 instance storage options</li>
+        <li>EBS volume types and performance</li>
+        <li>Instance store volumes</li>
+        <li>Elastic IP addresses are static IPv4 addresses that you can allocate to your account and associate with instances. They're useful when you need a persistent public IP. EC2 offers several storage options: Amazon EBS (Elastic Block Store) provides persistent block storage volumes, while instance store volumes offer temporary block-level storage physically attached to the host computer. EBS volume types include General Purpose SSD (gp3), Provisioned IOPS SSD (io1/io2), Throughput Optimized HDD (st1), and Cold HDD (sc1). Choosing the right storage type and size impacts performance and cost. Proper storage management ensures data durability, availability, and meets performance requirements.</li>
+      </ul>
+    </section>
+
+    <section id="monitoring-metrics">
+      <h3>6. Monitoring and Metrics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws" data-key="monitoring-metrics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Monitor EC2 performance:</p>
+      <ul>
+        <li>Amazon CloudWatch metrics</li>
+        <li>EC2 status checks</li>
+        <li>Custom metrics and alarms</li>
+        <li>Logs and dashboards</li>
+        <li>Amazon CloudWatch provides monitoring for EC2 instances, collecting metrics like CPU utilization, network traffic, and disk activity. EC2 performs automatic status checks to identify hardware and software issues. You can create custom metrics and set alarms to notify you when thresholds are breached. CloudWatch Logs can collect, monitor, and store log files from instances. Dashboards provide visualization of key metrics. Effective monitoring helps maintain instance health, optimize performance, and troubleshoot issues. Setting up proper alerts enables proactive response to potential problems before they impact users.</li>
+      </ul>
+    </section>
+
+    <section id="auto-scaling">
+      <h3>7. Auto Scaling Basics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws" data-key="auto-scaling">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement automatic scaling:</p>
+      <ul>
+        <li>Auto Scaling groups</li>
+        <li>Scaling policies and triggers</li>
+        <li>Launch configurations</li>
+        <li>Lifecycle hooks</li>
+        <li>EC2 Auto Scaling helps maintain application availability by automatically adding or removing instances based on demand. An Auto Scaling group contains a collection of EC2 instances that share similar characteristics. Scaling policies define when to scale out (add instances) or scale in (remove instances) based on metrics like CPU utilization. Launch configurations specify how to configure new instances. Lifecycle hooks enable custom actions when instances launch or terminate. Auto Scaling ensures you have the right number of instances available to handle your application load while optimizing costs.</li>
+      </ul>
+    </section>
+
+    <button id="aws-certificate-btn" class="certificate-btn" onclick="goToCertificate('Managing VMs on AWS')">Get AWS Certificate</button>
+    <div class="course-complete-note" id="aws-complete-note">✅ AWS Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Cloud Networking Essentials Course -->
+  <div class="course" id="networking-course">
+    <h2>Cloud Networking Essentials</h2>
+    <p class="progress-info" id="networking-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="networking-progress-message"></p>
+
+    <section id="cloud-networks">
+      <h3>1. Basics of Cloud Networks</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="networking" data-key="cloud-networks">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand fundamental cloud networking concepts:</p>
+      <ul>
+        <li>Cloud networking vs traditional networking</li>
+        <li>Virtual networks and subnets</li>
+        <li>Network segmentation strategies</li>
+        <li>Cloud provider networking services</li>
+        <li>Cloud networking differs from traditional networking by using software-defined networking (SDN) to create virtual networks that operate independently of physical hardware. Virtual networks provide logical isolation within shared cloud infrastructure. Subnets divide virtual networks into smaller segments, often based on function or security requirements. Effective network segmentation improves security and performance by limiting east-west traffic. Major cloud providers offer networking services like AWS VPC, Azure Virtual Network, and Google Cloud VPC. Understanding these foundational concepts is essential for designing secure, scalable cloud architectures that meet application requirements.</li>
+      </ul>
+    </section>
+
+    <section id="ip-addressing">
+      <h3>2. IP Addressing in the Cloud</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="networking" data-key="ip-addressing">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage IP addressing schemes:</p>
+      <ul>
+        <li>Private vs public IP addresses</li>
+        <li>CIDR notation and subnet design</li>
+        <li>Elastic and static IPs</li>
+        <li>IP address management tools</li>
+        <li>Cloud networks use both private (RFC 1918) and public IP addresses. CIDR notation (like 10.0.0.0/16) defines IP ranges and subnet sizes. Proper subnet design considers current needs and future growth. Cloud providers offer elastic IP addresses (AWS) or static public IPs (Azure) for persistent public addressing. IPAM tools help track and manage address allocation. Effective IP addressing prevents conflicts, enables proper routing, and supports network growth. Cloud environments often require careful planning to avoid overlapping IP ranges when connecting to on-premises networks.</li>
+      </ul>
+    </section>
+
+    <section id="dns-loadbalancing">
+      <h3>3. DNS and Load Balancing</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="networking" data-key="dns-loadbalancing">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement name resolution and traffic distribution:</p>
+      <ul>
+        <li>Cloud DNS services</li>
+        <li>Load balancer types (ALB, NLB, GLB)</li>
+        <li>Health checks and routing policies</li>
+        <li>Content delivery networks (CDNs)</li>
+        <li>Cloud DNS services like AWS Route 53, Azure DNS, and Google Cloud DNS provide scalable domain name resolution. Load balancers distribute traffic across multiple targets - Application Load Balancers (ALB) operate at layer 7, Network Load Balancers (NLB) at layer 4, and Global Load Balancers (GLB) across regions. Health checks monitor backend resource availability. CDNs like CloudFront and Azure CDN cache content at edge locations. Proper implementation of these services improves application availability, performance, and user experience while providing redundancy against failures.</li>
+      </ul>
+    </section>
+
+    <section id="vpc-config">
+      <h3>4. Virtual Private Cloud (VPC)</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="networking" data-key="vpc-config">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Configure cloud network isolation:</p>
+      <ul>
+        <li>VPC architecture and components</li>
+        <li>Subnet design and routing</li>
+        <li>NAT gateways and internet gateways</li>
+        <li>VPC peering and transit gateways</li>
+        <li>Virtual Private Clouds (VPCs) provide logically isolated network environments in the cloud. Key components include subnets, route tables, network ACLs, and gateways. Public subnets have routes to internet gateways, while private subnets use NAT gateways for outbound access. VPC peering connects VPCs, and transit gateways enable hub-and-spoke topologies. Proper VPC design considers security, scalability, and connectivity requirements. Network ACLs provide stateless filtering at the subnet level, while security groups offer stateful filtering at the instance level.</li>
+      </ul>
+    </section>
+
+    <section id="firewalls-gateways">
+      <h3>5. Firewalls and Gateways</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="networking" data-key="firewalls-gateways">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Secure cloud network traffic:</p>
+      <ul>
+        <li>Cloud firewall services</li>
+        <li>Web application firewalls (WAF)</li>
+        <li>VPN gateways and direct connections</li>
+        <li>Network virtual appliances</li>
+        <li>Cloud-native firewall services like AWS Network Firewall and Azure Firewall provide managed network protection. Web Application Firewalls (WAF) protect against web exploits. VPN gateways establish encrypted connections to on-premises networks, while direct connect services offer dedicated private connectivity. Network virtual appliances (NVAs) from third-party vendors can extend familiar security controls to the cloud. Layering these security mechanisms creates defense-in-depth for cloud workloads.</li>
+      </ul>
+    </section>
+
+    <section id="monitoring-logging">
+      <h3>6. Monitoring & Logging</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="networking" data-key="monitoring-logging">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Track and analyze network activity:</p>
+      <ul>
+        <li>Flow logs and traffic analysis</li>
+        <li>Cloud monitoring services</li>
+        <li>Alerting and anomaly detection</li>
+        <li>Network performance metrics</li>
+        <li>VPC flow logs capture information about IP traffic. Cloud monitoring services like CloudWatch, Azure Monitor, and Stackdriver provide visibility into network performance. Alerting rules notify administrators about unusual activity or threshold breaches. Network performance metrics include latency, throughput, and packet loss. Effective monitoring helps troubleshoot issues, optimize performance, and detect security threats. Centralized logging enables compliance reporting and forensic analysis.</li>
+      </ul>
+    </section>
+
+    <section id="troubleshooting">
+      <h3>7. Troubleshooting Networking Issues</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="networking" data-key="troubleshooting">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Diagnose and resolve network problems:</p>
+      <ul>
+        <li>Common cloud networking issues</li>
+        <li>Connectivity testing tools</li>
+        <li>Route analysis and packet tracing</li>
+        <li>Security group and NACL troubleshooting</li>
+        <li>Common issues include misconfigured security groups, incorrect route tables, DNS resolution problems, and MTU mismatches. Connectivity testing tools like ping, traceroute, and telnet help isolate problems. Route analyzers show the path traffic takes through your network. Security group and NACL misconfigurations often block legitimate traffic. Methodical troubleshooting approaches help quickly identify and resolve networking issues in cloud environments where traditional tools may not be available.</li>
+      </ul>
+    </section>
+
+    <button id="networking-certificate-btn" class="certificate-btn" onclick="goToCertificate('Cloud Networking Essentials')">Get Networking Certificate</button>
+    <div class="course-complete-note" id="networking-complete-note">✅ Networking Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'professional-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('azure');
+      updateProgress('aws');
+      updateProgress('networking');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

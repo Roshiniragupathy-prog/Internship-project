@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cybersecurity Professional Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Cybersecurity Professional Courses</h1>
+
+  <!-- Network Security Essentials Course -->
+  <div class="course" id="network-security-course">
+    <h2>Network Security Essentials</h2>
+    <p class="progress-info" id="network-security-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="network-security-progress-message"></p>
+
+    <section id="network-basics">
+      <h3>1. Basics of Network Security</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="network-security" data-key="network-basics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the fundamentals of network security:</p>
+      <ul>
+        <li>Network security concepts and principles</li>
+        <li>Confidentiality, Integrity, Availability (CIA triad)</li>
+        <li>Network security architecture</li>
+        <li>Security policies and procedures</li>
+        <li>Network security is the practice of preventing and protecting against unauthorized intrusion into corporate networks. It involves implementing both hardware and software technologies to secure the underlying networking infrastructure from misuse, malfunction, modification, destruction, or improper disclosure. The CIA triad forms the foundation of network security - ensuring data confidentiality (only authorized access), integrity (data isn't altered improperly), and availability (systems are accessible when needed). Modern network security architecture typically includes multiple layers of defense at the edge and within the network, with each layer implementing policies and controls. Effective network security requires comprehensive policies that define proper network usage, monitoring requirements, and response procedures for security incidents.</li>
+      </ul>
+    </section>
+
+    <section id="threats-vulnerabilities">
+      <h3>2. Threats and Vulnerabilities</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="network-security" data-key="threats-vulnerabilities">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn about common network security threats:</p>
+      <ul>
+        <li>Types of network attacks (DDoS, MITM, phishing)</li>
+        <li>Vulnerability assessment</li>
+        <li>Zero-day exploits</li>
+        <li>Social engineering techniques</li>
+        <li>Network security threats come in many forms, ranging from passive eavesdropping to active attacks that disrupt network operations. Distributed Denial of Service (DDoS) attacks overwhelm systems with traffic, while Man-in-the-Middle (MITM) attacks intercept communications. Phishing uses deceptive messages to trick users into revealing sensitive information. Vulnerabilities are weaknesses in systems that can be exploited - these might exist in software, hardware, or even human processes. Regular vulnerability assessments help identify and prioritize these weaknesses before attackers find them. Zero-day exploits take advantage of previously unknown vulnerabilities before developers can create patches.</li>
+      </ul>
+    </section>
+
+    <section id="firewalls-vpns">
+      <h3>3. Firewalls and VPNs</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="network-security" data-key="firewalls-vpns">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore network security technologies:</p>
+      <ul>
+        <li>Firewall types and configurations</li>
+        <li>Virtual Private Networks (VPNs)</li>
+        <li>Intrusion detection vs. prevention</li>
+        <li>Network segmentation strategies</li>
+        <li>Firewalls act as gatekeepers between trusted internal networks and untrusted external networks, controlling traffic based on security rules. Modern firewalls include packet-filtering, stateful inspection, and next-generation firewalls with deep packet inspection. VPNs create encrypted tunnels for secure remote access, allowing users to connect to private networks over public infrastructure. Intrusion Detection Systems (IDS) monitor networks for suspicious activity, while Intrusion Prevention Systems (IPS) can actively block threats. Network segmentation divides networks into smaller zones to limit attack surfaces and contain breaches. Together, these technologies form the first line of defense in network security architectures.</li>
+      </ul>
+    </section>
+
+    <section id="ids-ips">
+      <h3>4. IDS and IPS</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="network-security" data-key="ids-ips">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand intrusion detection and prevention:</p>
+      <ul>
+        <li>Signature-based vs anomaly-based detection</li>
+        <li>Host-based vs network-based IDS</li>
+        <li>IPS deployment strategies</li>
+        <li>Response to detected threats</li>
+        <li>Intrusion Detection Systems (IDS) and Intrusion Prevention Systems (IPS) are critical components of network security. Signature-based detection identifies known attack patterns, while anomaly-based detection looks for deviations from normal behavior. Host-based systems protect individual devices, while network-based systems monitor traffic across network segments. Effective IPS deployment requires careful placement at network choke points and tuning to minimize false positives. When threats are detected, responses might include alerting administrators, blocking traffic, or resetting connections. These systems require regular updates to recognize new threats and tuning to adapt to changing network environments.</li>
+      </ul>
+    </section>
+
+    <section id="authentication-methods">
+      <h3>5. Authentication Methods</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="network-security" data-key="authentication-methods">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn about network access control:</p>
+      <ul>
+        <li>Multi-factor authentication</li>
+        <li>Biometric authentication</li>
+        <li>Certificate-based authentication</li>
+        <li>Identity and Access Management (IAM)</li>
+        <li>Authentication verifies user identities before granting network access. Multi-factor authentication combines something you know (password), something you have (token), and something you are (biometric) for stronger security. Biometric methods like fingerprint and facial recognition provide convenient but potentially invasive options. Certificate-based authentication uses digital certificates to verify identities. IAM systems centralize user authentication and authorization across networks, often integrating with directory services like Active Directory. Strong authentication methods are essential for preventing unauthorized access while balancing security with user convenience.</li>
+      </ul>
+    </section>
+
+    <section id="wireless-security">
+      <h3>6. Wireless Security</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="network-security" data-key="wireless-security">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Secure wireless networks:</p>
+      <ul>
+        <li>Wi-Fi encryption protocols (WPA2, WPA3)</li>
+        <li>Wireless intrusion prevention</li>
+        <li>Rogue access point detection</li>
+        <li>Secure guest network configuration</li>
+        <li>Wireless networks introduce unique security challenges due to their broadcast nature. Modern encryption protocols like WPA3 provide stronger protection than outdated WEP. Wireless intrusion prevention systems monitor radio frequencies for unauthorized devices and attacks. Rogue access points that mimic legitimate networks can steal credentials, requiring detection systems to identify them. Guest networks should be isolated from internal resources with bandwidth limits and time restrictions. Proper wireless security requires both technical controls and policies governing acceptable use and device configuration.</li>
+      </ul>
+    </section>
+
+    <section id="security-best-practices">
+      <h3>7. Security Best Practices</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="network-security" data-key="security-best-practices">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement network security policies:</p>
+      <ul>
+        <li>Patch management processes</li>
+        <li>Network monitoring and logging</li>
+        <li>Incident response planning</li>
+        <li>Security awareness training</li>
+        <li>Effective network security requires comprehensive best practices. Regular patch management closes vulnerabilities in network devices and software. Continuous monitoring detects anomalies, with logs retained for forensic analysis. Incident response plans prepare organizations to contain breaches and recover quickly. Security awareness training educates users about threats like phishing. Defense-in-depth strategies combine multiple security layers, while least privilege principles limit access to only what's needed. Regular security audits and penetration testing validate controls. These practices form a security posture that adapts to evolving threats while maintaining business operations.</li>
+      </ul>
+    </section>
+
+    <button id="network-security-certificate-btn" class="certificate-btn" onclick="goToCertificate('Network Security Essentials')">Get Network Security Certificate</button>
+    <div class="course-complete-note" id="network-security-complete-note">✅ Network Security Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- CompTIA Security+ Prep Course -->
+  <div class="course" id="comptia-course">
+    <h2>CompTIA Security+ Prep</h2>
+    <p class="progress-info" id="comptia-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="comptia-progress-message"></p>
+
+    <section id="security-overview">
+      <h3>1. Security+ Overview</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="comptia" data-key="security-overview">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Introduction to CompTIA Security+ certification:</p>
+      <ul>
+        <li>Exam objectives and domains</li>
+        <li>Certification benefits and career paths</li>
+        <li>Security concepts and terminology</li>
+        <li>Study strategies and resources</li>
+        <li>The CompTIA Security+ certification validates foundational cybersecurity skills and is often the first security certification IT professionals earn. The exam covers five domains: Attacks, Threats and Vulnerabilities; Architecture and Design; Implementation; Operations and Incident Response; and Governance, Risk and Compliance. Earning Security+ demonstrates competency in assessing security posture, recommending solutions, monitoring hybrid environments, and understanding laws/regulations. The certification opens doors to security roles and meets DoD 8570 compliance requirements. Effective preparation requires understanding security fundamentals, hands-on practice, and familiarity with exam question formats. Study strategies include creating a study plan, using multiple resources, and taking practice tests to identify knowledge gaps.</li>
+      </ul>
+    </section>
+
+    <section id="threats-attacks">
+      <h3>2. Threats, Attacks & Vulnerabilities</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="comptia" data-key="threats-attacks">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand cybersecurity threats:</p>
+      <ul>
+        <li>Malware types and characteristics</li>
+        <li>Attack vectors and indicators</li>
+        <li>Social engineering techniques</li>
+        <li>Vulnerability scanning concepts</li>
+        <li>This domain covers various cyber threats including viruses, worms, trojans, ransomware, and spyware. Attack vectors range from direct access to wireless, email, supply chain, and cloud-based attacks. Social engineering exploits human psychology through phishing, vishing, smishing, and impersonation. Vulnerability scanning identifies weaknesses in systems before attackers can exploit them. Understanding these threats helps security professionals implement appropriate defenses and recognize attack patterns during monitoring. The Security+ exam tests knowledge of threat characteristics, attack indicators, and appropriate mitigation techniques across different environments.</li>
+      </ul>
+    </section>
+
+    <section id="architecture-design">
+      <h3>3. Architecture and Design</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="comptia" data-key="architecture-design">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn secure system design principles:</p>
+      <ul>
+        <li>Enterprise security architecture</li>
+        <li>Secure network designs</li>
+        <li>Cloud and virtualization security</li>
+        <li>Cryptographic concepts</li>
+        <li>Secure architecture begins with fundamental concepts like defense in depth and least privilege. Enterprise security incorporates secure network architectures (segmentation, VLANs, VPNs), system designs (hardening, baselining), and embedded systems considerations. Cloud security requires understanding shared responsibility models and configuration best practices. Cryptography provides confidentiality, integrity, and authentication through algorithms, protocols, and key management. This domain emphasizes designing security into systems from the start rather than bolting it on afterward. Security+ candidates must understand how to implement secure architectures across on-premises, cloud, and hybrid environments.</li>
+      </ul>
+    </section>
+
+    <section id="identity-access">
+      <h3>4. Identity & Access Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="comptia" data-key="identity-access">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Control access to resources:</p>
+      <ul>
+        <li>Authentication services (RADIUS, LDAP)</li>
+        <li>Access control models (MAC, DAC, RBAC)</li>
+        <li>Identity management solutions</li>
+        <li>Account management policies</li>
+        <li>Identity and Access Management (IAM) ensures only authorized users access specific resources. Authentication services verify identities through centralized directories like RADIUS for network access or LDAP for system access. Access control models include Mandatory (MAC), Discretionary (DAC), and Role-Based (RBAC) approaches. Identity management solutions provide provisioning, federation, and single sign-on capabilities. Account management policies define password complexity, expiration, recovery, and lockout settings. Effective IAM balances security requirements with user productivity while maintaining audit trails for accountability.</li>
+      </ul>
+    </section>
+
+    <section id="risk-management">
+      <h3>5. Risk Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="comptia" data-key="risk-management">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand security risk concepts:</p>
+      <ul>
+        <li>Risk assessment and analysis</li>
+        <li>Business impact analysis</li>
+        <li>Vendor management strategies</li>
+        <li>Security control types</li>
+        <li>Risk management identifies, assesses, and mitigates potential impacts to organizational assets. Qualitative and quantitative risk analysis methods evaluate threat likelihood and potential damage. Business impact analysis determines recovery priorities and timeframes. Third-party vendor risks require assessment through questionnaires, audits, and contract provisions. Security controls may be technical (firewalls), administrative (policies), or physical (locks). The Security+ exam covers risk calculation formulas, control selection based on risk appetite, and compliance frameworks that guide risk management programs.</li>
+      </ul>
+    </section>
+
+    <section id="cryptography">
+      <h3>6. Cryptography</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="comptia" data-key="cryptography">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn cryptographic techniques:</p>
+      <ul>
+        <li>Symmetric vs asymmetric algorithms</li>
+        <li>Public key infrastructure (PKI)</li>
+        <li>Hash functions and digital signatures</li>
+        <li>Cryptographic applications</li>
+        <li>Cryptography provides confidentiality (encryption), integrity (hashing), authentication (digital signatures), and non-repudiation. Symmetric algorithms like AES use one key for fast bulk encryption, while asymmetric algorithms like RSA use key pairs for secure key exchange. PKI manages digital certificates through certificate authorities and registration processes. Hash functions create fixed-length digests to verify data integrity. Cryptographic applications include secure protocols (SSL/TLS), encrypted storage, and blockchain technologies. Security+ candidates must understand algorithm strengths, proper implementation, and common cryptographic attacks like collisions or side-channel attacks.</li>
+      </ul>
+    </section>
+
+    <section id="exam-practice">
+      <h3>7. Exam Practice & Tips</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="comptia" data-key="exam-practice">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Prepare for the Security+ exam:</p>
+      <ul>
+        <li>Practice test strategies</li>
+        <li>Performance-based question tips</li>
+        <li>Time management techniques</li>
+        <li>Exam day preparation</li>
+        <li>Effective exam preparation involves taking timed practice tests to assess knowledge gaps and build stamina. Performance-based questions test practical skills through simulations or drag-and-drop activities. Time management is crucial, with about one minute per multiple-choice question. Exam day preparation includes knowing testing center policies, bringing required identification, and managing stress. Security+ candidates should review all exam objectives, focus on weak areas, and understand concepts rather than memorizing facts. Practical experience with security tools and configurations greatly enhances exam performance and real-world readiness.</li>
+      </ul>
+    </section>
+
+    <button id="comptia-certificate-btn" class="certificate-btn" onclick="goToCertificate('CompTIA Security+ Prep')">Get Security+ Certificate</button>
+    <div class="course-complete-note" id="comptia-complete-note">✅ CompTIA Security+ Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Incident Response Basics Course -->
+  <div class="course" id="incident-response-course">
+    <h2>Incident Response Basics</h2>
+    <p class="progress-info" id="incident-response-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="incident-response-progress-message"></p>
+
+    <section id="ir-intro">
+      <h3>1. Intro to Incident Response</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="incident-response" data-key="ir-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand incident response fundamentals:</p>
+      <ul>
+        <li>What constitutes a security incident</li>
+        <li>Incident response lifecycle</li>
+        <li>Legal and compliance considerations</li>
+        <li>Incident severity classification</li>
+        <li>A security incident is any violation of security policies or standard security practices that compromises confidentiality, integrity, or availability. The incident response lifecycle typically includes preparation, detection/analysis, containment, eradication, recovery, and lessons learned phases. Legal considerations include preservation of evidence, privacy laws, and regulatory reporting requirements. Incidents are classified by severity based on potential impact, with Level 1 being minor and Level 3 being critical. Effective incident response minimizes damage, reduces recovery time/costs, and prevents future occurrences. Organizations should establish clear policies defining what constitutes an incident, reporting procedures, and roles/responsibilities before incidents occur.</li>
+      </ul>
+    </section>
+
+    <section id="incident-types">
+      <h3>2. Incident Types</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="incident-response" data-key="incident-types">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Recognize different security incidents:</p>
+      <ul>
+        <li>Malware infections</li>
+        <li>Denial of Service attacks</li>
+        <li>Unauthorized access</li>
+        <li>Data breaches</li>
+        <li>Security incidents vary widely in nature and impact. Malware incidents include ransomware encrypting files or spyware stealing data. Denial of Service attacks overwhelm systems making them unavailable to legitimate users. Unauthorized access incidents involve compromised credentials or privilege escalation. Data breaches expose sensitive information intentionally or accidentally. Other incident types include insider threats, phishing campaigns, advanced persistent threats, and physical security breaches. Each incident type requires specific detection methods and response strategies. Incident responders must understand attack patterns and indicators to properly classify incidents and initiate appropriate containment measures.</li>
+      </ul>
+    </section>
+
+    <section id="preparation-phase">
+      <h3>3. Preparation Phase</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="incident-response" data-key="preparation-phase">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Prepare for incident response:</p>
+      <ul>
+        <li>Incident response plan development</li>
+        <li>Response team roles and responsibilities</li>
+        <li>Communication plans</li>
+        <li>Toolkit preparation</li>
+        <li>Preparation is the most critical phase of incident response. An incident response plan documents procedures, roles, and escalation paths. The Computer Security Incident Response Team (CSIRT) typically includes technical staff, legal counsel, PR, and management. Communication plans define internal notifications and external disclosures. Toolkits include forensic software, write-blockers, and documentation templates. Organizations should conduct regular training exercises to validate plans and identify gaps. Preparation also involves establishing relationships with law enforcement, ISACs, and other external resources that may assist during incidents. Well-prepared organizations can respond more effectively when incidents occur, minimizing damage and recovery time.</li>
+      </ul>
+    </section>
+
+    <section id="detection-analysis">
+      <h3>4. Detection and Analysis</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="incident-response" data-key="detection-analysis">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Identify and assess security incidents:</p>
+      <ul>
+        <li>Monitoring and alerting systems</li>
+        <li>Log analysis techniques</li>
+        <li>Incident validation</li>
+        <li>Impact assessment</li>
+        <li>Detection involves monitoring systems for anomalies through SIEM tools, IDS/IPS alerts, or user reports. Log analysis correlates events across systems to identify patterns indicating compromise. Incident validation confirms whether an actual security breach has occurred versus a false alarm. Impact assessment determines what systems/data are affected and potential business consequences. Effective analysis documents indicators of compromise (IOCs), establishes timelines, and preserves evidence while avoiding alert fatigue from false positives. This phase requires both technical skills and investigative thinking to distinguish normal anomalies from genuine threats.</li>
+      </ul>
+    </section>
+
+    <section id="containment-strategies">
+      <h3>5. Containment Strategies</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="incident-response" data-key="containment-strategies">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Limit the impact of incidents:</p>
+      <ul>
+        <li>Short-term vs long-term containment</li>
+        <li>Network segmentation</li>
+        <li>System isolation techniques</li>
+        <li>Evidence preservation</li>
+        <li>Containment limits incident damage and prevents further spread. Short-term containment may involve disconnecting systems or blocking malicious IPs, while long-term solutions address root causes. Network segmentation contains incidents to specific zones through VLANs or firewall rules. System isolation preserves forensic evidence on affected machines while preventing attacker access. Evidence preservation maintains chain of custody for potential legal proceedings. Containment strategies balance business continuity needs with security requirements, often beginning with aggressive measures that are relaxed as more information becomes available. The appropriate approach depends on incident type, criticality of affected systems, and potential business impact.</li>
+      </ul>
+    </section>
+
+    <section id="eradication-recovery">
+      <h3>6. Eradication & Recovery</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="incident-response" data-key="eradication-recovery">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Remove threats and restore systems:</p>
+      <ul>
+        <li>Malware removal techniques</li>
+        <li>System hardening</li>
+        <li>Patch management</li>
+        <li>Restoration verification</li>
+        <li>Eradication completely removes threats from the environment, such as deleting malware, closing vulnerabilities, or disabling compromised accounts. System hardening applies security configurations to prevent reinfection. Patch management addresses vulnerabilities that were exploited. Recovery restores systems and data from clean backups or rebuilds them from scratch. Verification ensures systems are fully functional and free of compromise before returning to production. This phase may involve password resets, certificate rotations, or network reconfigurations to eliminate attacker access points. Thorough eradication prevents incidents from recurring while verified recovery maintains business operations with minimal downtime.</li>
+      </ul>
+    </section>
+
+    <section id="lessons-reporting">
+      <h3>7. Lessons Learned & Reporting</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="incident-response" data-key="lessons-reporting">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Improve future response efforts:</p>
+      <ul>
+        <li>Post-incident review meetings</li>
+        <li>Root cause analysis</li>
+        <li>Incident documentation</li>
+        <li>Reporting to stakeholders</li>
+        <li>The lessons learned phase identifies improvements for future incidents through structured reviews. Root cause analysis determines underlying vulnerabilities that allowed the incident to occur. Comprehensive documentation captures timelines, actions taken, and decisions made for regulatory compliance and future reference. Stakeholder reports communicate incident impacts and remediation efforts to management, legal teams, and potentially affected parties. This phase transforms incident experience into organizational learning, updating policies, procedures, and controls to prevent recurrence. Effective lessons learned sessions focus on process improvement rather than assigning blame, creating a culture of continuous security enhancement.</li>
+      </ul>
+    </section>
+
+    <button id="incident-response-certificate-btn" class="certificate-btn" onclick="goToCertificate('Incident Response Basics')">Get Incident Response Certificate</button>
+    <div class="course-complete-note" id="incident-response-complete-note">✅ Incident Response Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'cybersecurity-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('network-security');
+      updateProgress('comptia');
+      updateProgress('incident-response');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

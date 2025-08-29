@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cybersecurity Development Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Cybersecurity Development Courses</h1>
+
+  <!-- Cyber Hygiene 101 Course -->
+  <div class="course" id="cyber-hygiene-course">
+    <h2>Cyber Hygiene 101</h2>
+    <p class="progress-info" id="cyber-hygiene-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="cyber-hygiene-progress-message"></p>
+
+    <section id="understanding-cybersecurity">
+      <h3>1. Understanding Cybersecurity</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cyber-hygiene" data-key="understanding-cybersecurity">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Fundamentals of cybersecurity and why it matters:</p>
+      <ul>
+        <li>Cybersecurity definition and importance</li>
+        <li>Common cyber threats and attack vectors</li>
+        <li>Security principles: CIA triad (Confidentiality, Integrity, Availability)</li>
+        <li>Personal vs organizational security</li>
+        <li>Cybersecurity refers to the practice of protecting systems, networks, and data from digital attacks. In our increasingly connected world, cybersecurity has become essential for everyone, not just IT professionals. Common threats include malware, phishing, ransomware, and social engineering attacks that target human vulnerabilities. The CIA triad forms the foundation of security: Confidentiality ensures only authorized access, Integrity maintains accuracy and trustworthiness of data, and Availability guarantees systems are accessible when needed. Personal cybersecurity focuses on protecting individual devices and data, while organizational security involves protecting entire networks and business systems. Understanding these basics helps individuals recognize risks and take appropriate protective measures in both personal and professional contexts.</li>
+      </ul>
+    </section>
+
+    <section id="securing-devices">
+      <h3>2. Securing Personal Devices</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cyber-hygiene" data-key="securing-devices">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Protect your computers, smartphones, and tablets:</p>
+      <ul>
+        <li>Operating system updates and patching</li>
+        <li>Device encryption and lock screens</li>
+        <li>Secure Wi-Fi practices</li>
+        <li>Bluetooth and NFC security</li>
+        <li>Securing personal devices is the first line of defense against cyber threats. Regularly updating operating systems and applications patches security vulnerabilities that hackers exploit. Enable full-disk encryption to protect data if devices are lost or stolen. Use strong passcodes, biometric authentication, or pattern locks on all devices. When using Wi-Fi, prefer WPA3 encryption, avoid public networks for sensitive activities, or use a VPN. Disable Bluetooth and NFC when not in use to prevent unauthorized access. Configure privacy settings to limit app permissions and location tracking. Install reputable security software for additional protection. These measures create layered security that significantly reduces risk of compromise while maintaining device usability for legitimate purposes.</li>
+      </ul>
+    </section>
+
+    <section id="password-management">
+      <h3>3. Password Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cyber-hygiene" data-key="password-management">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create and manage strong credentials:</p>
+      <ul>
+        <li>Characteristics of strong passwords</li>
+        <li>Password managers and how they work</li>
+        <li>Multi-factor authentication (MFA)</li>
+        <li>Password hygiene best practices</li>
+        <li>Effective password management is crucial in preventing unauthorized access. Strong passwords should be long (12+ characters), complex (mixing character types), and unique for each account. Password managers generate, store, and autofill complex passwords securely, requiring you to remember only one master password. Multi-factor authentication adds an extra layer of security by requiring additional verification (like a phone code or biometric) beyond just the password. Best practices include never sharing passwords, changing them after suspected breaches, and avoiding password reuse across sites. For security questions, use fictional answers that can't be guessed from public information. These practices significantly reduce the risk of account compromise while making credential management more convenient through automation.</li>
+      </ul>
+    </section>
+
+    <section id="phishing-awareness">
+      <h3>4. Phishing and Social Engineering</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cyber-hygiene" data-key="phishing-awareness">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Recognize and avoid manipulation attempts:</p>
+      <ul>
+        <li>Common phishing techniques</li>
+        <li>Identifying suspicious emails and messages</li>
+        <li>Social engineering tactics</li>
+        <li>Reporting suspected phishing attempts</li>
+        <li>Phishing and social engineering attacks manipulate people into revealing sensitive information or performing unsafe actions. Phishing emails often impersonate legitimate organizations with urgent requests, fake links, or malicious attachments. Signs include generic greetings, spelling errors, mismatched sender addresses, and suspicious URLs. Social engineering tactics include pretexting (fake scenarios), baiting (enticing offers), quid pro quo (fake exchanges), and tailgating (physical access). Always verify unexpected requests through alternative channels before responding. Never share sensitive information via email or phone unless you initiated contact. Report phishing attempts to your IT department or the impersonated organization. Developing skepticism and verification habits protects against these human-targeted attacks that technical defenses alone can't stop.</li>
+      </ul>
+    </section>
+
+    <section id="safe-browsing">
+      <h3>5. Safe Browsing Habits</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cyber-hygiene" data-key="safe-browsing">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Navigate the web securely:</p>
+      <ul>
+        <li>HTTPS and SSL/TLS encryption</li>
+        <li>Recognizing unsafe websites</li>
+        <li>Browser security settings</li>
+        <li>Cookie and privacy management</li>
+        <li>Safe browsing habits protect against web-based threats. Always look for HTTPS and padlock icons indicating encrypted connections, especially when entering sensitive data. Avoid sites with certificate warnings or suspicious domain names. Configure browser security settings to block pop-ups, dangerous downloads, and warn about unsafe sites. Use private browsing modes when appropriate and regularly clear cookies and cache. Be cautious with browser extensions - only install from official stores and limit permissions. Bookmark important sites to avoid typosquatting (malicious sites with similar names). Disable auto-fill for sensitive data. These practices maintain privacy and security while allowing full web functionality for legitimate purposes.</li>
+      </ul>
+    </section>
+
+    <section id="antivirus-firewalls">
+      <h3>6. Using Antivirus and Firewalls</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cyber-hygiene" data-key="antivirus-firewalls">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Essential security software:</p>
+      <ul>
+        <li>How antivirus software works</li>
+        <li>Choosing and configuring antivirus</li>
+        <li>Firewall basics and configuration</li>
+        <li>Regular scanning and updates</li>
+        <li>Antivirus software detects, blocks, and removes malware using signature-based and behavior-based detection. Choose reputable products with real-time scanning, automatic updates, and minimal performance impact. Configure regular full system scans and keep virus definitions current. Firewalls monitor network traffic, blocking unauthorized access while allowing legitimate communication. Enable built-in OS firewalls or install third-party solutions, configuring them to balance security and functionality. Keep security software updated to protect against emerging threats. While not foolproof, these tools provide essential protection layers when combined with other security practices. They're particularly valuable for catching threats that bypass human vigilance.</li>
+      </ul>
+    </section>
+
+    <section id="hygiene-best-practices">
+      <h3>7. Cyber Hygiene Best Practices</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cyber-hygiene" data-key="hygiene-best-practices">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Daily routines for staying secure:</p>
+      <ul>
+        <li>Regular backup strategies</li>
+        <li>Software update discipline</li>
+        <li>Secure disposal of devices and data</li>
+        <li>Creating a personal security policy</li>
+        <li>Cyber hygiene involves daily habits that maintain digital security. Implement the 3-2-1 backup rule: 3 copies of data, on 2 different media, with 1 offsite. Automate software updates for OS and applications to patch vulnerabilities. Securely wipe or destroy old devices before disposal. Create a personal security policy covering password rules, sharing limits, and response plans for suspected breaches. Monitor accounts for unusual activity and review privacy settings periodically. Stay informed about new threats through reliable sources. These routines become second nature over time, significantly reducing risk while requiring minimal ongoing effort. Good cyber hygiene protects not just yourself but also your contacts and organizations you interact with.</li>
+      </ul>
+    </section>
+
+    <button id="cyber-hygiene-certificate-btn" class="certificate-btn" onclick="goToCertificate('Cyber Hygiene 101')">Get Cyber Hygiene Certificate</button>
+    <div class="course-complete-note" id="cyber-hygiene-complete-note">✅ Cyber Hygiene Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Intro to Ethical Hacking Course -->
+  <div class="course" id="ethical-hacking-course">
+    <h2>Intro to Ethical Hacking</h2>
+    <p class="progress-info" id="ethical-hacking-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="ethical-hacking-progress-message"></p>
+
+    <section id="ethical-hacking-overview">
+      <h3>1. Ethical Hacking Overview</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ethical-hacking" data-key="ethical-hacking-overview">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Fundamentals of ethical hacking:</p>
+      <ul>
+        <li>White hat vs black hat hacking</li>
+        <li>Legal and ethical considerations</li>
+        <li>Certifications and career paths</li>
+        <li>Penetration testing methodology</li>
+        <li>Ethical hacking involves authorized attempts to identify and exploit vulnerabilities to improve security. Unlike malicious black hat hackers, white hat hackers operate legally with permission. Ethical considerations include respecting privacy, avoiding harm, and maintaining confidentiality of findings. Common certifications include CEH (Certified Ethical Hacker) and OSCP (Offensive Security Certified Professional). The penetration testing process follows stages: reconnaissance, scanning, gaining access, maintaining access, and covering tracks (for documentation purposes). Ethical hackers must understand laws like the Computer Fraud and Abuse Act and always obtain written authorization before testing. This field offers rewarding careers helping organizations strengthen defenses by thinking like attackers.</li>
+      </ul>
+    </section>
+
+    <section id="kali-linux-setup">
+      <h3>2. Kali Linux Setup</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ethical-hacking" data-key="kali-linux-setup">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Prepare your ethical hacking environment:</p>
+      <ul>
+        <li>Kali Linux features and tools</li>
+        <li>Installation options: bare metal, VM, live USB</li>
+        <li>Initial configuration and updates</li>
+        <li>Essential command line skills</li>
+        <li>Kali Linux is a Debian-based distribution preloaded with hundreds of security tools for penetration testing. It can be installed natively, run in virtual machines (recommended for beginners), or booted from USB. After installation, update packages and configure network settings. Learn basic Linux commands for navigation (cd, ls), file manipulation (cat, grep), and process management (ps, kill). Kali includes tools like Metasploit (exploitation framework), Nmap (network scanner), Wireshark (packet analyzer), and Burp Suite (web app testing). Always use Kali responsibly in lab environments, as many tools are illegal to run against systems without explicit permission. Proper setup creates a safe, effective platform for learning ethical hacking techniques.</li>
+      </ul>
+    </section>
+
+    <section id="network-scanning">
+      <h3>3. Network Scanning</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ethical-hacking" data-key="network-scanning">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Discover and analyze network targets:</p>
+      <ul>
+        <li>Nmap fundamentals and scan types</li>
+        <li>Identifying live hosts and open ports</li>
+        <li>Service and OS fingerprinting</li>
+        <li>Vulnerability scanning with Nessus</li>
+        <li>Network scanning identifies active devices, open ports, and services to find potential entry points. Nmap is the premier scanning tool offering various techniques: ping sweeps (-sn), TCP SYN scans (-sS), version detection (-sV), and OS fingerprinting (-O). Learn to interpret scan results to map network topology and identify vulnerable services. Vulnerability scanners like Nessus automate detection of known weaknesses based on service versions and configurations. Always scan responsibly within authorized scope to avoid disrupting systems. Document findings thoroughly for remediation. Scanning provides the foundation for targeted testing by revealing the attack surface and prioritizing high-risk areas for further investigation.</li>
+      </ul>
+    </section>
+
+    <section id="gaining-access">
+      <h3>4. Gaining Access</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ethical-hacking" data-key="gaining-access">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Exploitation techniques and tools:</p>
+      <ul>
+        <li>Metasploit Framework basics</li>
+        <li>Exploiting known vulnerabilities</li>
+        <li>Password cracking techniques</li>
+        <li>Privilege escalation methods</li>
+        <li>Gaining access involves exploiting vulnerabilities to penetrate systems. The Metasploit Framework provides a structured approach to exploit development and execution. Learn to search for exploits (search), configure options (show options), set payloads (set payload), and execute attacks (exploit). Common techniques include exploiting unpatched services, weak credentials, and misconfigurations. Password cracking tools like John the Rainbow and Hashcat recover passwords from hashes. Privilege escalation (vertical from user to admin, horizontal between users) expands access using kernel exploits, service misconfigurations, or credential reuse. Always maintain detailed documentation of exploitation steps for reporting and remediation purposes.</li>
+      </ul>
+    </section>
+
+    <section id="post-exploitation">
+      <h3>5. Post Exploitation</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ethical-hacking" data-key="post-exploitation">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Actions after initial compromise:</p>
+      <ul>
+        <li>Maintaining access and persistence</li>
+        <li>Internal reconnaissance</li>
+        <li>Lateral movement techniques</li>
+        <li>Data collection and exfiltration</li>
+        <li>Post-exploitation involves maintaining access, exploring the environment, and demonstrating impact. Techniques include creating backdoors, scheduled tasks, or adding user accounts for persistence. Conduct internal reconnaissance to map the network, identify valuable data, and locate domain controllers. Lateral movement methods like pass-the-hash exploit credential reuse across systems. Mimikatz can extract credentials from memory. Document sensitive data found to demonstrate risk, but avoid actual exfiltration unless explicitly authorized. Post-exploitation reveals the true impact of initial breaches, showing how attackers could expand access from a single compromised system to entire networks.</li>
+      </ul>
+    </section>
+
+    <section id="website-hacking">
+      <h3>6. Website Hacking</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ethical-hacking" data-key="website-hacking">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Web application security testing:</p>
+      <ul>
+        <li>OWASP Top 10 vulnerabilities</li>
+        <li>SQL injection and XSS attacks</li>
+        <li>Session hijacking</li>
+        <li>Burp Suite for web testing</li>
+        <li>Web applications present unique attack surfaces. The OWASP Top 10 lists critical risks like injection (SQL, OS command), broken authentication, sensitive data exposure, and cross-site scripting (XSS). Learn to identify and exploit SQLi vulnerabilities that manipulate database queries. Test for XSS flaws that execute scripts in victim browsers. Burp Suite intercepts and manipulates web traffic for testing input validation, authentication, and session management. Always test on authorized applications, as web attacks can easily disrupt services. Document vulnerabilities with proof-of-concept examples showing exploitability and potential impact for remediation.</li>
+      </ul>
+    </section>
+
+    <section id="mitm-attacks">
+      <h3>7. Sniffing and MITM Attacks</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ethical-hacking" data-key="mitm-attacks">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Intercepting network communications:</p>
+      <ul>
+        <li>ARP spoofing and DNS poisoning</li>
+        <li>Wireshark for packet analysis</li>
+        <li>SSL stripping attacks</li>
+        <li>Defensive countermeasures</li>
+        <li>Man-in-the-middle (MITM) attacks intercept or alter communications between parties. ARP spoofing tricks devices into sending traffic through the attacker, while DNS poisoning redirects domain lookups. Wireshark captures and analyzes network traffic, revealing unencrypted credentials and sensitive data. SSL stripping downgrades HTTPS connections to HTTP when possible. Defenses include using HTTPS everywhere, certificate pinning, and monitoring for ARP anomalies. These techniques demonstrate the importance of encryption and secure protocols in protecting data in transit, especially on untrusted networks.</li>
+      </ul>
+    </section>
+
+    <button id="ethical-hacking-certificate-btn" class="certificate-btn" onclick="goToCertificate('Intro to Ethical Hacking')">Get Ethical Hacking Certificate</button>
+    <div class="course-complete-note" id="ethical-hacking-complete-note">✅ Ethical Hacking Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Secure Internet Practices Course -->
+  <div class="course" id="secure-internet-course">
+    <h2>Secure Internet Practices</h2>
+    <p class="progress-info" id="secure-internet-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="secure-internet-progress-message"></p>
+
+    <section id="threat-landscape">
+      <h3>1. Online Threat Landscape</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="secure-internet" data-key="threat-landscape">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand modern internet threats:</p>
+      <ul>
+        <li>Current cybercrime trends</li>
+        <li>Malware types: viruses, worms, trojans, ransomware</li>
+        <li>Identity theft risks</li>
+        <li>IoT and mobile device vulnerabilities</li>
+        <li>The online threat landscape constantly evolves with new attack methods emerging regularly. Modern cybercrime includes sophisticated ransomware targeting businesses, credential stuffing using breached passwords, and AI-enhanced social engineering. Malware comes in various forms: viruses infect files, worms self-replicate across networks, trojans disguise as legitimate software, and ransomware encrypts data for extortion. Identity theft risks expand as more personal data moves online, enabling financial fraud and impersonation. IoT devices often have weak security, creating entry points into home networks. Understanding these threats helps users recognize risks and adopt appropriate protective measures in their internet activities.</li>
+      </ul>
+    </section>
+
+    <section id="secure-passwords">
+      <h3>2. Secure Passwords</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="secure-internet" data-key="secure-passwords">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create and manage strong authentication:</p>
+      <ul>
+        <li>Password complexity requirements</li>
+        <li>Passphrase vs password strategies</li>
+        <li>Biometric authentication pros/cons</li>
+        <li>Password recovery best practices</li>
+        <li>Secure password practices begin with creating strong credentials that resist guessing and cracking. While complexity rules (mixing character types) help, length is more important - consider using memorable passphrases (e.g., "PurpleTurtleJumpsHigh!"). Biometric authentication (fingerprint, face ID) offers convenience but has limitations (can't be changed if compromised). For password recovery, use secure email accounts or authenticator apps rather than easily guessed security questions. Avoid SMS-based 2FA when possible due to SIM-swapping risks. Regularly review and revoke old app permissions and connected accounts. These practices create layered authentication security that adapts to different service sensitivity levels.</li>
+      </ul>
+    </section>
+
+    <section id="recognizing-phishing">
+      <h3>3. Recognizing Phishing</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="secure-internet" data-key="recognizing-phishing">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Identify and avoid fraudulent attempts:</p>
+      <ul>
+        <li>Email phishing red flags</li>
+        <li>Smishing (SMS phishing) and vishing (voice phishing)</li>
+        <li>Brand impersonation techniques</li>
+        <li>Reporting phishing attempts</li>
+        <li>Phishing attempts try to trick users into revealing sensitive information through deceptive communications. Email phishing signs include urgent language, mismatched sender addresses, and suspicious links (hover to preview). Smishing uses text messages with fake alerts or package notifications, while vishing employs phone calls pretending to be tech support or banks. Brand impersonation mimics legitimate companies with convincing logos and formatting. Always verify unexpected requests through official channels before responding. Report phishing to the impersonated organization and your email provider. Many companies have dedicated phishing report addresses. Recognizing these tactics prevents credential theft and malware infections that often begin with successful phishing.</li>
+      </ul>
+    </section>
+
+    <section id="safe-email">
+      <h3>4. Safe Email Use</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="secure-internet" data-key="safe-email">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Secure email communication practices:</p>
+      <ul>
+        <li>Email encryption options</li>
+        <li>Attachment safety precautions</li>
+        <li>Business email compromise (BEC) scams</li>
+        <li>Secure email providers and features</li>
+        <li>Email security involves protecting both content and attachments. Use encryption tools like PGP or S/MIME for sensitive communications, or switch to secure messaging platforms when appropriate. Treat all attachments with caution - scan with antivirus before opening, especially for unexpected files. Business Email Compromise scams impersonate executives requesting wire transfers or sensitive data. Configure email clients to show full addresses rather than just contact names. Consider secure email providers offering end-to-end encryption and enhanced privacy features. For sensitive accounts, use dedicated email addresses not tied to other services. These measures protect against email-based threats that remain among the most common attack vectors.</li>
+      </ul>
+    </section>
+
+    <section id="privacy-settings">
+      <h3>5. Privacy Settings & Browsers</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="secure-internet" data-key="privacy-settings">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Control your online privacy:</p>
+      <ul>
+        <li>Browser privacy configurations</li>
+        <li>Tracking protection and ad blockers</li>
+        <li>Social media privacy settings</li>
+        <li>Private browsing modes and VPNs</li>
+        <li>Managing privacy settings reduces exposure of personal information online. Configure browsers to block third-party cookies, disable tracking, and use privacy-focused search engines. Install reputable ad blockers and anti-tracking extensions. Review social media settings regularly, limiting post visibility and disabling unnecessary data sharing. Private browsing modes prevent local history storage but don't make you anonymous to websites. VPNs encrypt internet traffic, especially valuable on public Wi-Fi. Be selective about app permissions, granting only necessary access to contacts, location, etc. These controls help maintain privacy while still enjoying online services.</li>
+      </ul>
+    </section>
+
+    <section id="avoiding-malware">
+      <h3>6. Avoiding Malware</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="secure-internet" data-key="avoiding-malware">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Prevent malicious software infections:</p>
+      <ul>
+        <li>Safe download practices</li>
+        <li>Recognizing fake software updates</li>
+        <li>Malware distribution channels</li>
+        <li>Incident response basics</li>
+        <li>Avoiding malware requires cautious online behavior. Only download software from official sources, verifying checksums when available. Fake update pop-ups are common malware vectors - always update through official application menus or system settings. Be wary of pirated software that often bundles malware. Common distribution channels include malicious ads, compromised websites, and email attachments. If infection occurs, disconnect from networks, run antivirus scans, and change all passwords from a clean device. For severe cases, consider professional help or complete system wipes. Regular backups enable recovery without paying ransomware demands. These practices minimize malware risks that can lead to data loss or compromised accounts.</li>
+      </ul>
+    </section>
+
+    <section id="security-tips">
+      <h3>7. Internet Security Tips</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="secure-internet" data-key="security-tips">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Comprehensive security practices:</p>
+      <ul>
+        <li>Secure online shopping and banking</li>
+        <li>Children's internet safety</li>
+        <li>Public Wi-Fi precautions</li>
+        <li>Digital footprint management</li>
+        <li>Comprehensive internet security combines technical and behavioral practices. For financial transactions, use credit cards (better fraud protection than debit) and verify site security (HTTPS, legitimate payment processors). Teach children about online risks, using parental controls appropriately without replacing supervision. On public Wi-Fi, avoid sensitive activities or use VPNs. Manage your digital footprint by periodically searching yourself online and removing unnecessary personal information. Enable security alerts for accounts when available. Stay informed about new threats through reliable sources. These holistic practices create multiple layers of protection for safer internet use across all activities and devices.</li>
+      </ul>
+    </section>
+
+    <button id="secure-internet-certificate-btn" class="certificate-btn" onclick="goToCertificate('Secure Internet Practices')">Get Security Certificate</button>
+    <div class="course-complete-note" id="secure-internet-complete-note">✅ Security Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'cybersecurity-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('cyber-hygiene');
+      updateProgress('ethical-hacking');
+      updateProgress('secure-internet');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

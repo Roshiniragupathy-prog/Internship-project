@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DreamsPlus | Course Recommender</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <img src="logo.jpg" alt="DreamsPlus Logo" />
+    </div>
+    <h1>DreamsPlus Course Recommendation System</h1>
+
+    <form id="recommendationForm" action="/submit" method="POST">
+
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" required />
+
+      <label for="role">Your Current Role:</label>
+      <select id="role" required>
+        <option value="">Select...</option>
+        <option value="Student">Student</option>
+        <option value="Software Developer">Software Developer</option>
+        <option value="Project Manager">Project Manager</option>
+        <option value="Data Analyst">Data Analyst</option>
+        <option value="IT Support">IT Support</option>
+      </select>
+
+      <label for="interest">Your Area of Interest:</label>
+      <select id="interest" required>
+        <option value="">Select...</option>
+        <option value="Cloud Computing">Cloud Computing</option>
+        <option value="Project Management">Project Management</option>
+        <option value="DevOps">DevOps</option>
+        <option value="Data Science">Data Science</option>
+        <option value="Cybersecurity">Cybersecurity</option>
+      </select>
+
+      <button type="submit">Get Recommendations</button>
+    </form>
+  </div>
+
+  <footer>
+    &copy; 2025 DreamsPlus Pvt. Ltd. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("recommendationForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const name = document.getElementById("name").value;
+      const role = document.getElementById("role").value;
+      const interest = document.getElementById("interest").value;
+
+      // Store in localStorage to use on next page
+      localStorage.setItem("userName", name);
+      localStorage.setItem("userRole", role);
+      localStorage.setItem("userInterest", interest);
+
+      // Redirect to recommendations page
+      window.location.href = "recommendations.html";
+    });
+  </script>
+</body>
+</html>

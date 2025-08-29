@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Data Analysis with Pandas - Course Materials</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2 {
+      color: #333;
+    }
+    section {
+      background: #fff;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    code {
+      background-color: #f2f2f2;
+      padding: 2px 4px;
+      border-radius: 4px;
+      font-family: Consolas, monospace;
+    }
+    pre {
+      background-color: #f9f9f9;
+      padding: 10px;
+      border-left: 4px solid #007bff;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Data Analysis with Pandas - Full Course Content</h1>
+
+  <section id="intro">
+    <h2>1. <a href="https://www.datacamp.com/courses/data-manipulation-with-pandas" target="_blank">Introduction to Pandas</a></h2>
+    <p>Pandas is a powerful Python library for data manipulation and analysis. It provides data structures like <code>Series</code> and <code>DataFrame</code> that are essential for handling structured data. Pandas is built on top of NumPy and integrates well with other data science libraries.</p>
+  </section>
+
+  <section id="dataframes-series">
+    <h2>2. <a href="https://www.datacamp.com/courses/data-manipulation-with-pandas" target="_blank">DataFrames and Series</a></h2>
+    <p><strong>Series</strong> is a one-dimensional labeled array capable of holding any data type.</p>
+    <pre><code>import pandas as pd
+s = pd.Series([1, 2, 3, 4])</code></pre>
+    <p><strong>DataFrame</strong> is a two-dimensional labeled data structure with columns of potentially different types.</p>
+    <pre><code>data = {'name': ['Alice', 'Bob'], 'age': [25, 30]}
+df = pd.DataFrame(data)</code></pre>
+  </section>
+
+  <section id="import-clean">
+    <h2>3. <a href="https://www.datacamp.com/courses/data-manipulation-with-pandas" target="_blank">Importing and Cleaning Data</a></h2>
+    <p>Common functions to read data include:</p>
+    <ul>
+      <li><code>read_csv()</code> for CSV files</li>
+      <li><code>read_excel()</code> for Excel files</li>
+      <li><code>read_json()</code> for JSON files</li>
+    </ul>
+    <pre><code>df = pd.read_csv('data.csv')
+df.dropna(inplace=True)  # Drop missing values
+df.fillna(0, inplace=True)  # Replace missing values with 0</code></pre>
+  </section>
+
+  <section id="filter-sort">
+    <h2>4. <a href="https://www.datacamp.com/courses/data-manipulation-with-pandas" target="_blank">Filtering and Sorting</a></h2>
+    <p>You can filter data using conditional logic and sort with built-in functions:</p>
+    <pre><code>df[df['age'] > 25]  # Filter rows where age > 25
+df.sort_values(by='age', ascending=False)</code></pre>
+  </section>
+
+  <section id="groupby">
+    <h2>5. <a href="https://www.datacamp.com/courses/data-manipulation-with-pandas" target="_blank">GroupBy and Aggregation</a></h2>
+    <p><code>groupby()</code> allows you to group data and perform aggregate functions like <code>sum()</code>, <code>mean()</code>, etc.</p>
+    <pre><code>df.groupby('department')['salary'].mean()</code></pre>
+  </section>
+
+  <section id="merge-join">
+    <h2>6. <a href="https://www.datacamp.com/courses/data-manipulation-with-pandas" target="_blank">Merging and Joining</a></h2>
+    <p>Pandas provides functions to merge or join DataFrames:</p>
+    <ul>
+      <li><code>merge()</code> for SQL-style joins</li>
+      <li><code>concat()</code> for concatenating along rows or columns</li>
+    </ul>
+    <pre><code>pd.merge(df1, df2, on='id', how='inner')</code></pre>
+  </section>
+
+  <section id="export">
+    <h2>7. <a href="https://www.datacamp.com/courses/data-manipulation-with-pandas" target="_blank">Exporting Data</a></h2>
+    <p>You can export your DataFrame to different formats:</p>
+    <ul>
+      <li><code>to_csv()</code> to save as CSV</li>
+      <li><code>to_excel()</code> to save as Excel</li>
+      <li><code>to_json()</code> to save as JSON</li>
+    </ul>
+    <pre><code>df.to_csv('clean_data.csv', index=False)</code></pre>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin:       0.3,
+        filename:     'data-analysis-with-pandas.pdf',
+        image:        { type: 'jpeg', quality: 0.98 },
+        html2canvas:  { scale: 2 },
+        jsPDF:        { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+  </script>
+
+</body>
+</html>

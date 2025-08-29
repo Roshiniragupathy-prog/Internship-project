@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Science Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Data Science Courses</h1>
+
+  <!-- Python for Data Science Course -->
+  <div class="course" id="python-course">
+    <h2>Python for Data Science</h2>
+    <p class="progress-info" id="python-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="python-progress-message"></p>
+
+    <section id="intro-python">
+      <h3>1. Introduction to Python - Basics and Features</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="python" data-key="intro-python">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn the fundamentals of Python programming:</p>
+      <ul>
+        <li>Python syntax and basic constructs</li>
+        <li>Interactive Python (Jupyter Notebooks)</li>
+        <li>Variables and basic operations</li>
+        <li>Python's role in data science</li>
+        <li>Python is a versatile, high-level programming language known for its readability and extensive ecosystem of data science libraries. In data science, Python serves as the backbone for data manipulation, analysis, visualization, and machine learning. Its simple syntax makes it accessible to beginners while being powerful enough for complex tasks. Python's interactive nature through Jupyter Notebooks allows data scientists to explore data, test hypotheses, and visualize results efficiently. The language's extensive standard library and third-party packages (like NumPy, Pandas, and Matplotlib) provide specialized tools for data tasks. Python's popularity in data science stems from its balance of performance and productivity, enabling professionals to focus on solving problems rather than low-level implementation details. Its cross-platform compatibility and strong community support make it an ideal choice for data science projects of all scales.</li>
+      </ul>
+    </section>
+
+    <section id="data-types">
+      <h3>2. Data Types and Variables - Understanding and Using Data</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="python" data-key="data-types">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Master Python's data types and variables:</p>
+      <ul>
+        <li>Numeric types (integers, floats)</li>
+        <li>Strings and string manipulation</li>
+        <li>Booleans and logical operations</li>
+        <li>Type conversion and checking</li>
+        <li>Python offers several built-in data types essential for data science. Numeric types include integers (whole numbers) and floats (decimal numbers), which support mathematical operations. Strings store text data and come with powerful manipulation methods like splitting, joining, and formatting. Booleans (True/False) enable logical operations and control flow. Understanding these fundamental types is crucial before working with more complex data structures. Python is dynamically typed, meaning variable types are determined at runtime, but this flexibility requires careful type management. Type conversion functions (int(), float(), str()) allow transforming between types when needed. For data science, selecting appropriate data types affects memory usage and computation speed. Python's type hints (introduced in Python 3.5+) help document expected types in larger projects. Mastering these basics prepares you for working with data structures and libraries that build upon these fundamental types.</li>
+      </ul>
+    </section>
+
+    <section id="control-flow">
+      <h3>3. Control Flow and Loops - Making Decisions and Repeating Tasks</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="python" data-key="control-flow">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Control program execution flow:</p>
+      <ul>
+        <li>Conditional statements (if-elif-else)</li>
+        <li>For and while loops</li>
+        <li>Loop control (break, continue, pass)</li>
+        <li>List comprehensions</li>
+        <li>Control flow structures direct program execution based on conditions and enable repetitive tasks. Conditional statements (if-elif-else) make decisions by evaluating boolean expressions. For loops iterate over sequences (lists, strings, ranges), while while loops repeat until a condition becomes false. Loop control statements modify execution: break exits the loop, continue skips to the next iteration, and pass acts as a placeholder. List comprehensions provide a concise way to create lists by applying operations to sequence elements. In data science, control flow is used for data filtering, transformation, and implementing algorithms. Efficient looping is particularly important when working with large datasets, though vectorized operations (using NumPy/Pandas) often outperform explicit loops. Understanding these control structures is fundamental for implementing custom data processing logic and algorithms in Python.</li>
+      </ul>
+    </section>
+
+    <section id="functions">
+      <h3>4. Functions in Python - Writing Reusable Code</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="python" data-key="functions">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create and use functions effectively:</p>
+      <ul>
+        <li>Defining and calling functions</li>
+        <li>Parameters and return values</li>
+        <li>Scope and namespaces</li>
+        <li>Lambda functions</li>
+        <li>Functions encapsulate reusable pieces of code, making programs more modular and maintainable. In Python, functions are defined with def and can accept parameters (with optional default values) and return values using return. Understanding scope (local vs. global variables) prevents naming conflicts and unexpected behavior. Lambda functions provide a way to create small, anonymous functions for simple operations. For data science, functions are essential for creating reusable data transformations, implementing custom metrics, and organizing analysis steps. Well-designed functions should do one thing well, have clear names, and be documented with docstrings. Python also supports advanced function features like decorators and generators that are useful in data processing pipelines. Mastering functions enables you to write cleaner, more efficient code and leverage Python's extensive library of built-in and third-party functions for data tasks.</li>
+      </ul>
+    </section>
+
+    <section id="data-structures">
+      <h3>5. Working with Data Structures - Organizing Data Effectively</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="python" data-key="data-structures">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage data with Python's built-in structures:</p>
+      <ul>
+        <li>Lists, tuples, and sets</li>
+        <li>Dictionaries for key-value pairs</li>
+        <li>Common operations and methods</li>
+        <li>Choosing the right structure</li>
+        <li>Python's built-in data structures provide flexible ways to organize and access data. Lists are mutable sequences, ideal for ordered collections that may change. Tuples are immutable sequences, useful for fixed data. Sets store unique elements and support mathematical set operations. Dictionaries map keys to values, enabling fast lookups. Each structure has specific methods for manipulation (appending, slicing, updating). In data science, lists often hold datasets before conversion to NumPy arrays or Pandas DataFrames. Dictionaries efficiently store and retrieve metadata or configuration. Choosing appropriate structures affects performance and code clarity—lists for ordered data, sets for uniqueness testing, dictionaries for labeled data. These fundamental structures form the basis for more specialized data science objects and are frequently used in data preprocessing and algorithm implementation.</li>
+      </ul>
+    </section>
+
+    <section id="file-io">
+      <h3>6. File I/O and Exception Handling - Managing Files and Errors</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="python" data-key="file-io">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Work with files and handle errors gracefully:</p>
+      <ul>
+        <li>Reading and writing files</li>
+        <li>Working with CSV and JSON</li>
+        <li>Try-except blocks</li>
+        <li>Common exceptions in data science</li>
+        <li>File operations are essential for loading and saving data in data science projects. Python provides built-in functions for reading/writing text and binary files, with context managers (with statements) ensuring proper resource handling. The csv module simplifies CSV file processing, while json handles JSON data serialization. Exception handling (try-except blocks) makes programs robust by gracefully managing errors like missing files, type mismatches, or data format issues. Common data science exceptions include ValueError (invalid data), KeyError (missing dictionary keys), and pandas-specific errors. Proper error handling prevents crashes during long-running analyses and provides meaningful feedback. Logging errors helps diagnose issues in production. Mastering file I/O and exception handling ensures your data pipelines can reliably load, process, and save data while handling real-world data imperfections.</li>
+      </ul>
+    </section>
+
+    <section id="numpy">
+      <h3>7. Using Libraries like NumPy - Powerful Numerical Computing</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="python" data-key="numpy">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Leverage NumPy for efficient numerical operations:</p>
+      <ul>
+        <li>NumPy arrays and their advantages</li>
+        <li>Vectorized operations</li>
+        <li>Array indexing and slicing</li>
+        <li>Common mathematical functions</li>
+        <li>NumPy is the foundational package for numerical computing in Python, providing efficient n-dimensional array objects and tools for working with these arrays. Unlike Python lists, NumPy arrays are homogeneous and optimized for performance, enabling vectorized operations that process entire arrays without explicit loops. This leads to concise, readable code that executes much faster—critical when working with large datasets. NumPy offers comprehensive mathematical functions (linear algebra, statistics, Fourier transforms) and sophisticated indexing capabilities. In data science, NumPy arrays serve as the underlying data structure for higher-level libraries like Pandas and scikit-learn. Mastering NumPy is essential for implementing custom algorithms and efficiently manipulating numerical data. Its broadcasting rules allow operations between arrays of different shapes, and its memory-efficient views prevent unnecessary copying of data.</li>
+      </ul>
+    </section>
+
+    <button id="python-certificate-btn" class="certificate-btn" onclick="goToCertificate('Python for Data Science')">Get Python Certificate</button>
+    <div class="course-complete-note" id="python-complete-note">✅ Python Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Data Analysis with Pandas Course -->
+  <div class="course" id="pandas-course">
+    <h2>Data Analysis with Pandas</h2>
+    <p class="progress-info" id="pandas-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="pandas-progress-message"></p>
+
+    <section id="intro-pandas">
+      <h3>1. Introduction to Pandas</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pandas" data-key="intro-pandas">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Discover the Pandas library for data analysis:</p>
+      <ul>
+        <li>Pandas overview and installation</li>
+        <li>Series and DataFrame concepts</li>
+        <li>Pandas vs. traditional data tools</li>
+        <li>Pandas ecosystem</li>
+        <li>Pandas is a powerful open-source Python library providing high-performance, easy-to-use data structures and data analysis tools. Built on NumPy, it introduces two key data structures: Series (1D labeled array) and DataFrame (2D labeled tabular structure). These structures solve many limitations of traditional tools like Excel by handling larger datasets, enabling reproducible analyses, and offering more sophisticated operations. Pandas excels at data manipulation (filtering, transforming, aggregating) and cleaning (handling missing data, inconsistent formats). Its integration with the Python ecosystem allows seamless transition between data loading, analysis, visualization, and machine learning. The library's intuitive syntax and comprehensive functionality have made it the standard tool for data wrangling in Python. Pandas is particularly valuable for working with structured, tabular data common in business, science, and research applications.</li>
+      </ul>
+    </section>
+
+    <section id="dataframes-series">
+      <h3>2. DataFrames and Series</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pandas" data-key="dataframes-series">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Work with Pandas' core data structures:</p>
+      <ul>
+        <li>Creating DataFrames from various sources</li>
+        <li>Accessing and modifying data</li>
+        <li>Indexing and selection methods</li>
+        <li>Basic operations on Series</li>
+        <li>DataFrames are the primary Pandas data structure, resembling spreadsheets or SQL tables with labeled rows and columns. They can be created from dictionaries, lists, NumPy arrays, or external files (CSV, Excel). Series are single-column DataFrames with their own index. Pandas provides multiple ways to access data: column selection (df['col']), row selection (loc[] by label, iloc[] by position), and boolean indexing. Operations on Series include mathematical transformations, string methods (via .str), and datetime operations (via .dt). Understanding these access patterns is crucial for efficient data manipulation. DataFrames automatically align data based on labels during operations, preventing common data alignment errors. The hierarchical index feature enables working with higher-dimensional data in a 2D structure. Mastering these core structures provides the foundation for all Pandas data analysis tasks.</li>
+      </ul>
+    </section>
+
+    <section id="import-clean">
+      <h3>3. Importing and Cleaning Data</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pandas" data-key="import-clean">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Load and prepare data for analysis:</p>
+      <ul>
+        <li>Reading CSV, Excel, and other formats</li>
+        <li>Handling missing data</li>
+        <li>Data type conversion</li>
+        <li>Dealing with duplicates</li>
+        <li>Real-world data is often messy, and Pandas provides comprehensive tools for data cleaning. The library can read various file formats (read_csv(), read_excel()) with options to handle headers, missing values, and data types during import. Cleaning operations include identifying null values (isna()), dropping (dropna()) or filling (fillna()) them, converting data types (astype()), and removing duplicates (drop_duplicates()). String cleaning might involve case normalization, whitespace stripping, or regular expressions. Date/time data often requires parsing (to_datetime()) and conversion to proper formats. Effective cleaning ensures subsequent analysis isn't skewed by data quality issues. Pandas' chaining method (df.method1().method2()) enables writing clean, readable data cleaning pipelines. Documenting cleaning steps is crucial for reproducibility and understanding potential impacts on analysis results.</li>
+      </ul>
+    </section>
+
+    <section id="filter-sort">
+      <h3>4. Filtering and Sorting</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pandas" data-key="filter-sort">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Select and organize your data:</p>
+      <ul>
+        <li>Boolean indexing for filtering</li>
+        <li>Query method for complex conditions</li>
+        <li>Sorting by columns</li>
+        <li>Working with datetime indices</li>
+        <li>Filtering and sorting are fundamental operations for focusing on relevant data subsets. Boolean indexing (df[df['col'] > value]) selects rows meeting conditions, with support for multiple conditions combined with & (and), | (or). The query() method allows expressing filters as strings, improving readability for complex conditions. Sorting (sort_values()) arranges data by one or more columns in ascending/descending order. When working with time series data, setting a datetime column as index enables powerful time-based selection (e.g., df.loc['2020':'2021']). These operations are optimized for performance, even with large datasets. Efficient filtering reduces memory usage by working with data subsets and helps identify patterns or outliers. Combined with method chaining, these operations form the building blocks of data analysis workflows in Pandas.</li>
+      </ul>
+    </section>
+
+    <section id="groupby">
+      <h3>5. GroupBy and Aggregation</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pandas" data-key="groupby">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Summarize and analyze grouped data:</p>
+      <ul>
+        <li>GroupBy operations</li>
+        <li>Aggregation functions (sum, mean, count)</li>
+        <li>Custom aggregation functions</li>
+        <li>Pivot tables</li>
+        <li>The GroupBy mechanism splits data into groups, applies functions to each group, and combines results—a powerful "split-apply-combine" paradigm. Common operations include aggregation (mean(), sum()), transformation (standardizing within groups), and filtration (dropping groups). Built-in aggregation functions cover statistical measures (mean, median, std) and other operations (count, size). Custom functions can be applied via agg(). Pivot tables (pivot_table()) provide a convenient interface for multi-dimensional grouping and aggregation, similar to Excel pivot tables but more flexible. These operations enable answering questions like "What's the average sales per region?" or "How does customer behavior vary by demographic?" Mastering GroupBy is essential for summarizing and understanding patterns in data, and forms the basis for more advanced analytical techniques.</li>
+      </ul>
+    </section>
+
+    <section id="merge-join">
+      <h3>6. Merging and Joining</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pandas" data-key="merge-join">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Combine data from multiple sources:</p>
+      <ul>
+        <li>Concatenating DataFrames</li>
+        <li>Database-style joins (merge)</li>
+        <li>Join types (inner, outer, left, right)</li>
+        <li>Handling overlapping columns</li>
+        <li>Real-world analysis often requires combining data from different sources. Pandas provides several methods: concat() stacks DataFrames vertically or horizontally, merge() performs database-style joins on common columns/indices, and join() is a convenient method for index-based joining. Understanding join types is crucial: inner joins keep only matching keys, outer joins keep all keys, left/right joins keep all keys from one side. The merge operation handles overlapping column names with suffixes and can join on multiple columns. These operations enable combining datasets like customer transactions with demographic data or merging quarterly reports into annual views. Proper joining ensures no data loss or unintended duplication, while choosing appropriate join types affects analysis results. Mastering data combination techniques is essential for working with relational data common in business and research settings.</li>
+      </ul>
+    </section>
+
+    <section id="export">
+      <h3>7. Exporting Data</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pandas" data-key="export">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Save your analysis results:</p>
+      <ul>
+        <li>Writing to CSV, Excel, and other formats</li>
+        <li>Exporting to databases</li>
+        <li>Pickling for Python object serialization</li>
+        <li>Best practices for data export</li>
+        <li>After analysis, results often need to be saved for reporting, sharing, or further processing. Pandas can write DataFrames to various formats: to_csv() for CSV files, to_excel() for Excel spreadsheets, to_json() for web applications, and to_sql() for databases. The to_pickle() method preserves Python objects exactly (including indices and data types) for later use. Export considerations include: formatting (float precision, datetime formats), compression for large files, handling special characters, and including/excluding indices. For reproducible research, it's good practice to document data provenance and processing steps. Exporting intermediate results can save time during iterative analysis. Choosing appropriate formats balances readability (CSV for humans) with efficiency (Parquet for large datasets). Mastering data export ensures analysis results can be effectively shared and utilized by others or in downstream applications.</li>
+      </ul>
+    </section>
+
+    <button id="pandas-certificate-btn" class="certificate-btn" onclick="goToCertificate('Data Analysis with Pandas')">Get Pandas Certificate</button>
+    <div class="course-complete-note" id="pandas-complete-note">✅ Pandas Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Introduction to Machine Learning Course -->
+  <div class="course" id="ml-course">
+    <h2>Introduction to Machine Learning</h2>
+    <p class="progress-info" id="ml-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="ml-progress-message"></p>
+
+    <section id="what-is-ml">
+      <h3>1. What is Machine Learning?</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ml" data-key="what-is-ml">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the fundamentals of machine learning:</p>
+      <ul>
+        <li>Definition and core concepts</li>
+        <li>Difference from traditional programming</li>
+        <li>Types of machine learning</li>
+        <li>Applications in various industries</li>
+        <li>Machine learning (ML) is a subset of artificial intelligence where systems learn patterns from data without being explicitly programmed. Unlike traditional programming with fixed rules, ML algorithms improve their performance as they're exposed to more data. The three main types are: supervised learning (learning from labeled examples), unsupervised learning (finding patterns in unlabeled data), and reinforcement learning (learning through trial-and-error with rewards). ML powers applications like recommendation systems, fraud detection, image recognition, and predictive maintenance across industries from healthcare to finance. Key concepts include features (input variables), labels (output predictions), models (learned representations), and training/evaluation processes. Understanding these fundamentals helps determine when ML is appropriate (complex patterns, changing environments, large-scale data) versus when simpler solutions suffice. ML's transformative potential comes with considerations around data quality, ethics, and interpretability.</li>
+      </ul>
+    </section>
+
+    <section id="supervised-learning">
+      <h3>2. Supervised Learning</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ml" data-key="supervised-learning">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn from labeled training data:</p>
+      <ul>
+        <li>Classification vs. regression</li>
+        <li>Common algorithms (linear regression, decision trees, SVM)</li>
+        <li>Training and testing process</li>
+        <li>Feature engineering basics</li>
+        <li>Supervised learning uses labeled datasets to train models that can predict outcomes for new data. Classification predicts discrete categories (spam/not spam), while regression predicts continuous values (house prices). Popular algorithms include linear models (simple, interpretable), decision trees (handle non-linear relationships), and support vector machines (effective in high-dimensional spaces). The process involves splitting data into training and test sets, selecting features, training the model, and evaluating performance. Feature engineering—creating informative input representations—significantly impacts model performance. Key challenges include overfitting (memorizing training data) and underfitting (failing to learn patterns). Supervised learning requires quality labeled data, which can be expensive to acquire but delivers precise predictions when properly implemented. It's widely used in applications like credit scoring, medical diagnosis, and demand forecasting where historical patterns predict future outcomes.</li>
+      </ul>
+    </section>
+
+    <section id="unsupervised-learning">
+      <h3>3. Unsupervised Learning</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ml" data-key="unsupervised-learning">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Discover patterns in unlabeled data:</p>
+      <ul>
+        <li>Clustering techniques (k-means, hierarchical)</li>
+        <li>Dimensionality reduction (PCA, t-SNE)</li>
+        <li>Anomaly detection</li>
+        <li>Association rule learning</li>
+        <li>Unsupervised learning finds hidden patterns in data without predefined labels. Clustering groups similar instances (k-means partitions data into k clusters, hierarchical clustering builds nested groups). Dimensionality reduction techniques like PCA compress data into fewer dimensions while preserving structure, useful for visualization and noise reduction. Anomaly detection identifies unusual instances (fraud, defects). Association rule learning discovers relationships between variables (market basket analysis). These methods are valuable for exploratory data analysis, customer segmentation, feature extraction, and data preprocessing. Challenges include evaluating results without ground truth and interpreting discovered patterns. Unsupervised learning often precedes supervised learning by revealing data structure or creating new features. It's particularly useful when labeled data is scarce but unlabeled data is abundant, helping uncover insights that might not be apparent through manual analysis.</li>
+      </ul>
+    </section>
+
+    <section id="model-evaluation">
+      <h3>4. Model Evaluation</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ml" data-key="model-evaluation">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Assess and compare model performance:</p>
+      <ul>
+        <li>Evaluation metrics (accuracy, precision, recall)</li>
+        <li>Confusion matrices</li>
+        <li>Cross-validation techniques</li>
+        <li>Bias-variance tradeoff</li>
+        <li>Proper evaluation ensures models generalize to new data. Classification metrics include accuracy (correct predictions), precision (relevant positives), recall (found positives), and F1-score (balance of precision/recall). Regression uses metrics like MAE, MSE, R². Confusion matrices visualize classification performance across classes. Cross-validation (k-fold) provides robust performance estimates by repeatedly splitting data. The bias-variance tradeoff balances underfitting (high bias) and overfitting (high variance). Evaluation should use separate test sets not seen during training, with possible validation sets for hyperparameter tuning. Different applications prioritize different metrics—medical diagnosis favors recall (catching all cases), while spam filtering values precision (avoid false positives). Understanding these concepts prevents misleading conclusions from improper evaluation and guides model selection and improvement efforts toward practical utility.</li>
+      </ul>
+    </section>
+
+    <section id="neural-networks">
+      <h3>5. Neural Networks Basics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ml" data-key="neural-networks">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Introduction to neural networks:</p>
+      <ul>
+        <li>Biological inspiration</li>
+        <li>Perceptrons and activation functions</li>
+        <li>Basic architecture (input, hidden, output layers)</li>
+        <li>Backpropagation learning</li>
+        <li>Neural networks are computing systems inspired by biological brains, capable of learning complex patterns. The basic unit, a neuron (perceptron), receives inputs, applies weights and an activation function (sigmoid, ReLU), and produces an output. Networks consist of interconnected layers (input, hidden, output) where each layer's outputs become the next layer's inputs. Backpropagation adjusts weights based on prediction errors, gradually improving performance. While simple networks can solve linear problems, deep networks with multiple hidden layers learn hierarchical representations—simple features in early layers combine into complex patterns in deeper layers. Neural networks excel at tasks like image/speech recognition where traditional algorithms struggle. However, they require large datasets, substantial computation, and careful tuning. Understanding these fundamentals prepares for working with modern deep learning frameworks that build upon these core concepts.</li>
+      </ul>
+    </section>
+
+    <section id="overfitting-underfitting">
+      <h3>6. Overfitting and Underfitting</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ml" data-key="overfitting-underfitting">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Address common model challenges:</p>
+      <ul>
+        <li>Recognizing overfitting/underfitting</li>
+        <li>Regularization techniques (L1/L2)</li>
+        <li>Dropout for neural networks</li>
+        <li>Early stopping</li>
+        <li>Overfitting occurs when models learn training data noise/details, performing poorly on new data. Underfitting happens when models fail to capture underlying patterns, performing poorly on both training and test data. Regularization techniques prevent overfitting: L1/L2 regularization penalizes large weights, dropout randomly deactivates neurons during training, and early stopping halts training when validation performance plateaus. Other strategies include increasing training data, reducing model complexity, or using ensemble methods. Detecting these issues requires monitoring training vs. validation performance—diverging curves indicate overfitting, while consistently poor performance suggests underfitting. Addressing these challenges is crucial for developing models that generalize well to real-world data beyond the training set. The right balance depends on the problem complexity, data availability, and application requirements.</li>
+      </ul>
+    </section>
+
+    <section id="real-world-applications">
+      <h3>7. Real-world Applications</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ml" data-key="real-world-applications">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Machine learning in practice:</p>
+      <ul>
+        <li>End-to-end ML project workflow</li>
+        <li>Data collection and preprocessing</li>
+        <li>Model deployment considerations</li>
+        <li>Ethical implications</li>
+        <li>Real-world ML involves more than just algorithms—it requires careful problem formulation, data collection, cleaning, feature engineering, model selection/tuning, deployment, and monitoring. Successful projects begin with well-defined business problems that ML can address. Data preparation often consumes most time, ensuring quality, representative data. Deployment considerations include scalability, latency requirements, and integration with existing systems. Ethical concerns encompass bias/fairness, privacy, transparency, and accountability—models can perpetuate societal biases present in training data. Continuous monitoring detects performance degradation as data distributions change over time. Practical ML requires collaboration across roles (data engineers, scientists, domain experts) and balancing technical perfection with business constraints. Understanding these real-world aspects ensures ML solutions deliver sustainable value while mitigating risks, moving beyond academic exercises to impactful applications.</li>
+      </ul>
+    </section>
+
+    <button id="ml-certificate-btn" class="certificate-btn" onclick="goToCertificate('Introduction to Machine Learning')">Get ML Certificate</button>
+    <div class="course-complete-note" id="ml-complete-note">✅ ML Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'data-science-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('python');
+      updateProgress('pandas');
+      updateProgress('ml');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>
+

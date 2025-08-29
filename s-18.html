@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Engineering Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Data Engineering Courses</h1>
+
+  <!-- DataOps Fundamentals Course -->
+  <div class="course" id="dataops-course">
+    <h2>DataOps Fundamentals</h2>
+    <p class="progress-info" id="dataops-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="dataops-progress-message"></p>
+
+    <section id="what-is-dataops">
+      <h3>1. What is DataOps?</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="dataops" data-key="what-is-dataops">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the fundamentals of DataOps methodology:</p>
+      <ul>
+        <li>Definition and evolution of DataOps</li>
+        <li>Relationship between DataOps, DevOps, and Agile</li>
+        <li>Benefits of implementing DataOps</li>
+        <li>Common challenges in data pipeline management</li>
+        <li>DataOps is a collaborative data management practice focused on improving communication, integration, and automation of data flows between data managers and data consumers across an organization. It applies Agile development, DevOps practices, and statistical process control to data analytics. DataOps emerged from the need to manage increasingly complex data pipelines while maintaining quality and speed. Unlike traditional approaches that treat data as a static asset, DataOps views data pipelines as dynamic products requiring continuous improvement. Key benefits include faster delivery of insights, improved data quality, better alignment between data teams and business needs, and more reliable data products. DataOps helps organizations overcome common challenges like data silos, inconsistent quality, slow response to changing requirements, and difficulty scaling data operations. It's particularly valuable in environments with large, complex datasets and multiple stakeholders relying on timely, accurate data.</li>
+      </ul>
+    </section>
+
+    <section id="dataops-principles">
+      <h3>2. Key Principles of DataOps</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="dataops" data-key="dataops-principles">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn the foundational principles of DataOps:</p>
+      <ul>
+        <li>Continuous data delivery and integration</li>
+        <li>Automated testing and monitoring</li>
+        <li>Version control for data and code</li>
+        <li>Cross-functional collaboration</li>
+        <li>DataOps is built on several core principles that guide its implementation. Continuous data delivery ensures reliable, frequent updates to data products, similar to continuous delivery in software. Automated testing validates data quality at every stage, catching issues early. Version control applies not just to code but also to data schemas, transformations, and pipelines, enabling reproducibility and rollback when needed. Cross-functional collaboration breaks down silos between data engineers, scientists, analysts, and business users. Other key principles include: treating data as a product with clear ownership, monitoring pipeline performance with metrics, embracing change through iterative development, and maintaining end-to-end security and governance. These principles work together to create data systems that are reliable, scalable, and responsive to business needs while maintaining high quality standards throughout the data lifecycle.</li>
+      </ul>
+    </section>
+
+    <section id="agile-lean-dataops">
+      <h3>3. Agile & Lean in DataOps</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="dataops" data-key="agile-lean-dataops">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Apply Agile and Lean methodologies to data operations:</p>
+      <ul>
+        <li>Iterative development of data products</li>
+        <li>Minimizing waste in data pipelines</li>
+        <li>Sprint planning for data teams</li>
+        <li>Value stream mapping for data flows</li>
+        <li>Agile methodologies bring flexibility and responsiveness to data operations through short iterations, regular feedback, and adaptive planning. Data teams work in sprints to deliver incremental improvements to data products, with frequent demonstrations to stakeholders. Lean principles help eliminate waste—unnecessary data processing, redundant storage, or unused reports—streamlining pipelines for efficiency. Value stream mapping identifies bottlenecks and delays in data flows, revealing opportunities for improvement. Daily standups keep data teams aligned, while retrospectives foster continuous improvement. These approaches help data organizations maintain focus on delivering business value, respond quickly to changing requirements, and improve productivity by reducing non-value-added activities. Combining Agile's flexibility with Lean's efficiency creates data operations that are both responsive and cost-effective.</li>
+      </ul>
+    </section>
+
+    <section id="team-collaboration-dataops">
+      <h3>4. Collaboration Across Teams</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="dataops" data-key="team-collaboration-dataops">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Foster effective collaboration in DataOps environments:</p>
+      <ul>
+        <li>Breaking down data silos</li>
+        <li>Shared ownership of data products</li>
+        <li>Communication strategies for data teams</li>
+        <li>Aligning data and business objectives</li>
+        <li>Effective collaboration is essential for DataOps success. Breaking down silos between engineering, analytics, and business teams creates shared understanding and accountability. Data product owners bridge technical and business domains, ensuring solutions meet real needs. Cross-functional teams with mixed skills (engineering, analytics, domain expertise) deliver more robust solutions. Shared documentation and data catalogs improve discoverability and understanding of available data assets. Regular sync meetings between producers and consumers of data prevent misalignment. Collaboration tools like shared notebooks, version-controlled documentation, and data dictionaries maintain knowledge continuity. Establishing service level agreements (SLAs) for data products sets clear expectations between teams. These practices create an environment where data flows smoothly between teams, with clear accountability and shared goals, ultimately leading to better decision-making across the organization.</li>
+      </ul>
+    </section>
+
+    <section id="versioning-monitoring">
+      <h3>5. Versioning & Monitoring</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="dataops" data-key="versioning-monitoring">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement robust versioning and monitoring practices:</p>
+      <ul>
+        <li>Data pipeline version control</li>
+        <li>Schema evolution management</li>
+        <li>Real-time pipeline monitoring</li>
+        <li>Alerting and incident response</li>
+        <li>Version control in DataOps extends beyond code to include data schemas, transformations, and pipeline configurations. This enables reproducibility, rollback, and parallel experimentation. Schema evolution techniques allow databases to adapt without breaking existing applications. Comprehensive monitoring tracks pipeline health, data quality metrics, and performance indicators in real-time. Alerting systems notify teams of anomalies like sudden data volume changes, quality degradation, or processing delays. Incident response protocols ensure quick resolution with minimal impact. Dashboards visualize pipeline status and data lineage, helping teams understand dependencies and troubleshoot issues. These practices create reliable, observable data systems where problems are detected early and changes can be made confidently. They also support compliance requirements by maintaining clear audit trails of data transformations and processing.</li>
+      </ul>
+    </section>
+
+    <section id="automation-orchestration">
+      <h3>6. Automation & Orchestration</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="dataops" data-key="automation-orchestration">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Streamline data workflows through automation:</p>
+      <ul>
+        <li>Automated testing frameworks for data</li>
+        <li>Workflow orchestration tools</li>
+        <li>Infrastructure as code for data systems</li>
+        <li>Continuous integration/continuous deployment (CI/CD) for data</li>
+        <li>Automation is key to scalable, reliable DataOps practices. Automated testing validates data quality, schema conformity, and pipeline functionality at each stage. Workflow orchestration tools (like Airflow, Luigi, or Prefect) schedule and manage complex data pipelines with dependencies. Infrastructure as code manages data platform resources (databases, clusters, storage) through version-controlled configurations. CI/CD pipelines for data enable safe, frequent updates to data products with automated testing and deployment. These automation practices reduce manual errors, improve efficiency, and allow data teams to focus on higher-value work rather than routine maintenance. They also enable self-service capabilities where business users can trigger data processes on demand while maintaining governance and quality controls.</li>
+      </ul>
+    </section>
+
+    <section id="dataops-use-cases">
+      <h3>7. Real-World Use Cases</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="dataops" data-key="dataops-use-cases">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore practical applications of DataOps:</p>
+      <ul>
+        <li>DataOps in financial services</li>
+        <li>Healthcare data pipeline management</li>
+        <li>Retail and e-commerce applications</li>
+        <li>Manufacturing and IoT data streams</li>
+        <li>Real-world DataOps implementations demonstrate its value across industries. Financial services use DataOps to manage regulatory reporting with audit trails and data lineage. Healthcare organizations apply DataOps principles to integrate patient data from disparate sources while maintaining privacy. Retailers optimize inventory and personalize recommendations through automated, reliable data flows. Manufacturers monitor equipment via IoT streams processed through robust data pipelines. Common success patterns include: reducing time-to-insight from weeks to days, improving data quality metrics significantly, enabling more frequent dataset updates, and reducing incident resolution times. These cases show how DataOps delivers business value through faster, more reliable access to high-quality data, enabling better decision-making and more responsive operations across various domains.</li>
+      </ul>
+    </section>
+
+    <button id="dataops-certificate-btn" class="certificate-btn" onclick="goToCertificate('DataOps Fundamentals')">Get DataOps Certificate</button>
+    <div class="course-complete-note" id="dataops-complete-note">✅ DataOps Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Automated ETL Pipelines Course -->
+  <div class="course" id="etl-course">
+    <h2>Automated ETL Pipelines</h2>
+    <p class="progress-info" id="etl-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="etl-progress-message"></p>
+
+    <section id="introduction-to-etl">
+      <h3>1. Introduction to ETL</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="etl" data-key="introduction-to-etl">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the fundamentals of ETL processes:</p>
+      <ul>
+        <li>ETL (Extract, Transform, Load) concepts</li>
+        <li>Batch vs streaming data processing</li>
+        <li>Data warehouse and data lake architectures</li>
+        <li>ETL vs ELT approaches</li>
+        <li>ETL (Extract, Transform, Load) is the process of moving data from source systems to a target repository like a data warehouse or data lake. Extraction involves collecting data from various sources (databases, APIs, files). Transformation includes cleaning, filtering, aggregating, and otherwise preparing data for analysis. Loading places the processed data into the target system. Batch ETL processes large volumes at scheduled intervals, while streaming ETL handles data in real-time as it's generated. Modern architectures often use ELT (Extract, Load, Transform) where raw data is loaded first and transformed later, taking advantage of cloud-scale processing power. Understanding these foundational concepts helps design efficient data pipelines that meet business requirements for timeliness, cost, and data quality.</li>
+      </ul>
+    </section>
+
+    <section id="designing-etl-workflows">
+      <h3>2. Designing ETL Workflows</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="etl" data-key="designing-etl-workflows">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn to architect effective ETL pipelines:</p>
+      <ul>
+        <li>Source-to-target mapping</li>
+        <li>Data flow diagrams</li>
+        <li>Error handling strategies</li>
+        <li>Performance optimization techniques</li>
+        <li>Well-designed ETL workflows begin with clear source-to-target mapping documenting how each field transforms between systems. Data flow diagrams visualize the pipeline's components and dependencies. Effective error handling includes logging, retry mechanisms, and dead letter queues for problematic records. Performance optimization considers partitioning strategies, parallel processing, and appropriate resource allocation. Incremental loading (only new/changed data) reduces processing time versus full refreshes. Design patterns like fan-out (parallel processing of independent tasks) and checkpointing (saving progress to avoid reprocessing) improve reliability. These design considerations create pipelines that are efficient, maintainable, and resilient to failures—critical for production environments where data quality and timeliness directly impact business decisions.</li>
+      </ul>
+    </section>
+
+    <section id="automation-tools-overview">
+      <h3>3. Automation Tools Overview</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="etl" data-key="automation-tools-overview">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore tools for ETL automation:</p>
+      <ul>
+        <li>Open-source ETL tools (Airflow, Spark)</li>
+        <li>Cloud-native services (AWS Glue, Azure Data Factory)</li>
+        <li>Containerization for ETL (Docker, Kubernetes)</li>
+        <li>Tool selection criteria</li>
+        <li>Modern ETL automation leverages various tools depending on requirements. Open-source options like Apache Airflow provide workflow orchestration, while Spark handles large-scale data processing. Cloud services (AWS Glue, Azure Data Factory, Google Dataflow) offer managed solutions with serverless options. Containerization packages ETL jobs for portable execution across environments. Selection criteria include: data volume/velocity, team skills, existing infrastructure, cost, and required features (scheduling, monitoring, etc.). Many organizations use a combination—perhaps Airflow for orchestration, Spark for transformation, and cloud storage for data lakes. The right tooling reduces manual effort while providing the flexibility to handle diverse data sources and processing needs.</li>
+      </ul>
+    </section>
+
+    <section id="data-cleaning-techniques">
+      <h3>4. Data Cleaning Techniques</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="etl" data-key="data-cleaning-techniques">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement robust data cleaning in ETL:</p>
+      <ul>
+        <li>Handling missing and duplicate data</li>
+        <li>Data type validation and conversion</li>
+        <li>Outlier detection methods</li>
+        <li>Standardization and normalization</li>
+        <li>Data cleaning ensures quality downstream analysis by addressing common issues. Missing data might be imputed (filled with reasonable values), flagged, or excluded based on context. Duplicates are identified and removed using matching algorithms. Data type validation prevents processing errors (e.g., strings in numeric fields). Outliers are detected statistically (Z-scores, IQR) and reviewed. Standardization creates consistency (date formats, unit conversions, categorical values). Techniques vary by data type—structured data requires different approaches than text or semi-structured data. Automated validation rules catch quality issues early, while manual review may be needed for ambiguous cases. Documenting cleaning decisions maintains transparency about how raw data becomes analysis-ready. Effective cleaning reduces "garbage in, garbage out" problems that undermine data trustworthiness.</li>
+      </ul>
+    </section>
+
+    <section id="scheduling-triggers">
+      <h3>5. Scheduling & Triggers</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="etl" data-key="scheduling-triggers">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage when and how ETL pipelines execute:</p>
+      <ul>
+        <li>Cron-style scheduling</li>
+        <li>Event-based triggering</li>
+        <li>Dependency management</li>
+        <li>Backfill and historical load patterns</li>
+        <li>ETL pipelines run on schedules (hourly, daily) or in response to events (new file arrival, database change). Cron expressions define complex schedules (e.g., "weekdays at 3 AM"). Event-based triggering reacts to source system changes for near-real-time processing. Dependency management ensures downstream jobs wait for upstream completion. Backfill processes historical data when schemas change or pipelines are repaired. Scheduling considerations include: source system availability windows, downstream user needs, and resource contention. Robust scheduling systems provide monitoring, alerting, and manual override capabilities. The right triggering approach balances data freshness with system performance and cost—not all data needs real-time processing. Documenting schedules and dependencies helps troubleshoot issues when pipelines fail or run out of sequence.</li>
+      </ul>
+    </section>
+
+    <section id="monitoring-and-logging">
+      <h3>6. Monitoring and Logging</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="etl" data-key="monitoring-and-logging">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement observability for ETL pipelines:</p>
+      <ul>
+        <li>Pipeline health metrics</li>
+        <li>Data quality monitoring</li>
+        <li>Alerting strategies</li>
+        <li>Log analysis and troubleshooting</li>
+        <li>Effective monitoring tracks both pipeline operations (run duration, resource usage) and data quality (record counts, null rates, value distributions). Alerts notify teams of failures or anomalies requiring intervention. Centralized logging captures detailed execution information for troubleshooting. Dashboards visualize trends over time, helping identify gradual degradation. Data lineage tools track how information flows through pipelines, crucial for debugging and impact analysis. Monitoring strategies balance comprehensiveness with alert fatigue—prioritizing notifications based on business impact. Historical metrics establish baselines for anomaly detection. These practices enable proactive management of ETL systems, minimizing downtime and ensuring reliable data delivery.</li>
+      </ul>
+    </section>
+
+    <section id="case-studies-projects">
+      <h3>7. Case Studies & Projects</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="etl" data-key="case-studies-projects">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore real-world ETL implementations:</p>
+      <ul>
+        <li>Retail sales data pipeline</li>
+        <li>IoT sensor data processing</li>
+        <li>Customer data integration</li>
+        <li>Financial reporting system</li>
+        <li>Real-world ETL case studies illustrate how concepts apply in practice. A retail sales pipeline might combine POS systems, e-commerce platforms, and inventory data into a central warehouse for analysis. IoT implementations process high-velocity sensor data with streaming technologies. Customer data integration merges information from CRM, support tickets, and marketing systems into unified profiles. Financial reporting pipelines ensure accurate, auditable data flows for regulatory compliance. Common challenges across these cases include: handling schema evolution, scaling for data growth, maintaining performance SLAs, and balancing incremental vs. full processing. Successful implementations share characteristics like clear requirements, modular design for maintainability, comprehensive testing, and monitoring for quick issue detection. These examples provide templates for designing effective pipelines in various domains.</li>
+      </ul>
+    </section>
+
+    <button id="etl-certificate-btn" class="certificate-btn" onclick="goToCertificate('Automated ETL Pipelines')">Get ETL Certificate</button>
+    <div class="course-complete-note" id="etl-complete-note">✅ ETL Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- CI/CD for Data Teams Course -->
+  <div class="course" id="cicd-course">
+    <h2>CI/CD for Data Teams</h2>
+    <p class="progress-info" id="cicd-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="cicd-progress-message"></p>
+
+    <section id="ci-cd-concepts-in-data">
+      <h3>1. CI/CD Concepts in Data</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cicd" data-key="ci-cd-concepts-in-data">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand continuous integration and delivery for data:</p>
+      <ul>
+        <li>CI/CD pipeline components</li>
+        <li>Differences from software CI/CD</li>
+        <li>Benefits for data teams</li>
+        <li>Data-specific challenges</li>
+        <li>CI/CD (Continuous Integration/Continuous Delivery) for data teams automates testing and deployment of data pipelines, transformations, and models. While adapted from software practices, data CI/CD handles unique challenges like large dataset volumes, schema evolution, and non-deterministic transformations. Key components include: version control for code and configurations, automated testing frameworks, deployment orchestration, and environment management. Benefits include faster iteration, improved quality through early error detection, and reliable rollback capabilities. Data-specific challenges include: testing with representative data volumes, managing stateful transformations, and validating results that may change as source data evolves. Implementing CI/CD for data requires adapting software practices to address these differences while maintaining the core goals of frequent, low-risk deployments.</li>
+      </ul>
+    </section>
+
+    <section id="version-control-for-pipelines">
+      <h3>2. Version Control for Pipelines</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cicd" data-key="version-control-for-pipelines">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage pipeline code and configurations:</p>
+      <ul>
+        <li>Git workflows for data teams</li>
+        <li>Versioning schemas and transformations</li>
+        <li>Branching strategies</li>
+        <li>Code review practices</li>
+        <li>Version control is foundational for data CI/CD, managing pipeline code, configurations, and infrastructure definitions. Data teams use Git with workflows like GitFlow or trunk-based development, adapted for data characteristics. Schema versions are managed through migration scripts or declarative definitions. Transformation logic is versioned alongside business rules documentation. Branching strategies balance isolation for development with the need to frequently integrate changes. Code reviews ensure quality and knowledge sharing, with checklists covering data-specific concerns like performance implications and backward compatibility. Effective version control enables reproducibility (running specific pipeline versions with specific data), collaboration among team members, and rollback when issues emerge—all essential for reliable data operations.</li>
+      </ul>
+    </section>
+
+    <section id="testing-in-data-workflows">
+      <h3>3. Testing in Data Workflows</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cicd" data-key="testing-in-data-workflows">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement comprehensive data testing:</p>
+      <ul>
+        <li>Unit tests for transformations</li>
+        <li>Integration testing with data</li>
+        <li>Data quality validation</li>
+        <li>Performance testing</li>
+        <li>Data testing verifies both pipeline logic and data quality at multiple levels. Unit tests validate individual transformation functions with mocked data. Integration tests run complete pipelines with sample datasets, checking end-to-end behavior. Data quality tests validate completeness, accuracy, and consistency using rules like value ranges, uniqueness constraints, and referential integrity. Performance tests ensure pipelines meet SLAs at expected data volumes. Testing strategies balance coverage with execution time—fast-running tests in CI pipelines, longer-running tests in scheduled jobs. Synthetic data generation creates representative test cases without production data exposure. Test frameworks like Great Expectations or custom solutions automate validation. Comprehensive testing catches issues early when they're cheapest to fix, preventing data quality problems from reaching downstream consumers.</li>
+      </ul>
+    </section>
+
+    <section id="deployment-pipelines">
+      <h3>4. Deployment Pipelines</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cicd" data-key="deployment-pipelines">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Automate data pipeline deployments:</p>
+      <ul>
+        <li>Environment promotion strategies</li>
+        <li>Immutable deployments</li>
+        <li>Rollback procedures</li>
+        <li>Blue-green deployments for data</li>
+        <li>Deployment pipelines automate moving data code through environments (dev → test → prod). Immutable deployment packages (containers, artifacts) ensure consistency across environments. Promotion strategies determine when changes progress, often requiring approvals for production. Rollback procedures revert faulty deployments quickly, including database schema changes. Blue-green deployment maintains two parallel environments, switching traffic after validation. Data deployments require special considerations: schema changes may need backward compatibility, large datasets require efficient migration strategies, and business users may need notification of changes affecting reports. Automated deployment pipelines reduce human error while providing audit trails of what was deployed when and by whom—critical for troubleshooting and compliance.</li>
+      </ul>
+    </section>
+
+    <section id="monitoring-deployments">
+      <h3>5. Monitoring Deployments</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cicd" data-key="monitoring-deployments">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Track pipeline health post-deployment:</p>
+      <ul>
+        <li>Pipeline performance metrics</li>
+        <li>Data quality monitoring</li>
+        <li>Anomaly detection</li>
+        <li>Incident response workflows</li>
+        <li>Post-deployment monitoring ensures pipelines operate as expected in production. Performance metrics track resource usage, processing times, and throughput. Data quality checks validate outputs against expectations, alerting on anomalies. Dashboards visualize trends over time, helping distinguish one-time issues from systemic problems. Incident response workflows route alerts appropriately, with escalation paths for unresolved issues. Monitoring strategies focus on business-impacting metrics rather than every possible indicator. Synthetic transactions can proactively test critical paths. Effective monitoring provides confidence in deployments while enabling quick response when problems occur—key for maintaining trust in data products.</li>
+      </ul>
+    </section>
+
+    <section id="github-actions-jenkins">
+      <h3>6. GitHub Actions & Jenkins</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cicd" data-key="github-actions-jenkins">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement CI/CD with popular tools:</p>
+      <ul>
+        <li>GitHub Actions workflows for data</li>
+        <li>Jenkins pipelines for data projects</li>
+        <li>Containerized data jobs</li>
+        <li>Secret management for data credentials</li>
+        <li>GitHub Actions and Jenkins automate data CI/CD workflows. GitHub Actions integrates with repository events (pushes, PRs) to run tests and deployments. Jenkins provides more customizable pipelines, often used in complex enterprise environments. Both can orchestrate containerized data jobs that package dependencies for consistent execution. Secret management securely handles database credentials and API keys used in pipelines. Configuration-as-code defines pipelines in version-controlled files for reproducibility. These tools enable data teams to implement CI/CD patterns similar to software engineering, with adaptations for data characteristics like: staging test data, managing environment-specific configurations, and handling long-running jobs. The right tool depends on existing infrastructure, team skills, and pipeline complexity.</li>
+      </ul>
+    </section>
+
+    <section id="real-world-ci-cd-in-data">
+      <h3>7. Real-World CI/CD in Data</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cicd" data-key="real-world-ci-cd-in-data">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore CI/CD implementations in data organizations:</p>
+      <ul>
+        <li>Machine learning model deployment</li>
+        <li>Data warehouse updates</li>
+        <li>Streaming pipeline management</li>
+        <li>Regulatory compliance scenarios</li>
+        <li>Real-world data CI/CD implementations demonstrate varied approaches. Machine learning teams use CI/CD to test and deploy updated models with associated data transformations. Data warehouse teams automate schema migrations and ETL pipeline updates. Streaming data systems implement canary releases for new processing logic. Regulated industries build compliance checks into deployment pipelines, ensuring proper approvals and audit trails. Common success factors include: incremental adoption (starting with non-critical pipelines), cultural buy-in across data and engineering teams, and investment in test data management. These cases show how CI/CD enables data teams to move faster while maintaining reliability—delivering value through more frequent, lower-risk updates to data products and infrastructure.</li>
+      </ul>
+    </section>
+
+    <button id="cicd-certificate-btn" class="certificate-btn" onclick="goToCertificate('CI/CD for Data Teams')">Get CI/CD Certificate</button>
+    <div class="course-complete-note" id="cicd-complete-note">✅ CI/CD Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'data-engineering-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('dataops');
+      updateProgress('etl');
+      updateProgress('cicd');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

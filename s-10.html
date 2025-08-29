@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security Development Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Security Development Courses</h1>
+
+  <!-- OWASP Top 10 Course -->
+  <div class="course" id="owasp-course">
+    <h2>OWASP Top 10</h2>
+    <p class="progress-info" id="owasp-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="owasp-progress-message"></p>
+
+    <section id="owasp-overview">
+      <h3>1. Overview of OWASP</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="owasp" data-key="owasp-overview">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Introduction to the Open Web Application Security Project:</p>
+      <ul>
+        <li>History and purpose of OWASP</li>
+        <li>Understanding the Top 10 list</li>
+        <li>Importance of web application security</li>
+        <li>OWASP resources and tools</li>
+        <li>The Open Web Application Security Project (OWASP) is a nonprofit foundation that works to improve software security through community-led projects, education, and awareness. Founded in 2001, OWASP provides freely available resources including documentation, tools, and forums. The OWASP Top 10 is their most famous publication - a regularly updated list of the most critical web application security risks. This list serves as an awareness document that helps developers, security professionals, and organizations understand and mitigate common vulnerabilities. OWASP operates under an open community model where anyone can participate in projects and local chapters. Their materials are vendor-neutral and widely recognized as industry standards. Beyond the Top 10, OWASP maintains numerous other projects including testing guides, security standards, and tools like ZAP (Zed Attack Proxy) for security testing. Understanding OWASP resources is essential for anyone involved in building or securing web applications.</li>
+      </ul>
+    </section>
+
+    <section id="injection-attacks">
+      <h3>2. Injection Attacks</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="owasp" data-key="injection-attacks">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understanding and preventing injection vulnerabilities:</p>
+      <ul>
+        <li>SQL injection fundamentals</li>
+        <li>NoSQL injection risks</li>
+        <li>Command injection vulnerabilities</li>
+        <li>Prevention techniques and best practices</li>
+        <li>Injection flaws, particularly SQL injection, have consistently ranked as top security risks. These vulnerabilities occur when untrusted data is sent to an interpreter as part of a command or query, tricking the interpreter into executing unintended commands. SQL injection allows attackers to view, modify, or delete database content, potentially compromising entire systems. NoSQL databases are similarly vulnerable to injection attacks, though the techniques differ from traditional SQL. Command injection extends beyond databases to system commands, where malicious input can execute arbitrary commands on the host operating system. Prevention requires a multi-layered approach: using parameterized queries (prepared statements), stored procedures, ORM frameworks, input validation, and the principle of least privilege. Modern frameworks often provide built-in protections, but developers must understand how to use them properly. Regular security testing and code reviews are essential to catch injection vulnerabilities before they're exploited.</li>
+      </ul>
+    </section>
+
+    <section id="broken-authentication">
+      <h3>3. Broken Authentication</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="owasp" data-key="broken-authentication">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Securing authentication mechanisms:</p>
+      <ul>
+        <li>Common authentication vulnerabilities</li>
+        <li>Brute force and credential stuffing attacks</li>
+        <li>Session management best practices</li>
+        <li>Multi-factor authentication implementation</li>
+        <li>Broken authentication occurs when application functions related to authentication and session management are implemented incorrectly, allowing attackers to compromise passwords, keys, or session tokens. Common issues include weak credential recovery processes, plaintext password storage, missing or weak multi-factor authentication, and exposed session IDs in URLs. Attackers exploit these flaws through techniques like credential stuffing (using known username/password pairs from breaches) or brute force attacks. Secure authentication requires: strong password policies, secure password storage using adaptive hashing algorithms like Argon2 or bcrypt, proper session timeout implementation, and protection against session fixation. Multi-factor authentication (MFA) significantly reduces risk by requiring additional verification beyond passwords. Developers must also protect against enumeration attacks where error messages reveal whether usernames exist. Proper authentication security is fundamental to protecting user accounts and sensitive data.</li>
+      </ul>
+    </section>
+
+    <section id="sensitive-data">
+      <h3>4. Sensitive Data Exposure</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="owasp" data-key="sensitive-data">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Protecting sensitive information:</p>
+      <ul>
+        <li>Identifying sensitive data</li>
+        <li>Encryption at rest and in transit</li>
+        <li>Proper key management</li>
+        <li>Data minimization strategies</li>
+        <li>Sensitive data exposure occurs when applications don't adequately protect confidential information like passwords, credit card numbers, health records, or personal data. This differs from a breach - exposure means the data is vulnerable, whether or not attackers have found it. Common issues include weak or missing encryption, improper certificate validation, and caching sensitive information. Protection requires understanding what data is sensitive (regulated data, authentication credentials, etc.), encrypting data in transit with TLS (current versions with proper configurations), and encrypting data at rest using strong algorithms. Key management is equally important - encryption is useless if keys are compromised. Additional strategies include data minimization (only collecting what's needed), masking displayed data, and secure disposal of old data. Developers must stay current with cryptographic standards as older algorithms become insecure over time. Regular security audits help identify accidental data exposure before it's exploited.</li>
+      </ul>
+    </section>
+
+    <section id="security-misconfig">
+      <h3>5. Security Misconfiguration</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="owasp" data-key="security-misconfig">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Avoiding configuration mistakes:</p>
+      <ul>
+        <li>Default configuration risks</li>
+        <li>Secure deployment practices</li>
+        <li>Environment hardening techniques</li>
+        <li>Continuous configuration monitoring</li>
+        <li>Security misconfiguration is one of the most common vulnerabilities, occurring when security settings are not defined, implemented, or maintained properly. This can happen at any level of the application stack: platform, web server, application server, framework, or custom code. Default configurations are particularly dangerous as they often include unnecessary features, default accounts/passwords, and overly permissive settings. Prevention requires a secure installation process that includes: removing unused features/components, securing configuration files, disabling directory listing, implementing proper error handling (without stack traces), and updating systems regularly. Environment hardening should follow industry standards for each component. Automated scanners can detect misconfigurations, but manual review is also important. The principle of least privilege should guide all configuration decisions. As systems evolve, configuration drift can introduce vulnerabilities, making continuous monitoring essential. A repeatable hardening process makes deployments more secure by default.</li>
+      </ul>
+    </section>
+
+    <section id="xss">
+      <h3>6. Cross-Site Scripting (XSS)</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="owasp" data-key="xss">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understanding and preventing XSS attacks:</p>
+      <ul>
+        <li>Types of XSS: reflected, stored, DOM-based</li>
+        <li>XSS attack consequences</li>
+        <li>Context-aware output encoding</li>
+        <li>Content Security Policy (CSP) implementation</li>
+        <li>Cross-Site Scripting (XSS) vulnerabilities allow attackers to inject client-side scripts into web pages viewed by other users. These attacks occur when applications include untrusted data without proper validation or escaping. Reflected XSS involves malicious scripts in URLs or form inputs that are immediately returned by the server. Stored XSS persists in the application (like in a database) and affects multiple users. DOM-based XSS occurs entirely in the browser when JavaScript uses attacker-controlled data. XSS can steal session cookies, deface websites, or redirect users to malicious sites. Prevention requires context-aware output encoding (HTML, JavaScript, CSS, URL contexts each need different handling), input validation, and using frameworks that automatically escape XSS by design. Content Security Policy (CSP) provides an additional layer of protection by restricting sources of executable scripts. Modern frameworks like React and Angular have built-in XSS protections, but developers must understand their limitations and proper usage.</li>
+      </ul>
+    </section>
+
+    <section id="owasp-remediation">
+      <h3>7. Best Practices & Remediation</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="owasp" data-key="owasp-remediation">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implementing security best practices:</p>
+      <ul>
+        <li>Secure development lifecycle</li>
+        <li>OWASP remediation strategies</li>
+        <li>Security testing methodologies</li>
+        <li>Ongoing security maintenance</li>
+        <li>Addressing OWASP Top 10 risks requires integrating security throughout the software development lifecycle (SDLC). This includes threat modeling during design, secure coding practices during implementation, and security testing before deployment. Remediation strategies should prioritize risks based on potential impact and likelihood. Automated tools like static application security testing (SAST) and dynamic application security testing (DAST) can identify vulnerabilities, but manual testing and code reviews are also essential. Developers should follow the principle of defense in depth - implementing multiple layers of security controls. Ongoing maintenance is critical as new vulnerabilities emerge - this includes patch management, monitoring for attacks, and regular security assessments. Security training for developers helps prevent vulnerabilities from being introduced. Organizations should establish incident response plans to handle breaches effectively. By making security a continuous priority rather than an afterthought, teams can significantly reduce risks while building more robust applications.</li>
+      </ul>
+    </section>
+
+    <button id="owasp-certificate-btn" class="certificate-btn" onclick="goToCertificate('OWASP Top 10')">Get OWASP Certificate</button>
+    <div class="course-complete-note" id="owasp-complete-note">✅ OWASP Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Secure Coding in JavaScript Course -->
+  <div class="course" id="js-course">
+    <h2>Secure Coding in JavaScript</h2>
+    <p class="progress-info" id="js-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="js-progress-message"></p>
+
+    <section id="js-vulnerabilities">
+      <h3>1. JavaScript Vulnerabilities</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="js" data-key="js-vulnerabilities">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Common security risks in JavaScript applications:</p>
+      <ul>
+        <li>Client-side security challenges</li>
+        <li>JavaScript-specific attack vectors</li>
+        <li>Prototype pollution risks</li>
+        <li>Third-party library vulnerabilities</li>
+        <li>JavaScript's ubiquity in web applications makes it a prime target for attackers. Client-side JavaScript runs in an environment controlled by the user, making it inherently less secure than server-side code. Common vulnerabilities include manipulation of client-side logic, DOM-based attacks, and insecure communication with APIs. JavaScript-specific risks include prototype pollution (modifying object prototypes to alter application behavior), type juggling issues, and insecure deserialization. The extensive use of third-party libraries and npm packages introduces supply chain risks - malicious packages or vulnerable dependencies can compromise entire applications. Modern JavaScript frameworks help mitigate some risks but introduce their own security considerations. Developers must understand the security implications of JavaScript's dynamic nature, single-threaded execution model, and same-origin policy. Secure JavaScript coding requires a defense-in-depth approach combining input validation, output encoding, proper authentication, and careful dependency management.</li>
+      </ul>
+    </section>
+
+    <section id="input-validation">
+      <h3>2. Input Validation</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="js" data-key="input-validation">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Validating user input in JavaScript:</p>
+      <ul>
+        <li>Client-side vs server-side validation</li>
+        <li>Data sanitization techniques</li>
+        <li>Regular expressions for validation</li>
+        <li>Validation libraries and frameworks</li>
+        <li>Input validation is critical in JavaScript applications to prevent injection attacks, data corruption, and other security issues. While client-side validation improves user experience, it must be complemented with server-side validation as client-side checks can be bypassed. Effective validation strategies include: whitelisting (specifying allowed patterns) rather than blacklisting, validating data types and ranges, and sanitizing input (removing or encoding potentially malicious content). Regular expressions are powerful for pattern matching but can be complex and vulnerable to ReDoS (Regular Expression Denial of Service) if poorly designed. Validation libraries like validator.js provide pre-built functions for common validation tasks. For complex data, JSON Schema validation can ensure structural correctness. Frontend frameworks like React and Angular include built-in validation features, but developers must understand their limitations. Validation should occur as early as possible in the data flow, with clear error messages that don't expose system details. Remember: all input is untrusted until validated.</li>
+      </ul>
+    </section>
+
+    <section id="secure-auth">
+      <h3>3. Secure Authentication</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="js" data-key="secure-auth">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implementing authentication securely:</p>
+      <ul>
+        <li>Password handling best practices</li>
+        <li>OAuth and JWT implementation</li>
+        <li>Session management security</li>
+        <li>Biometric authentication integration</li>
+        <li>Secure authentication in JavaScript applications requires careful implementation to prevent account compromise. Password handling should follow current best practices: using strong hashing algorithms (like bcrypt or Argon2), implementing proper salt, and never storing plaintext passwords. For token-based authentication, JSON Web Tokens (JWT) should be signed (HMAC) or encrypted (RSA), with short expiration times and proper storage (HttpOnly, Secure cookies for web apps). OAuth implementations must validate redirect URIs, use PKCE for public clients, and avoid implicit flow. Session management should prevent fixation attacks by regenerating session IDs after login, and implement proper timeout policies. Modern browsers support Web Authentication API (WebAuthn) for passwordless authentication using biometrics or security keys. Developers must protect against enumeration attacks by providing consistent error messages. All authentication endpoints should implement rate limiting to prevent brute force attacks. Remember that client-side JavaScript has access to tokens stored in the browser, so sensitive operations should always require re-authentication.</li>
+      </ul>
+    </section>
+
+    <section id="xss-csrf">
+      <h3>4. Avoiding XSS & CSRF</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="js" data-key="xss-csrf">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Preventing common web vulnerabilities:</p>
+      <ul>
+        <li>XSS prevention techniques</li>
+        <li>CSRF protection mechanisms</li>
+        <li>Content Security Policy (CSP)</li>
+        <li>Secure cookie attributes</li>
+        <li>Cross-Site Scripting (XSS) and Cross-Site Request Forgery (CSRF) are among the most prevalent web application vulnerabilities. XSS prevention requires context-sensitive output encoding (different for HTML, JavaScript, CSS, etc.), preferably using trusted libraries like DOMPurify for HTML sanitization. Modern frameworks like React and Angular automatically escape content, but developers must understand their limitations (dangerouslySetInnerHTML in React, for example). CSRF protection involves using anti-CSRF tokens, SameSite cookie attributes (Strict or Lax), and checking Origin/Referer headers for sensitive requests. Content Security Policy (CSP) provides an additional layer of protection against XSS by restricting sources of executable scripts. Secure cookie attributes (HttpOnly, Secure, SameSite) protect session tokens from theft via XSS or network interception. Developers should also implement X-XSS-Protection and X-Content-Type-Options headers for legacy browser support. Regular security testing helps identify XSS and CSRF vulnerabilities before they're exploited in production.</li>
+      </ul>
+    </section>
+
+    <section id="secure-apis">
+      <h3>5. Secure APIs</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="js" data-key="secure-apis">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Securing API communications:</p>
+      <ul>
+        <li>REST API security best practices</li>
+        <li>GraphQL security considerations</li>
+        <li>Rate limiting and throttling</li>
+        <li>API authentication and authorization</li>
+        <li>Modern JavaScript applications heavily rely on APIs, making API security critical. REST APIs should implement proper authentication (OAuth2, API keys), authorization (role-based access control), and input validation. GraphQL introduces additional concerns like query depth limiting to prevent denial of service, and proper error handling to avoid information leakage. All APIs should implement rate limiting to prevent abuse (express-rate-limit for Node.js). Transport security is essential - always use HTTPS with proper certificate validation (avoid disabling certificate checks in development). CORS policies should be carefully configured to allow only necessary origins, with proper handling of preflight requests. API responses should include security headers like X-Content-Type-Options and X-Frame-Options. Sensitive data should never be exposed in URLs (use POST instead of GET when appropriate). For microservices architectures, service-to-service authentication adds another layer of security. API gateways can centralize security policies like authentication and rate limiting across multiple services.</li>
+      </ul>
+    </section>
+
+    <section id="security-libraries">
+      <h3>6. Using Security Libraries</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="js" data-key="security-libraries">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Leveraging security-focused libraries:</p>
+      <ul>
+        <li>Crypto libraries for JavaScript</li>
+        <li>Authentication libraries</li>
+        <li>Input validation packages</li>
+        <li>Vulnerability scanning tools</li>
+        <li>JavaScript's rich ecosystem includes many security-focused libraries that can significantly improve application security when used properly. For cryptography, libraries like libsodium.js or the Web Crypto API provide secure implementations of hashing, encryption, and key generation - developers should never implement their own crypto algorithms. Authentication libraries like Passport.js simplify secure authentication implementation. Input validation packages like validator.js or joi provide robust validation capabilities. Security middleware like helmet.js for Express helps set secure HTTP headers. For dependency security, tools like npm audit, Snyk, or Dependabot identify vulnerable packages. Static analysis tools like ESLint with security plugins can catch common vulnerabilities during development. When selecting security libraries, prefer well-maintained, widely-used packages with transparent update histories. Remember that using libraries securely requires understanding their proper configuration and limitations - a misconfigured security library can provide false confidence while leaving applications vulnerable.</li>
+      </ul>
+    </section>
+
+    <section id="code-audits">
+      <h3>7. Auditing and Code Reviews</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="js" data-key="code-audits">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Security-focused code review practices:</p>
+      <ul>
+        <li>Static application security testing (SAST)</li>
+        <li>Manual code review techniques</li>
+        <li>Security checklist for JavaScript</li>
+        <li>Remediating identified vulnerabilities</li>
+        <li>Regular security audits and code reviews are essential for maintaining secure JavaScript applications. Static Application Security Testing (SAST) tools like SonarQube or ESLint security plugins can automatically identify common vulnerabilities in code. Manual code reviews should focus on security hotspots: authentication flows, input handling, data validation, and any security-sensitive operations. Security checklists help ensure consistent review coverage - items might include: proper input validation, secure authentication, safe error handling, and secure dependencies. Review sessions should include both security specialists and domain experts to balance security with functionality. Identified vulnerabilities should be prioritized based on risk (likelihood and potential impact), with high-risk issues addressed immediately. Code reviews are also opportunities to educate developers about secure coding practices. Integrating security reviews into the development lifecycle (via pull request reviews or dedicated security sprints) helps catch issues early when they're easier and cheaper to fix. Documenting review findings helps track security improvements over time.</li>
+      </ul>
+    </section>
+
+    <button id="js-certificate-btn" class="certificate-btn" onclick="goToCertificate('Secure Coding in JavaScript')">Get JavaScript Security Certificate</button>
+    <div class="course-complete-note" id="js-complete-note">✅ JavaScript Security Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- DevSecOps Fundamentals Course -->
+  <div class="course" id="devsecops-course">
+    <h2>DevSecOps Fundamentals</h2>
+    <p class="progress-info" id="devsecops-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="devsecops-progress-message"></p>
+
+    <section id="devsecops-intro">
+      <h3>1. What is DevSecOps?</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="devsecops" data-key="devsecops-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Introduction to DevSecOps principles:</p>
+      <ul>
+        <li>Evolution from DevOps to DevSecOps</li>
+        <li>Security as code concept</li>
+        <li>Shift-left security approach</li>
+        <li>Cultural and organizational aspects</li>
+        <li>DevSecOps integrates security practices into the DevOps pipeline, making security a shared responsibility throughout the IT lifecycle. It emerged from the recognition that bolting security on at the end of development (the traditional approach) was ineffective and inefficient. DevSecOps promotes "security as code" - treating security configurations and policies as version-controlled, testable artifacts. The shift-left approach moves security considerations earlier in the development process, when issues are cheaper and easier to fix. Culturally, DevSecOps breaks down silos between development, operations, and security teams, fostering collaboration and shared ownership. Key principles include automation of security processes, continuous security validation, and making security controls transparent to developers. Successful DevSecOps implementation requires changes to people (skills and culture), processes (integrated workflows), and technology (security tooling in the pipeline). Organizations adopting DevSecOps experience faster delivery of secure software, reduced remediation costs, and improved compliance posture.</li>
+      </ul>
+    </section>
+
+    <section id="cicd-security">
+      <h3>2. Security in CI/CD</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="devsecops" data-key="cicd-security">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Integrating security into CI/CD pipelines:</p>
+      <ul>
+        <li>Secure pipeline configuration</li>
+        <li>Security gates and quality thresholds</li>
+        <li>Infrastructure as code security</li>
+        <li>Secrets management in pipelines</li>
+        <li>Integrating security into Continuous Integration/Continuous Delivery (CI/CD) pipelines enables automated security checks at every stage of software delivery. Secure pipeline configuration involves: securing pipeline agents, implementing least privilege access, and auditing pipeline activities. Security gates can halt deployments when critical vulnerabilities are detected, enforcing quality thresholds. Infrastructure as Code (IaC) security tools like Terrascan or Checkov scan templates for misconfigurations before provisioning. Secrets management is critical - API keys, credentials, and certificates should never be hardcoded but instead retrieved from secure vaults (HashiCorp Vault, AWS Secrets Manager) during pipeline execution. Pipeline security also includes scanning dependencies, container images, and built artifacts for vulnerabilities. The goal is to create a "security smoke test" that runs with every commit, providing rapid feedback to developers. Effective pipeline security balances automation with human oversight, ensuring security doesn't become a bottleneck to rapid delivery while maintaining necessary controls.</li>
+      </ul>
+    </section>
+
+    <section id="automated-testing">
+      <h3>3. Automated Security Testing</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="devsecops" data-key="automated-testing">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implementing automated security tests:</p>
+      <ul>
+        <li>Static Application Security Testing (SAST)</li>
+        <li>Dynamic Application Security Testing (DAST)</li>
+        <li>Interactive Application Security Testing (IAST)</li>
+        <li>Software Composition Analysis (SCA)</li>
+        <li>Automated security testing tools integrate into the development workflow to continuously identify vulnerabilities. Static Application Security Testing (SAST) analyzes source code for security flaws without executing it, ideal for early detection but prone to false positives. Dynamic Application Security Testing (DAST) tests running applications, finding runtime vulnerabilities but requiring a deployed environment. Interactive Application Security Testing (IAST) combines aspects of both by instrumenting running applications. Software Composition Analysis (SCA) scans dependencies for known vulnerabilities. Effective DevSecOps pipelines incorporate appropriate combinations of these tools at different stages: SAST in pull requests, DAST on staging environments, SCA during builds. Results should be prioritized and routed to the right teams - developers for code issues, operations for infrastructure problems. Automation reduces manual security work but requires tuning to maintain a good signal-to-noise ratio. The goal is fast feedback loops that allow developers to fix security issues in the context of their current work.</li>
+      </ul>
+    </section>
+
+    <section id="threat-modeling">
+      <h3>4. Threat Modeling</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="devsecops" data-key="threat-modeling">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Proactive security design approach:</p>
+      <ul>
+        <li>Threat modeling methodologies</li>
+        <li>STRIDE classification</li>
+        <li>Attack trees and misuse cases</li>
+        <li>Integrating threat modeling into agile</li>
+        <li>Threat modeling is a structured approach to identifying and addressing potential security issues during system design. Common methodologies include STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege), which categorizes threats, and DREAD for risk assessment. The process typically involves: diagramming the system, identifying threats, determining mitigations, and validating results. Attack trees visually represent how systems might be compromised, while misuse cases describe potential abuse scenarios. Integrating threat modeling into agile development requires lightweight, iterative approaches - "lightweight threat modeling" sessions during sprint planning, or focusing on new features and high-risk components. Automation can help with tools that generate threat models from system diagrams or code. Effective threat modeling shifts security left in the development process, preventing vulnerabilities rather than detecting them later. It's particularly valuable for architectural decisions that are expensive to change once implemented, helping teams build security in from the start.</li>
+      </ul>
+    </section>
+
+    <section id="secrets-management">
+      <h3>5. Secrets Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="devsecops" data-key="secrets-management">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Secure handling of credentials and secrets:</p>
+      <ul>
+        <li>Secrets detection and prevention</li>
+        <li>Secrets rotation strategies</li>
+        <li>Centralized secrets management solutions</li>
+        <li>Secrets in version control remediation</li>
+        <li>Proper secrets management is critical in DevSecOps environments where automation requires access to numerous credentials, API keys, and certificates. Secrets should never be hardcoded in source code or configuration files, as these often end up in version control systems. Instead, use centralized secrets management solutions like HashiCorp Vault, AWS Secrets Manager, or Azure Key Vault that provide secure storage, access control, and audit capabilities. Implement automated secrets rotation to limit exposure time when credentials are compromised. Pre-commit hooks and scanning tools like git-secrets or TruffleHog can prevent secrets from being committed to version control. For existing repositories, tools can scan history and help rotate exposed credentials. In CI/CD pipelines, temporary credentials with minimal privileges should be used where possible. Access to secrets should follow the principle of least privilege, with detailed audit logs tracking who accessed what and when. Proper secrets management prevents credential leaks that could lead to devastating security breaches.</li>
+      </ul>
+    </section>
+
+    <section id="secure-containers">
+      <h3>6. Secure Containers & Images</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="devsecops" data-key="secure-containers">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Container security best practices:</p>
+      <ul>
+        <li>Container image scanning</li>
+        <li>Minimal base images</li>
+        <li>Runtime security monitoring</li>
+        <li>Kubernetes security controls</li>
+        <li>Containerized environments introduce unique security considerations that DevSecOps must address. Container images should be scanned for vulnerabilities (Clair, Trivy) and malware before deployment, ideally during the build process. Use minimal base images (Alpine, Distroless) to reduce attack surface, removing unnecessary packages and shells where possible. Images should be signed and provenance verified to prevent tampering. Runtime security involves: restricting container capabilities (no root access), using read-only filesystems where possible, and implementing network segmentation. For Kubernetes environments, apply security contexts, network policies, and pod security standards. Service meshes like Istio can provide additional security layers with mTLS and fine-grained access control. Container security monitoring tools (Falco, Aqua) detect anomalous behavior at runtime. Infrastructure as Code (IaC) scanning ensures secure configuration of container orchestration environments. Immutable container deployments, where containers are replaced rather than updated, improve security by ensuring known-good states.</li>
+      </ul>
+    </section>
+
+    <section id="monitoring-response">
+      <h3>7. Monitoring & Incident Response</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="devsecops" data-key="monitoring-response">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Security monitoring and response in DevSecOps:</p>
+      <ul>
+        <li>Security Information and Event Management (SIEM)</li>
+        <li>Anomaly detection techniques</li>
+        <li>Incident response automation</li>
+        <li>Post-incident reviews and improvements</li>
+        <li>Continuous security monitoring and effective incident response complete the DevSecOps lifecycle. Security Information and Event Management (SIEM) systems aggregate and analyze logs from applications, infrastructure, and security tools. Anomaly detection uses machine learning to identify suspicious behavior patterns that might indicate breaches. DevSecOps environments benefit from automated incident response - automatically isolating compromised systems, revoking credentials, or scaling to mitigate DDoS attacks. Incident response playbooks should be documented and tested regularly through drills. Post-incident reviews (blameless retrospectives) identify process improvements to prevent recurrence. Monitoring should cover not just production but also development environments and pipelines, which attackers increasingly target. Security orchestration and automation response (SOAR) platforms can streamline investigation and remediation workflows. Effective monitoring provides the visibility needed to detect threats early, while robust incident response processes minimize impact when breaches occur. These capabilities close the feedback loop, informing improvements across the entire DevSecOps pipeline.</li>
+      </ul>
+    </section>
+
+    <button id="devsecops-certificate-btn" class="certificate-btn" onclick="goToCertificate('DevSecOps Fundamentals')">Get DevSecOps Certificate</button>
+    <div class="course-complete-note" id="devsecops-complete-note">✅ DevSecOps Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'security-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('owasp');
+      updateProgress('js');
+      updateProgress('devsecops');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

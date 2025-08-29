@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technical Skills Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Technical Skills Courses</h1>
+
+  <!-- Excel for Support Engineers Course -->
+  <div class="course" id="excel-course">
+    <h2>Excel for Support Engineers</h2>
+    <p class="progress-info" id="excel-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="excel-progress-message"></p>
+
+    <section id="excel-ui">
+      <h3>1. Excel UI Overview</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="excel" data-key="excel-ui">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Master the Excel interface and core functionality:</p>
+      <ul>
+        <li>Ribbon and Quick Access Toolbar customization</li>
+        <li>Workbook vs Worksheet navigation</li>
+        <li>Cell referencing and selection techniques</li>
+        <li>View options and window management</li>
+        <li>Understanding Excel's user interface is foundational for efficient work. The ribbon organizes commands into tabs (Home, Insert, etc.) which can be customized for frequent tasks. Workbooks contain worksheets (tabs at bottom) that hold your data. Cell references (like A1 or $B$2) are crucial for formulas. Navigation shortcuts (Ctrl+arrow keys) speed up movement through data. Freeze Panes keeps headers visible while scrolling. Support engineers often use multiple windows to compare data (View > New Window > Arrange). The status bar shows quick calculations (sum, average) for selected cells. Learning these interface elements helps you work faster and more effectively when analyzing support tickets, customer data, or system logs.</li>
+      </ul>
+    </section>
+
+    <section id="excel-formulas">
+      <h3>2. Formulas & Functions</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="excel" data-key="excel-formulas">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Essential formulas for support analysis:</p>
+      <ul>
+        <li>Basic math operations and cell references</li>
+        <li>Logical functions (IF, AND, OR)</li>
+        <li>Text manipulation (LEFT, RIGHT, CONCATENATE)</li>
+        <li>Date/time calculations</li>
+        <li>Formulas (beginning with =) and functions (predefined formulas) are Excel's power tools. Support engineers frequently use VLOOKUP/XLOOKUP to match ticket IDs with customer records. IF statements help categorize issues (=IF(A2>100,"Critical","Normal")). COUNTIF/SUMIF analyze volumes by type. TEXT functions clean data (=PROPER() for names). Date functions calculate resolution times (=NETWORKDAYS(start,end)). Array formulas (Ctrl+Shift+Enter) process multiple values. The Formula Auditing tools (Trace Precedents) help debug complex formulas. Mastering these allows you to automate repetitive analyses, calculate KPIs, and transform raw support data into actionable insights without manual counting or external tools.</li>
+      </ul>
+    </section>
+
+    <section id="excel-filtering">
+      <h3>3. Data Filtering & Sorting</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="excel" data-key="excel-filtering">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Techniques to manage large support datasets:</p>
+      <ul>
+        <li>AutoFilter and advanced filtering</li>
+        <li>Custom sorts (multiple columns)</li>
+        <li>Removing duplicates</li>
+        <li>Data validation rules</li>
+        <li>Filtering helps isolate specific cases from large ticket logs. AutoFilter (Data > Filter) creates dropdowns to show only matching rows (e.g., all "High Priority" tickets). Advanced Filter can use complex criteria ranges. Sorting organizes data by columns (e.g., by date then priority). Remove Duplicates prevents double-counting identical cases. Data Validation restricts inputs (dropdown lists for categories). Support engineers use these to quickly find patterns (all tickets from X customer), prepare reports (sorted by resolution time), or clean imported data. Combining filters with SUBTOTAL() allows calculations on visible rows only. These skills are essential for handling the high-volume data common in support roles.</li>
+      </ul>
+    </section>
+
+    <section id="excel-charts">
+      <h3>4. Charts & Visualizations</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="excel" data-key="excel-charts">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create impactful visual reports:</p>
+      <ul>
+        <li>Column/bar charts for comparisons</li>
+        <li>Line charts for trends over time</li>
+        <li>Pie charts for proportions</li>
+        <li>Sparklines for inline mini-charts</li>
+        <li>Visualizations communicate support metrics effectively. Column charts compare ticket volumes by category. Line charts show daily incoming tickets trends. Pie charts display issue type distributions. Sparklines (Insert > Sparklines) add tiny charts in cells to show patterns. Always label axes, add titles, and choose appropriate scales. Conditional Formatting (Data Bars, Color Scales) highlights outliers in response times. Support dashboards often combine multiple charts with slicers for interactive filtering. These visuals help managers spot bottlenecks, demonstrate team workload, and justify resource needs in status meetings. Proper chart formatting ensures clarity when sharing with non-technical stakeholders.</li>
+      </ul>
+    </section>
+
+    <section id="excel-pivot">
+      <h3>5. Pivot Tables</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="excel" data-key="excel-pivot">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Summarize support data dynamically:</p>
+      <ul>
+        <li>Creating pivot tables from raw data</li>
+        <li>Row/column/value field configuration</li>
+        <li>Grouping dates and numeric ranges</li>
+        <li>Calculated fields and items</li>
+        <li>PivotTables are indispensable for analyzing support metrics. They instantly summarize thousands of tickets by category, assignee, or timeframe without formulas. Drag fields to Rows (grouping), Columns (comparison), or Values (calculations). Group dates by month/week to see patterns. Calculated Fields add custom metrics (e.g., resolution rate). Slicers/Timelines make reports interactive. Support engineers use PivotTables to create weekly reports (tickets by priority/status), identify frequent issues, or track SLA compliance. They handle data changes gracefully—just Refresh. Mastering PivotTables saves hours of manual aggregation and enables deep dive analysis into support operations.</li>
+      </ul>
+    </section>
+
+    <section id="excel-formatting">
+      <h3>6. Conditional Formatting</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="excel" data-key="excel-formatting">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Highlight key data patterns:</p>
+      <ul>
+        <li>Color scales for value ranges</li>
+        <li>Data bars for quick comparisons</li>
+        <li>Icon sets for status indicators</li>
+        <li>Custom formula-based rules</li>
+        <li>Conditional Formatting (Home > Conditional Formatting) visually emphasizes important data. Color scales show aging tickets (red=oldest). Data bars compare resolution times across cases. Icon sets mark SLA breaches (red flags). Custom rules highlight rows where response time exceeds 24 hours. Support teams use these to quickly spot overdue tickets, priority cases, or outliers in performance metrics. Rules can reference other cells (=AND($D2>3,$E2="Open")) for complex conditions. Manage rules via "Manage Rules" dialog to adjust precedence. This dynamic formatting turns dense data into actionable visual cues, reducing time spent hunting for critical items.</li>
+      </ul>
+    </section>
+
+    <section id="excel-reporting">
+      <h3>7. Reporting Use Cases</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="excel" data-key="excel-reporting">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Practical applications for support work:</p>
+      <ul>
+        <li>Ticket volume trend analysis</li>
+        <li>Agent performance dashboards</li>
+        <li>SLA compliance tracking</li>
+        <li>Root cause frequency reports</li>
+        <li>Real-world support reporting combines all Excel skills. Build a ticket dashboard with PivotTables, charts, and slicers to filter by date/team. Calculate first response times using date differences. Track SLA % met with COUNTIFS over date ranges. Analyze common phrases in ticket text (COUNTIF with wildcards). Import CSV logs from ticketing systems and clean data (TRIM, CLEAN). Create templates with defined tables and formulas for recurring reports. Share interactive workbooks or static PDFs. These reports inform staffing decisions, process improvements, and product issues needing escalation. Excel's versatility makes it a support engineer's Swiss Army knife for data analysis.</li>
+      </ul>
+    </section>
+
+    <button id="excel-certificate-btn" class="certificate-btn" onclick="goToCertificate('Excel for Support Engineers')">Get Excel Certificate</button>
+    <div class="course-complete-note" id="excel-complete-note">✅ Excel Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Intro to SQL Logs Course -->
+  <div class="course" id="sql-course">
+    <h2>Intro to SQL Logs</h2>
+    <p class="progress-info" id="sql-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="sql-progress-message"></p>
+
+    <section id="sql-basics">
+      <h3>1. Basics of SQL</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="sql" data-key="sql-basics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Foundational SQL concepts for log analysis:</p>
+      <ul>
+        <li>Relational database fundamentals</li>
+        <li>Tables, rows, and columns structure</li>
+        <li>Primary keys and relationships</li>
+        <li>SQL syntax overview</li>
+        <li>SQL (Structured Query Language) manages relational database data. Tables store log entries with columns (fields) like timestamp, severity, message. Rows are individual log records. Primary keys uniquely identify rows (e.g., log ID). Basic SQL clauses include SELECT (choose columns), FROM (specify table), WHERE (filter rows). Support engineers query application logs to diagnose issues, often joining log tables with user or transaction tables. Understanding schemas (database structure) helps navigate complex systems. SQL dialects vary slightly (MySQL, PostgreSQL, SQL Server) but share core syntax. Even with visualization tools, knowing SQL lets you directly interrogate logs when prebuilt reports don't answer your specific diagnostic questions.</li>
+      </ul>
+    </section>
+
+    <section id="sql-select">
+      <h3>2. SELECT and FROM</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="sql" data-key="sql-select">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Retrieving log data with SELECT:</p>
+      <ul>
+        <li>Selecting specific columns vs all (*)</li>
+        <li>Table naming and aliases</li>
+        <li>Limiting result rows</li>
+        <li>Basic column calculations</li>
+        <li>The SELECT statement retrieves data from database tables. Specify columns (SELECT timestamp, message) or all with *. FROM identifies the table (FROM system_logs). Use LIMIT (or TOP) to restrict rows returned—critical when exploring large logs. Column aliases (SELECT COUNT(*) AS log_count) make results clearer. Calculations (SELECT AVG(duration)) summarize metrics. Support engineers often start with SELECT * FROM logs LIMIT 100 to sample data before refining queries. For performance, avoid SELECT * in production—specify only needed columns. Understanding these basics enables extracting specific log entries from potentially millions of records.</li>
+      </ul>
+    </section>
+
+    <section id="sql-where">
+      <h3>3. WHERE Clauses</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="sql" data-key="sql-where">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Filtering log entries precisely:</p>
+      <ul>
+        <li>Comparison operators (=, >, LIKE)</li>
+        <li>Combining conditions (AND, OR, NOT)</li>
+        <li>NULL value handling</li>
+        <li>Date/time filtering</li>
+        <li>WHERE filters rows by conditions. Find errors: WHERE severity = 'ERROR'. Date ranges: WHERE timestamp BETWEEN '2023-01-01' AND '2023-01-02'. Pattern matching: WHERE message LIKE '%timeout%'. Combine conditions: WHERE severity = 'ERROR' AND app = 'payment'. Handle NULLs: WHERE user_id IS NOT NULL. Date functions vary by database (DATE(), EXTRACT()). Support engineers use WHERE to isolate relevant logs during incidents—all errors in last hour, entries for specific user session, or events around a crash time. Proper filtering turns overwhelming log volumes into actionable diagnostic sets.</li>
+      </ul>
+    </section>
+
+    <section id="sql-aggregations">
+      <h3>4. Aggregations</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="sql" data-key="sql-aggregations">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Summarizing log patterns:</p>
+      <ul>
+        <li>COUNT, SUM, AVG functions</li>
+        <li>GROUP BY for categorical analysis</li>
+        <li>HAVING for filtered aggregates</li>
+        <li>DISTINCT for unique values</li>
+        <li>Aggregations reveal log trends. COUNT(*) totals entries by severity: SELECT severity, COUNT(*) FROM logs GROUP BY severity. AVG calculates average response time. SUM totals error durations. GROUP BY categories (by hour, by application module). HAVING filters groups (HAVING COUNT(*) > 100). DISTINCT lists unique values (SELECT DISTINCT user_agent). Support engineers use these to quantify issues ("How many timeout errors occurred overnight?"), identify spikes, or compare periods. Aggregations transform raw logs into metrics for troubleshooting and reporting.</li>
+      </ul>
+    </section>
+
+    <section id="sql-joins">
+      <h3>5. Joins & Relationships</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="sql" data-key="sql-joins">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Combining log data with related tables:</p>
+      <ul>
+        <li>INNER JOIN for matching rows</li>
+        <li>LEFT JOIN to keep all log entries</li>
+        <li>Joining multiple tables</li>
+        <li>Table relationship types</li>
+        <li>Joins correlate logs with other data. INNER JOIN connects logs to users: SELECT logs.*, users.name FROM logs INNER JOIN users ON logs.user_id = users.id. LEFT JOIN keeps all logs even with no match. Support engineers join logs with configuration tables, user records, or transaction data to enrich context. For example, joining error logs with recent deployments can reveal regression causes. Understanding joins is essential when logs reference IDs that must be looked up in other tables for full diagnosis.</li>
+      </ul>
+    </section>
+
+    <section id="sql-log-examples">
+      <h3>6. Log Querying Examples</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="sql" data-key="sql-log-examples">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Practical log analysis scenarios:</p>
+      <ul>
+        <li>Error frequency by hour</li>
+        <li>User session reconstruction</li>
+        <li>Performance bottleneck identification</li>
+        <li>Correlating events across tables</li>
+        <li>Real-world log queries solve specific problems. Track error spikes: SELECT HOUR(timestamp), COUNT(*) FROM logs WHERE severity='ERROR' GROUP BY HOUR(timestamp). Reconstruct user flows: SELECT * FROM logs WHERE session_id='ABC' ORDER BY timestamp. Find slow operations: SELECT operation, AVG(duration) FROM logs GROUP BY operation ORDER BY 2 DESC LIMIT 10. Correlate app errors with infrastructure events by joining tables on timestamp ranges. These patterns help diagnose crashes, latency issues, and user-reported problems by extracting meaningful signals from noisy log data.</li>
+      </ul>
+    </section>
+
+    <section id="sql-practice">
+      <h3>7. Practice Queries</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="sql" data-key="sql-practice">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Hands-on log analysis exercises:</p>
+      <ul>
+        <li>Calculate error rates over time</li>
+        <li>Identify most active users before crash</li>
+        <li>Find correlated system events</li>
+        <li>Build a simple log dashboard</li>
+        <li>Practice with realistic scenarios: "Find all errors occurring within 5 minutes of a server restart." "List users affected by yesterday's payment failure." "Calculate 95th percentile response time by API endpoint." These exercises develop the query-building mindset needed for production troubleshooting. Start with small, testable queries and gradually combine them. Save useful queries as documentation for recurring issues. Many logging systems let you save queries as alerts or dashboards when patterns indicate emerging problems.</li>
+      </ul>
+    </section>
+
+    <button id="sql-certificate-btn" class="certificate-btn" onclick="goToCertificate('Intro to SQL Logs')">Get SQL Certificate</button>
+    <div class="course-complete-note" id="sql-complete-note">✅ SQL Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Basic Scripting with Python Course -->
+  <div class="course" id="python-course">
+    <h2>Basic Scripting with Python</h2>
+    <p class="progress-info" id="python-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="python-progress-message"></p>
+
+    <section id="python-syntax">
+      <h3>1. Python Syntax Basics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="python" data-key="python-syntax">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Python's fundamental building blocks:</p>
+      <ul>
+        <li>Indentation and code blocks</li>
+        <li>Comments and documentation</li>
+        <li>Basic print() and input()</li>
+        <li>Running Python scripts</li>
+        <li>Python uses indentation (not braces) to define code blocks. Comments start with #, docstrings with """. The print() function outputs text, while input() collects user input. Scripts (.py files) run via python script.py. Support engineers use Python for automation tasks—parsing logs, generating reports, or handling repetitive tasks. Unlike compiled languages, Python executes line-by-line, making it ideal for quick scripting. Its readable syntax resembles pseudocode, reducing the learning curve. Jupyter Notebooks provide an interactive environment for exploratory coding common in support diagnostics.</li>
+      </ul>
+    </section>
+
+    <section id="python-variables">
+      <h3>2. Variables and Types</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="python" data-key="python-variables">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Storing and working with data:</p>
+      <ul>
+        <li>Variable naming and assignment</li>
+        <li>Basic data types (int, float, str, bool)</li>
+        <li>Type conversion</li>
+        <li>String formatting (f-strings)</li>
+        <li>Variables store data (count = 5). Python is dynamically typed—no type declarations. Core types include integers (int), decimals (float), text (str), and booleans (True/False). Convert with int(), str(), etc. f-strings (f"Hello {name}") embed variables in strings. Support scripts often process different data types—converting string input to numbers, formatting output messages, or handling True/False flags. Understanding types prevents errors when, for example, trying to concatenate strings with numbers.</li>
+      </ul>
+    </section>
+
+    <section id="python-lists">
+      <h3>3. Lists and Dictionaries</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="python" data-key="python-lists">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Working with collections of data:</p>
+      <ul>
+        <li>List creation and manipulation</li>
+        <li>Dictionary key-value pairs</li>
+        <li>Common methods (append, get, keys)</li>
+        <li>Iterating through collections</li>
+        <li>Lists [] store ordered sequences (log_lines = ["error1", "error2"]). Dictionaries {} map keys to values (user = {"id": 123, "name": "Alice"}). Lists support append(), pop(), slicing (logs[0:10]). Dictionaries use get() to safely access keys. Support scripts process log lists, configuration dictionaries, or API responses. For example, counting error types by iterating through log lines with for error in error_list:. These collections handle grouped data essential for processing multiple records or configuration parameters.</li>
+      </ul>
+    </section>
+
+    <section id="python-conditionals">
+      <h3>4. Conditional Statements</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="python" data-key="python-conditionals">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Making decisions in code:</p>
+      <ul>
+        <li>if/elif/else structures</li>
+        <li>Comparison operators (==, !=, >)</li>
+        <li>Logical operators (and, or, not)</li>
+        <li>Truthiness evaluation</li>
+        <li>Conditionals branch code execution. Basic structure: if severity == "ERROR": send_alert(). elif handles multiple cases. else catches all others. Combine conditions with and/or. Empty collections, zero, and None are "falsy". Support scripts use conditionals to route issues (if cpu_usage > 90: alert()), validate inputs, or make decisions. For example, different cleanup procedures for different error types. Well-structured conditionals make scripts adaptable to various scenarios encountered in support work.</li>
+      </ul>
+    </section>
+
+    <section id="python-loops">
+      <h3>5. Loops</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="python" data-key="python-loops">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Repeating actions efficiently:</p>
+      <ul>
+        <li>for loops over sequences</li>
+        <li>while loops for conditional repetition</li>
+        <li>Loop control (break, continue)</li>
+        <li>List/dictionary comprehensions</li>
+        <li>for loops process each item: for log in logs: analyze(log). while loops run until a condition changes. break exits early; continue skips to next iteration. Comprehensions concisely generate lists: [x.upper() for x in names]. Support tasks often involve processing multiple files, log entries, or user records. Loops automate these repetitive operations—parsing each line in a log file, checking multiple servers, or retrying failed operations. Proper loop construction prevents infinite loops in production scripts.</li>
+      </ul>
+    </section>
+
+    <section id="python-functions">
+      <h3>6. Functions</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="python" data-key="python-functions">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Organizing reusable code:</p>
+      <ul>
+        <li>Defining and calling functions</li>
+        <li>Parameters and return values</li>
+        <li>Default arguments</li>
+        <li>Scope and namespaces</li>
+        <li>Functions encapsulate logic: def parse_log(file): ... then parse_log("app.log"). Parameters pass data; return sends back results. Defaults simplify calls: def connect(retries=3). Support scripts benefit from functions that handle specific tasks—send_alert(), format_report(), check_disk_space(). Well-named functions make code self-documenting. Breaking scripts into focused functions aids maintenance and reuse across multiple support scenarios. Functions also enable testing individual components.</li>
+      </ul>
+    </section>
+
+    <section id="python-files">
+      <h3>7. File Operations</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="python" data-key="python-files">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Reading and writing data:</p>
+      <ul>
+        <li>Opening/closing files</li>
+        <li>Reading/writing text and CSV</li>
+        <li>Working with file paths</li>
+        <li>Context managers (with)</li>
+        <li>File handling is essential for log processing. with open("logs.txt") as f: lines = f.readlines() safely handles opening/closing. CSV module parses structured data. Pathlib manages paths across OSes. Support scripts frequently: read log files to analyze errors, write reports in CSV/JSON, or archive processed files. For example, a script might read yesterday's logs, count error types, and write a summary report. Proper file handling ensures scripts work reliably with the many files involved in support diagnostics.</li>
+      </ul>
+    </section>
+
+    <button id="python-certificate-btn" class="certificate-btn" onclick="goToCertificate('Basic Scripting with Python')">Get Python Certificate</button>
+    <div class="course-complete-note" id="python-complete-note">✅ Python Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'technical-skills-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      updateProgress('excel');
+      updateProgress('sql');
+      updateProgress('python');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Certification Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Cloud Certification Courses</h1>
+
+  <!-- AWS Course -->
+  <div class="course" id="aws-course">
+    <h2>AWS Cloud Practitioner</h2>
+    <p class="progress-info" id="aws-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="aws-progress-message"></p>
+
+    <section id="aws-cloud-concepts">
+      <h3>1. Cloud Concepts Overview</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws" data-key="aws-cloud-concepts">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the basics of cloud computing and the AWS Cloud value proposition:</p>
+      <ul>
+        <li>Cloud computing models (IaaS, PaaS, SaaS)</li>
+        <li>AWS Cloud benefits (elasticity, scalability, reliability)</li>
+        <li>Shared Responsibility Model</li>
+        <li>Cloud economics and TCO</li>
+        <li>The AWS Cloud Practitioner course provides a foundational understanding of Amazon Web Services and
+           the core principles of cloud computing, designed especially for individuals seeking to build their 
+           cloud knowledge from the ground up. It begins with essential cloud concepts, explaining how cloud 
+           computing enables businesses to access computing resources like servers, storage, and databases via
+            the internet, offering benefits such as scalability, cost-efficiency, elasticity, and high availability.
+             The course introduces core AWS services including compute (like EC2 and Lambda), storage (such as S3 
+             and EBS), networking (VPC, Route 53), and databases (RDS, DynamoDB), helping learners grasp how these
+              services work together to support various workloads. It further explores AWS’s global infrastructure
+               comprising regions, availability zones, edge locations, and local zones, emphasizing the importance 
+               of redundancy, low latency, and geographic flexibility</li>
+      </ul>
+     
+    </section>
+
+    <section id="aws-core-services">
+      <h3>2. AWS Core Services</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws" data-key="aws-core-services">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn about AWS core services and their common use cases:</p>
+      <ul>
+        <li>Compute services (EC2, Lambda)</li>
+        <li>Storage services (S3, EBS, EFS)</li>
+        <li>Database services (RDS, DynamoDB)</li>
+        <li>Networking services (VPC, Route 53)</li>
+        <li>In addition to providing the essential building blocks for cloud computing, AWS Core Services are
+           designed to be highly customizable, allowing users to tailor solutions to their specific needs. These
+            services are tightly integrated with AWS’s broader ecosystem, which includes security, monitoring, and
+             management tools that ensure robust performance and governance. Organizations of all sizes—from 
+             startups to large enterprises—benefit from the agility these services offer, enabling faster time 
+             to market and streamlined operations. By abstracting away much of the complexity of traditional IT 
+             infrastructure, AWS empowers developers and businesses to focus more on innovation and less on
+              maintenance, driving digital transformation across industries.</li>
+        <li>AWS Core Services form the foundation of Amazon Web Services, enabling businesses to
+           build and scale applications efficiently in the cloud. These services are designed to offer
+            flexible, reliable, and secure infrastructure for a wide range of workloads. Whether it's hosting
+             websites, analyzing large datasets, managing enterprise applications, or developing mobile and web 
+             applications, AWS provides essential tools and environments to support these activities. With
+              seamless integration and high availability, core AWS services help organizations optimize 
+              performance, reduce costs, and innovate faster by leveraging the scalability and automation of
+               cloud-native architectures.
+</li>
+      </ul>
+      
+    </section>
+
+    <section id="aws-global-infra">
+      <h3>3. AWS Global Infrastructure</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws" data-key="aws-global-infra">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore AWS global infrastructure components:</p>
+      <ul>
+        <li>Regions and Availability Zones</li>
+        <li>Edge Locations and AWS Global Accelerator</li>
+        <li>AWS Outposts and Local Zones</li>
+        <li>Choosing the right region</li>
+        <li>AWS Global Infrastructure is strategically designed to deliver secure, reliable, and high-performance cloud services across the globe. It is made up of an extensive network of geographically distributed data centers that enable users to deploy applications closer to their customers for lower latency and better user experience. This distributed architecture ensures fault tolerance and high availability by allowing workloads to be replicated across isolated environments. Moreover, it supports global scalability by enabling users to expand into new regions without the need to build and manage physical infrastructure. With optimized routing and services that span global locations, AWS ensures that applications remain fast and resilient, no matter where users are located.</li>
+      </ul>
+      
+    </section>
+
+    <section id="aws-security">
+      <h3>4. Security and Compliance</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws" data-key="aws-security">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand AWS security features and compliance programs:</p>
+      <ul>
+        <li>AWS Identity and Access Management (IAM)</li>
+        <li>Security groups and network ACLs</li>
+        <li>Encryption options (KMS, SSL/TLS)</li>
+        <li>AWS compliance programs (SOC, PCI DSS, HIPAA)</li>
+        <li>Security is a fundamental pillar of AWS, built into every layer of its infrastructure and services. AWS provides customers with comprehensive tools to manage access, protect data, and maintain visibility over their environments. The platform supports shared responsibility, where AWS secures the infrastructure, and customers are responsible for securing their applications and data. Strong identity controls, granular permissions, and extensive logging features empower users to maintain tight security policies. Compliance is equally robust, with AWS maintaining certifications and audits across many industries and regions. This allows customers to confidently build applications that meet regulatory and legal requirements, while benefiting from AWS’s global trust and security best practices.</li>
+      </ul>
+     
+    </section>
+
+    <section id="aws-billing">
+      <h3>5. Billing and Pricing</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws" data-key="aws-billing">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn about AWS pricing models and cost management:</p>
+      <ul>
+        <li>AWS pricing fundamentals (pay-as-you-go, savings plans)</li>
+        <li>AWS Free Tier</li>
+        <li>AWS Cost Explorer and Budgets</li>
+        <li>Cost allocation tags</li>
+        <li>AWS follows a flexible and transparent pricing model that empowers users to pay only for what they use, helping reduce upfront costs and improve cost predictability. This approach is especially beneficial for startups and businesses with fluctuating workloads, as it allows for easy scalability without long-term contracts. In addition to pay-as-you-go options, AWS offers various pricing models and tools that help users optimize their budgets. These tools provide visibility into usage patterns, forecast spending, and suggest ways to save money. With multiple pricing tiers and cost management features, AWS makes it easier for organizations to control cloud expenditure while aligning it with business growth.</li>
+      </ul>
+      
+    </section>
+
+    <section id="aws-support">
+      <h3>6. AWS Support Plans</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws" data-key="aws-support">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand AWS support options and resources:</p>
+      <ul>
+        <li>AWS Support plans (Basic, Developer, Business, Enterprise)</li>
+        <li>AWS Trusted Advisor</li>
+        <li>AWS Knowledge Center and re:Post</li>
+        <li>AWS Professional Services and Partner Network</li>
+        <li>AWS offers a range of support plans designed to meet the diverse needs of its customer base—from individuals and developers to large enterprises. These support options go beyond technical help and include access to best practices, architectural guidance, and proactive monitoring tools. By selecting a plan that matches their operational requirements, customers can ensure faster resolution times and direct access to cloud experts. AWS also provides a wealth of self-service resources and community-based forums that foster knowledge sharing and learning. With these comprehensive support structures, organizations can enhance their cloud journey and ensure continuous improvement in performance and reliability</li>
+      </ul>
+      
+    </section>
+
+    <section id="aws-review">
+      <h3>7. Review and Assessment</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws" data-key="aws-review">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Review key concepts and take practice assessments:</p>
+      <ul>
+        <li>Course summary and key takeaways</li>
+        <li>Practice exam questions</li>
+        <li>Exam preparation tips</li>
+        <li>Next steps for certification</li>
+      </ul>
+    
+    </section>
+
+    <button id="aws-certificate-btn" class="certificate-btn" onclick="goToCertificate('AWS Cloud Practitioner')">Get AWS Certificate</button>
+    <div class="course-complete-note" id="aws-complete-note">✅ AWS Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Google Cloud Course -->
+  <div class="course" id="gcp-course">
+    <h2>Google Cloud Fundamentals</h2>
+    <p class="progress-info" id="gcp-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="gcp-progress-message"></p>
+
+    <section id="gcp-intro">
+      <h3>1. Introduction to Google Cloud</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="gcp" data-key="gcp-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn the fundamentals of Google Cloud Platform:</p>
+      <ul>
+        <li>Google Cloud infrastructure and services overview</li>
+        <li>Google's network infrastructure</li>
+        <li>Google Cloud's approach to security</li>
+        <li>Interacting with Google Cloud (Console, SDK, Cloud Shell)</li>
+        <li>Google Cloud Platform (GCP) provides a powerful suite of cloud-based services designed to help developers and organizations build, deploy, and manage applications at scale. Built on Google’s robust infrastructure, it ensures high performance, security, and global reach. GCP's foundation is built on the same network that powers products like Google Search and YouTube, providing users with low-latency access and high availability. The platform emphasizes flexibility, offering tools for managing resources via a web-based console, command-line SDKs, or an interactive Cloud Shell environment. Its security-first approach includes robust identity and access controls. Users benefit from streamlined workflows, integration with developer tools, and support for modern architectures. Whether it's launching a simple web app or a complex enterprise system, GCP provides a scalable, secure foundation. With data centers distributed across the world, users can deploy services closer to their customers. GCP helps businesses innovate rapidly while minimizing infrastructure complexity.</li>
+      </ul>
+     
+    </section>
+
+    <section id="gcp-compute">
+      <h3>2. Compute Options in GCP</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="gcp" data-key="gcp-compute">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore Google Cloud compute services:</p>
+      <ul>
+        <li>Compute Engine (VMs)</li>
+        <li>Google Kubernetes Engine (GKE)</li>
+        <li>App Engine and Cloud Functions</li>
+        <li>Choosing the right compute option</li>
+        <li>Google Cloud offers a variety of compute services to support a wide range of application requirements, from traditional virtual machines to modern container-based deployments. These compute options are designed for performance, scalability, and flexibility. Developers can quickly spin up instances, deploy microservices, or run serverless applications depending on their workload needs. Whether you're handling batch processing, hosting web servers, or deploying scalable APIs, GCP provides tailored compute solutions. Each compute platform is fully integrated with Google’s cloud ecosystem, enabling seamless networking, monitoring, and scaling. The ability to choose from pre-configured environments or customize your stack gives users both simplicity and control. GCP’s autoscaling and load balancing capabilities ensure consistent performance under varying loads. With built-in security and compliance features, developers can focus on building applications without worrying about infrastructure risk</li>
+      </ul>
+      
+    </section>
+
+    <section id="gcp-storage">
+      <h3>3. Storage Solutions</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="gcp" data-key="gcp-storage">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn about Google Cloud storage options:</p>
+      <ul>
+        <li>Cloud Storage (object storage)</li>
+        <li>Persistent Disk (block storage)</li>
+        <li>Filestore (file storage)</li>
+        <li>Storage classes and lifecycle management</li>
+        <li>Storage in Google Cloud is built to handle diverse data types, access patterns, and performance requirements. Whether you need long-term archival, high-speed block storage, or scalable object storage, GCP offers robust options. These storage services are reliable, highly durable, and integrated with the wider GCP ecosystem. Developers can store data securely and access it globally with minimal latency. Lifecycle management tools help automate data transitions between storage classes, optimizing cost without sacrificing availability. GCP storage also supports advanced features like versioning, encryption, and access control. It scales effortlessly with your application's growth and provides strong consistency across operations. Data can be accessed via RESTful APIs, client libraries, or directly through the console. This flexibility is especially useful for analytics, backup, content delivery, and application data management. Whether for small businesses or enterprise-scale applications, GCP storage solutions ensure that your data is always available, protected, and manageable.</li>
+      </ul>
+      
+    </section>
+
+    <section id="gcp-networking">
+      <h3>4. Networking Fundamentals</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="gcp" data-key="gcp-networking">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand Google Cloud networking concepts:</p>
+      <ul>
+        <li>Virtual Private Cloud (VPC) networks</li>
+        <li>Subnets, routes, and firewall rules</li>
+        <li>Cloud Load Balancing</li>
+        <li>Cloud DNS and CDN</li>
+        <li>Google Cloud’s networking architecture provides a powerful, software-defined network that connects services and users with speed, reliability, and security. It enables organizations to build isolated, customized, and scalable networks tailored to their application needs. GCP’s global network backbone allows data to travel efficiently across regions and zones. Virtual Private Cloud (VPC) networks are central to GCP networking, offering flexibility in IP address allocation, subnetting, and routing. Firewall rules, load balancers, and cloud-native DNS tools provide fine-grained control over traffic flow and security. Built-in services ensure fast content delivery, automatic failover, and intelligent routing. The network infrastructure is designed for high throughput and minimal latency. Google also offers managed services to simplify complex networking tasks such as traffic distribution and secure access</li>
+      </ul>
+      
+    </section>
+
+    <section id="gcp-iam">
+      <h3>5. IAM and Security</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="gcp" data-key="gcp-iam">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn about Google Cloud security features:</p>
+      <ul>
+        <li>Identity and Access Management (IAM)</li>
+        <li>Service accounts</li>
+        <li>Organization policies</li>
+        <li>Security Command Center</li>
+        <li>Security in Google Cloud is woven into every layer, with Identity and Access Management (IAM) serving as the cornerstone of access control. IAM lets you define who can access what, under which conditions, making it easy to implement the principle of least privilege. Service accounts and roles provide precise access to resources while maintaining auditability and compliance. Google’s infrastructure is built with multiple layers of defense, ensuring protection from threats both internal and external. Security policies can be enforced at the organizational level, helping administrators maintain governance across multiple projects. GCP also offers centralized tools to detect vulnerabilities, monitor compliance, and manage incidents. Encryption is applied at rest and in transit, ensuring sensitive data is always protected. With a focus on automation and scalability, security becomes manageable even in complex environments. Developers and security teams can work together to maintain both agility and control. This proactive approach makes GCP a strong platform for secure cloud deployments.</li>
+      </ul>
+      
+    </section>
+
+    <section id="gcp-monitoring">
+      <h3>6. Monitoring & Logging</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="gcp" data-key="gcp-monitoring">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore Google Cloud's operations suite:</p>
+      <ul>
+        <li>Cloud Monitoring (formerly Stackdriver)</li>
+        <li>Cloud Logging</li>
+        <li>Error Reporting and Trace</li>
+        <li>Creating alerts and dashboards</li>
+        <li>Google Cloud's operations suite, formerly known as Stackdriver, provides comprehensive observability tools that help users monitor, log, and troubleshoot applications in real-time. These tools offer deep visibility into infrastructure, services, and applications through integrated metrics, logs, and traces. Cloud Monitoring allows users to track the health and performance of their systems, while Cloud Logging collects and manages log data from various sources. Alerts and dashboards can be easily configured to respond to threshold breaches or anomalies. Error Reporting highlights issues in your code, while Trace tracks request latency across services. These tools work seamlessly with GCP and support hybrid and multi-cloud environments. Built-in intelligence helps detect trends, prevent outages, and ensure optimal performance. By centralizing operational data, teams can quickly pinpoint issues and improve service reliability. Automation features reduce manual overhead in system management. The suite empowers teams to operate confidently and efficiently in dynamic cloud environments.</li>
+      </ul>
+      
+    </section>
+
+    <section id="gcp-billing">
+      <h3>7. Cloud Billing Overview</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="gcp" data-key="gcp-billing">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand Google Cloud pricing and cost management:</p>
+      <ul>
+        <li>Google Cloud pricing models</li>
+        <li>Billing accounts and projects</li>
+        <li>Cost management tools</li>
+        <li>Quotas and limits</li>
+      </ul>
+      
+    </section>
+
+    <button id="gcp-certificate-btn" class="certificate-btn" onclick="goToCertificate('Google Cloud Fundamentals')">Get Google Cloud Certificate</button>
+    <div class="course-complete-note" id="gcp-complete-note">✅ Google Cloud Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Azure Course -->
+  <div class="course" id="azure-course">
+    <h2>Azure for Beginners</h2>
+    <p class="progress-info" id="azure-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="azure-progress-message"></p>
+
+    <section id="azure-intro">
+      <h3>1. Azure Introduction</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure" data-key="azure-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn the basics of Microsoft Azure:</p>
+      <ul>
+        <li>What is cloud computing?</li>
+        <li>Azure regions and geographies</li>
+        <li>Azure services overview</li>
+        <li>Azure portals and tools</li>
+      </ul>
+     
+    </section>
+
+    <section id="azure-core-services">
+      <h3>2. Core Azure Services</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure" data-key="azure-core-services">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore core Azure architectural components:</p>
+      <ul>
+        <li>Azure compute services (VMs, App Services, Containers)</li>
+        <li>Azure networking services (Virtual Network, Load Balancer)</li>
+        <li>Azure storage services (Blob, File, Disk)</li>
+        <li>Azure database services (SQL Database, Cosmos DB)</li>
+      </ul>
+      
+    </section>
+
+    <section id="azure-compute-storage">
+      <h3>3. Azure Compute & Storage</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure" data-key="azure-compute-storage">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Dive deeper into Azure compute and storage solutions:</p>
+      <ul>
+        <li>Virtual Machine options and sizing</li>
+        <li>Azure Kubernetes Service (AKS)</li>
+        <li>Storage accounts and redundancy options</li>
+        <li>Data migration options</li>
+      </ul>
+    </section>
+
+     
+
+    <section id="azure-networking">
+      <h3>4. Networking in Azure</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure" data-key="azure-networking">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand Azure networking services:</p>
+      <ul>
+        <li>Virtual Network concepts</li>
+        <li>Network security groups</li>
+        <li>Azure DNS and Traffic Manager</li>
+        <li>ExpressRoute and VPN Gateway</li>
+      </ul>
+      
+    </section>
+
+    <section id="azure-identity">
+      <h3>5. Identity and Access</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure" data-key="azure-identity">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn about Azure identity services:</p>
+      <ul>
+        <li>Azure Active Directory</li>
+        <li>Authentication vs. authorization</li>
+        <li>Multi-factor authentication</li>
+        <li>Role-Based Access Control (RBAC)</li>
+      </ul>
+     
+    </section>
+
+    <section id="azure-governance">
+      <h3>6. Governance & Compliance</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure" data-key="azure-governance">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore Azure governance features:</p>
+      <ul>
+        <li>Azure Policy</li>
+        <li>Resource locks and tags</li>
+        <li>Azure Blueprints</li>
+        <li>Compliance offerings</li>
+      </ul>
+     
+    </section>
+
+    <section id="azure-cost">
+      <h3>7. Azure Cost Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure" data-key="azure-cost">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand Azure pricing and cost optimization:</p>
+      <ul>
+        <li>Azure pricing calculator</li>
+        <li>Total Cost of Ownership (TCO)</li>
+        <li>Azure Cost Management + Billing</li>
+        <li>Reserved Instances and Spot VMs</li>
+      </ul>
+     
+    </section>
+
+    <button id="azure-certificate-btn" class="certificate-btn" onclick="goToCertificate('Azure for Beginners')">Get Azure Certificate</button>
+    <div class="course-complete-note" id="azure-complete-note">✅ Azure Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'cloud-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('aws');
+      updateProgress('gcp');
+      updateProgress('azure');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

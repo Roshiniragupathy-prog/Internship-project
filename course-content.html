@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Course Content - DreamsPlus</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #f8f9fa, #e9ecef);
+      color: #333;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      background-color: white;
+      max-width: 800px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #007bff;
+      margin-bottom: 20px;
+    }
+    ul#chapterList {
+      padding-left: 0;
+      list-style-type: none;
+    }
+    .chapter-link {
+      background-color: #f1f3f5;
+      margin: 10px 0;
+      padding: 12px 16px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+    }
+    .chapter-link a {
+      text-decoration: none;
+      color: #007bff;
+      font-weight: 500;
+    }
+    .chapter-link a:hover {
+      text-decoration: underline;
+    }
+    .back-button {
+      display: inline-block;
+      margin-top: 20px;
+      text-decoration: none;
+      color: #007bff;
+    }
+    .back-button:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📘 Course Materials for <span id="selectedCourse"></span></h1>
+    <ul id="chapterList"></ul>
+    <a href="index.html" class="back-button">← Back to Home</a>
+  </div>
+
+  <script src="chapters.js"></script>
+  <script>
+    const course = localStorage.getItem("selectedCourse") || "the course";
+    document.getElementById("selectedCourse").textContent = course;
+
+    const chapters = courseChapters[course] || defaultChapters;
+    const chapterList = document.getElementById("chapterList");
+
+    chapters.forEach(chapter => {
+      const li = document.createElement("li");
+      li.className = "chapter-link";
+      li.innerHTML = `<a href="${chapter.link}" target="_blank">${chapter.title}</a>`;
+
+      chapterList.appendChild(li);
+    });
+  </script>
+</body>
+</html>

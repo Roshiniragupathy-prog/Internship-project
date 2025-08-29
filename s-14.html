@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Development Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Professional Development Courses</h1>
+
+  <!-- Data-Driven Decision Making Course -->
+  <div class="course" id="data-driven-course">
+    <h2>Data-Driven Decision Making</h2>
+    <p class="progress-info" id="data-driven-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="data-driven-progress-message"></p>
+
+    <section id="data-literacy">
+      <h3>1. Introduction to Data Literacy</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="data-driven" data-key="data-literacy">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Build foundational understanding of data concepts:</p>
+      <ul>
+        <li>What is data literacy and why it matters</li>
+        <li>Types of data: qualitative vs quantitative</li>
+        <li>Basic statistical concepts for business</li>
+        <li>Common data terminology</li>
+        <li>Data literacy is the ability to read, understand, create, and communicate data as information. In today's business environment, it's essential for making informed decisions at all levels. This module covers fundamental concepts including different data types (structured, unstructured, time-series, cross-sectional), measurement scales (nominal, ordinal, interval, ratio), and basic descriptive statistics (mean, median, mode, standard deviation). You'll learn how to interpret common data visualizations and recognize misleading representations. We'll explore real-world examples of how data literacy impacts decision quality and organizational performance. By the end, you'll be able to ask the right questions about data sources, collection methods, and potential biases, setting the foundation for more advanced data-driven decision making skills.</li>
+      </ul>
+    </section>
+
+    <section id="data-collection">
+      <h3>2. Collecting Relevant Business Data</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="data-driven" data-key="data-collection">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn effective data gathering techniques:</p>
+      <ul>
+        <li>Identifying key business metrics</li>
+        <li>Data sources: internal vs external</li>
+        <li>Data quality assessment</li>
+        <li>Ethical considerations in data collection</li>
+        <li>Effective data collection begins with aligning metrics to business objectives. This module teaches how to identify KPIs that truly matter to your organization's goals. We'll explore various data collection methods including surveys, web analytics, transaction records, and IoT devices. You'll learn to evaluate data quality using dimensions like accuracy, completeness, consistency, and timeliness. The course covers practical techniques for cleaning and preparing raw data for analysis, including handling missing values and outliers. We'll also examine ethical considerations around data privacy (GDPR, CCPA), informed consent, and potential biases in collection methods. Case studies demonstrate how poor data collection leads to flawed decisions, while best practices show how proper methodology delivers actionable insights. By the end, you'll be able to design a data collection plan tailored to your specific business needs.</li>
+      </ul>
+    </section>
+
+    <section id="data-culture">
+      <h3>3. Data-Driven Culture in Organizations</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="data-driven" data-key="data-culture">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Foster organizational adoption of data practices:</p>
+      <ul>
+        <li>Characteristics of data-driven organizations</li>
+        <li>Overcoming resistance to data adoption</li>
+        <li>Leadership's role in cultural change</li>
+        <li>Building data competency across teams</li>
+        <li>Creating a data-driven culture requires more than just tools—it demands organizational change. This module explores how leading companies embed data into their decision-making DNA. You'll learn to identify cultural barriers to data adoption (gut-feeling decisions, data skepticism) and strategies to overcome them. We'll examine how leadership behaviors model data-driven practices, from asking evidence-based questions to celebrating data-informed wins. The course covers practical approaches to upskilling employees at all levels, creating cross-functional data teams, and establishing governance frameworks. Case studies highlight companies that successfully transitioned to data-driven cultures and the measurable benefits they achieved. You'll leave with a roadmap for assessing your organization's current data maturity and practical steps to advance it, including change management techniques tailored for data initiatives.</li>
+      </ul>
+    </section>
+
+    <section id="data-dashboards">
+      <h3>4. Using Dashboards for Decisions</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="data-driven" data-key="data-dashboards">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Leverage visualization tools effectively:</p>
+      <ul>
+        <li>Dashboard design principles</li>
+        <li>Selecting appropriate visualizations</li>
+        <li>Interactive vs static reports</li>
+        <li>Avoiding dashboard pitfalls</li>
+        <li>Effective dashboards transform raw data into actionable insights. This module teaches dashboard design principles that align with human cognition and decision-making processes. You'll learn to select the right chart types for different data stories (time trends, comparisons, distributions), and how to organize information hierarchically based on user roles. We'll compare leading dashboard tools (Tableau, Power BI, Looker) and when to use interactive features versus static reports. The course covers common dashboard pitfalls like information overload, misleading scales, and inappropriate aggregation levels. Through hands-on exercises, you'll practice interpreting dashboards and identifying when additional data exploration is needed. Real-world examples show how well-designed dashboards have driven business outcomes across industries. By the end, you'll be able to evaluate dashboard effectiveness and collaborate with analysts to create tools that truly support decision-making.</li>
+      </ul>
+    </section>
+
+    <section id="data-strategy">
+      <h3>5. Data in Strategic Planning</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="data-driven" data-key="data-strategy">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Apply data to high-level business strategy:</p>
+      <ul>
+        <li>Linking data to business objectives</li>
+        <li>Scenario planning with data</li>
+        <li>Competitive intelligence analysis</li>
+        <li>Measuring strategic initiative success</li>
+        <li>Strategic data analysis moves beyond operational metrics to inform long-term business direction. This module teaches how to align data initiatives with organizational strategy using frameworks like balanced scorecards and OKRs. You'll learn advanced techniques including predictive modeling for scenario planning, market basket analysis for product strategy, and sentiment analysis for brand positioning. The course covers competitive intelligence methods using public data sources and how to benchmark performance against industry standards. We'll explore how to establish leading indicators that predict future performance rather than just lagging indicators that report past results. Case studies demonstrate how companies have used data to pivot strategies, enter new markets, and allocate resources more effectively. You'll gain tools to create a data-informed strategic planning process that balances quantitative insights with qualitative business judgment.</li>
+      </ul>
+    </section>
+
+    <section id="data-cases">
+      <h3>6. Case Studies in Decision Making</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="data-driven" data-key="data-cases">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn from real-world examples:</p>
+      <ul>
+        <li>Retail inventory optimization</li>
+        <li>Healthcare outcome improvements</li>
+        <li>Financial risk assessment</li>
+        <li>Marketing campaign optimization</li>
+        <li>This module presents detailed case studies across industries where data-driven decisions created significant business value. In retail, we'll examine how predictive analytics optimized inventory levels, reducing stockouts while minimizing carrying costs. Healthcare cases show how data identified treatment protocols that improved patient outcomes while reducing costs. Financial services examples demonstrate credit risk models that expanded access while maintaining portfolio quality. Marketing cases reveal how A/B testing and attribution modeling increased campaign ROI. Each case explores both the analytical methods used and the organizational processes that enabled effective decision-making. You'll analyze what worked, what didn't, and how these approaches could apply to your context. The module includes interactive exercises where you'll make decisions based on sample datasets and compare your choices with actual historical outcomes.</li>
+      </ul>
+    </section>
+
+    <section id="data-tools">
+      <h3>7. Tools & Techniques Summary</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="data-driven" data-key="data-tools">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Overview of essential data tools:</p>
+      <ul>
+        <li>Spreadsheet advanced features</li>
+        <li>Basic SQL for data querying</li>
+        <li>Introduction to Python/R for analysis</li>
+        <li>Automating data workflows</li>
+        <li>This final module synthesizes the technical tools that enable data-driven decision making. You'll learn advanced spreadsheet techniques (pivot tables, lookup functions) that solve common business problems without specialized software. We'll introduce SQL fundamentals for extracting insights from databases, including filtering, joining tables, and aggregating results. The course provides an overview of programming with Python/R for more complex analyses, focusing on practical applications rather than coding theory. You'll discover workflow automation tools that save time on repetitive data tasks, from Excel macros to no-code platforms. Importantly, we'll discuss how to collaborate effectively with data specialists, communicating your needs and interpreting their outputs. The module concludes with a roadmap for continuing your data skills development based on your role and industry, with curated resources for deeper learning in specific tools and techniques.</li>
+      </ul>
+    </section>
+
+    <button id="data-driven-certificate-btn" class="certificate-btn" onclick="goToCertificate('Data-Driven Decision Making')">Get Certificate</button>
+    <div class="course-complete-note" id="data-driven-complete-note">✅ Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- AI for PMs Course -->
+  <div class="course" id="ai-course">
+    <h2>AI for Project Managers</h2>
+    <p class="progress-info" id="ai-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="ai-progress-message"></p>
+
+    <section id="ai-fundamentals">
+      <h3>1. AI Fundamentals for PMs</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ai" data-key="ai-fundamentals">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Essential AI concepts for project management:</p>
+      <ul>
+        <li>AI, ML, and DL definitions</li>
+        <li>Supervised vs unsupervised learning</li>
+        <li>Common AI project applications</li>
+        <li>AI project lifecycle overview</li>
+        <li>This module demystifies artificial intelligence for project managers, explaining key concepts without technical jargon. You'll learn the differences between artificial intelligence (broad problem-solving), machine learning (pattern recognition from data), and deep learning (neural networks). We'll explore how supervised learning (labeled data) differs from unsupervised approaches (finding hidden patterns) and where each applies in projects. The course covers practical AI applications in project management including risk prediction, resource optimization, and automated reporting. You'll understand the AI project lifecycle from problem definition through data preparation, model development, deployment, and monitoring. Real-world examples show how AI is transforming industries from construction to software development. By the end, you'll be able to identify project opportunities where AI could add value and communicate effectively with data science teams about requirements and constraints.</li>
+      </ul>
+    </section>
+
+    <section id="ai-applications">
+      <h3>2. Applications of AI in Projects</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ai" data-key="ai-applications">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Practical uses of AI across project phases:</p>
+      <ul>
+        <li>Initiation: predictive business cases</li>
+        <li>Planning: automated scheduling</li>
+        <li>Execution: real-time progress tracking</li>
+        <li>Monitoring: anomaly detection</li>
+        <li>This module explores how AI enhances each phase of the project lifecycle. During initiation, AI can analyze historical data to predict project viability and potential ROI. In planning, machine learning algorithms optimize schedules by learning from past project patterns, while natural language processing helps extract requirements from documents. Execution benefits from computer vision monitoring job sites or sentiment analysis tracking team morale. Monitoring leverages AI for real-time anomaly detection in budgets and timelines, alerting managers to issues before they escalate. We'll examine specific tools that bring these capabilities to projects, from construction safety monitoring with image recognition to software project management with code quality analysis. Case studies demonstrate measurable improvements in project outcomes when these techniques are applied. You'll learn to assess which AI applications offer the highest potential return for your specific project types and organizational context.</li>
+      </ul>
+    </section>
+
+    <section id="ai-teams">
+      <h3>3. Managing AI-Driven Teams</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ai" data-key="ai-teams">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Leading teams in AI-enhanced environments:</p>
+      <ul>
+        <li>New roles in AI projects</li>
+        <li>Bridging technical and non-technical members</li>
+        <li>Change management for AI adoption</li>
+        <li>Evaluating AI-assisted work</li>
+        <li>AI projects require unique team structures and management approaches. This module covers emerging roles like data engineers, ML ops specialists, and AI product owners, and how to integrate them with traditional project teams. You'll learn strategies for facilitating collaboration between technical experts and business stakeholders, including creating shared language and aligned incentives. The course addresses change management challenges when introducing AI tools, from addressing job displacement fears to overcoming automation skepticism. We'll explore methods for evaluating team performance when work is AI-assisted, focusing on outcome quality rather than just productivity metrics. Real-world examples show how leading organizations structure hybrid human-AI teams for maximum effectiveness. You'll gain frameworks for assessing your team's AI readiness and creating upskilling plans that prepare members for increasingly AI-enhanced project environments.</li>
+      </ul>
+    </section>
+
+    <section id="ai-risks">
+      <h3>4. Risks and Ethics in AI</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ai" data-key="ai-risks">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Addressing challenges in AI projects:</p>
+      <ul>
+        <li>Bias and fairness considerations</li>
+        <li>Data privacy regulations</li>
+        <li>Model transparency requirements</li>
+        <li>AI failure case studies</li>
+        <li>AI introduces unique risks that project managers must anticipate and mitigate. This module explores ethical challenges including algorithmic bias that can discriminate against protected groups, and techniques to audit models for fairness. We'll examine data privacy regulations (GDPR, HIPAA) that constrain what data can be used and how. The course covers the growing demand for explainable AI in regulated industries, balancing model complexity with interpretability needs. Through case studies of high-profile AI failures, you'll learn to identify red flags in project plans and implement safeguards. Practical frameworks help you assess AI risks across multiple dimensions (reputational, financial, operational) and develop mitigation strategies. You'll leave able to create AI project governance plans that satisfy stakeholders while enabling innovation, and to lead difficult conversations about responsible AI use in your organization.</li>
+      </ul>
+    </section>
+
+    <section id="ai-models">
+      <h3>5. Data & Model Selection Basics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ai" data-key="ai-models">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understanding technical foundations:</p>
+      <ul>
+        <li>Data requirements for AI projects</li>
+        <li>Common model types and their uses</li>
+        <li>Evaluating model performance</li>
+        <li>Iterative improvement processes</li>
+        <li>Effective AI project management requires understanding technical fundamentals without needing to code. This module explains how to assess whether an organization's data is AI-ready across dimensions like quantity, quality, and relevance. You'll learn the strengths and limitations of common model types (regression, decision trees, neural networks) and which business problems they best address. The course covers key performance metrics (accuracy, precision, recall) and how to interpret them in business context. We'll explore the iterative nature of AI development, where models improve through continuous feedback loops. Practical exercises have you evaluate sample model outputs and make project decisions based on the results. By the end, you'll be able to ask informed questions during technical reviews, make trade-off decisions between model complexity and business needs, and set realistic expectations for AI project timelines and outcomes.</li>
+      </ul>
+    </section>
+
+    <section id="ai-tools">
+      <h3>6. AI Tools in PM Software</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ai" data-key="ai-tools">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Leveraging AI-enhanced project tools:</p>
+      <ul>
+        <li>Smart scheduling assistants</li>
+        <li>Predictive risk dashboards</li>
+        <li>Automated documentation</li>
+        <li>Meeting analytics tools</li>
+        <li>Modern project management software increasingly incorporates AI capabilities. This module provides hands-on experience with AI-enhanced tools across the project lifecycle. Smart scheduling assistants analyze historical data to suggest realistic timelines and flag potential conflicts. Predictive risk dashboards identify likely trouble spots based on project patterns. NLP-powered documentation tools automatically generate meeting minutes and extract action items. Meeting analytics assess participation patterns and sentiment to improve collaboration. We'll compare leading AI-enabled PM platforms and their strengths for different project types. You'll learn implementation strategies that maximize adoption, from phased rollouts to change champions. The course also covers limitations and potential pitfalls of these tools, ensuring you maintain appropriate human oversight. By the end, you'll be able to evaluate which AI features offer real value for your projects and develop plans to integrate them into your existing workflows.</li>
+      </ul>
+    </section>
+
+    <section id="ai-future">
+      <h3>7. Future Trends in AI & PM</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="ai" data-key="ai-future">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Preparing for upcoming developments:</p>
+      <ul>
+        <li>Generative AI for project artifacts</li>
+        <li>Autonomous project assistants</li>
+        <li>AI-augmented strategic planning</li>
+        <li>Continuous learning strategies</li>
+        <li>The AI landscape evolves rapidly, and project managers must stay ahead. This module explores emerging technologies like generative AI that can draft project charters, requirements, and reports. We'll examine the potential for autonomous project assistants that handle routine coordination tasks, freeing managers for strategic work. The course covers AI applications in portfolio management, using predictive analytics to optimize project selection and resource allocation. You'll learn about "digital twin" simulations that model project outcomes under various scenarios. Importantly, we'll discuss strategies for continuous learning in this fast-changing field, including professional networks, trusted publications, and hands-on experimentation. The module concludes with action planning to future-proof your career, identifying high-value skills to develop and potential AI impacts on your specific industry. You'll leave with both inspiration about AI's potential and practical steps to harness it effectively in your projects.</li>
+      </ul>
+    </section>
+
+    <button id="ai-certificate-btn" class="certificate-btn" onclick="goToCertificate('AI for Project Managers')">Get Certificate</button>
+    <div class="course-complete-note" id="ai-complete-note">✅ Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Business Analytics Overview Course -->
+  <div class="course" id="analytics-course">
+    <h2>Business Analytics Overview</h2>
+    <p class="progress-info" id="analytics-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="analytics-progress-message"></p>
+
+    <section id="analytics-intro">
+      <h3>1. Introduction to Analytics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="analytics" data-key="analytics-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Foundations of business analytics:</p>
+      <ul>
+        <li>Analytics maturity spectrum</li>
+        <li>Descriptive vs predictive vs prescriptive</li>
+        <li>Business intelligence comparison</li>
+        <li>Industry applications overview</li>
+        <li>Business analytics transforms data into actionable insights that drive organizational value. This module introduces the analytics maturity spectrum from basic reporting to advanced predictive modeling. You'll learn the differences between descriptive analytics (what happened), diagnostic analytics (why it happened), predictive analytics (what will happen), and prescriptive analytics (what we should do). The course compares business analytics with related fields like business intelligence and data science, clarifying roles and responsibilities. We'll explore how analytics creates value across industries—optimizing supply chains in manufacturing, personalizing experiences in retail, managing risk in finance, and improving outcomes in healthcare. Real-world examples demonstrate the tangible business impact of analytics, from cost reductions to revenue growth. By the end, you'll understand where analytics fits in your organization's decision-making processes and how to articulate its potential value to stakeholders.</li>
+      </ul>
+    </section>
+
+    <section id="descriptive-stats">
+      <h3>2. Descriptive Statistics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="analytics" data-key="descriptive-stats">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Summarizing and interpreting data:</p>
+      <ul>
+        <li>Measures of central tendency</li>
+        <li>Variability and distribution</li>
+        <li>Data visualization principles</li>
+        <li>Identifying patterns and outliers</li>
+        <li>Descriptive statistics provide the foundation for all analytics by summarizing key data characteristics. This module covers essential concepts including mean, median, and mode as measures of central tendency, and range, variance, and standard deviation as measures of spread. You'll learn to interpret distribution shapes (normal, skewed, bimodal) and their business implications. The course teaches effective data visualization techniques for different analytical purposes, from histograms to box plots, emphasizing clarity and truthfulness. We'll practice identifying meaningful patterns versus random noise, and detecting outliers that may indicate data quality issues or significant business events. Hands-on exercises using real business datasets develop your ability to extract and communicate meaningful insights. By the end, you'll be able to generate and interpret basic statistical summaries that inform business decisions, while recognizing the limitations of descriptive analysis alone.</li>
+      </ul>
+    </section>
+
+    <section id="predictive-modeling">
+      <h3>3. Predictive Modeling</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="analytics" data-key="predictive-modeling">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Forecasting future outcomes:</p>
+      <ul>
+        <li>Regression analysis basics</li>
+        <li>Time series forecasting</li>
+        <li>Classification techniques</li>
+        <li>Model validation approaches</li>
+        <li>Predictive analytics uses historical data to forecast future outcomes, enabling proactive decision-making. This module introduces linear regression for understanding relationships between variables, and time series methods (moving averages, exponential smoothing) for trend analysis. You'll learn classification techniques that predict categorical outcomes (e.g., customer churn risk) and their business applications. The course covers essential model validation concepts including training/test splits and cross-validation to ensure reliable predictions. We'll explore common pitfalls like overfitting and multicollinearity, and strategies to avoid them. Practical examples demonstrate predictive analytics in action—demand forecasting for inventory management, lead scoring for sales prioritization, and equipment failure prediction for maintenance scheduling. By the end, you'll understand how to evaluate predictive model quality and interpret results appropriately for business context, even without building models yourself.</li>
+      </ul>
+    </section>
+
+    <section id="data-viz">
+      <h3>4. Data Visualization Tools</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="analytics" data-key="data-viz">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Communicating insights effectively:</p>
+      <ul>
+        <li>Choosing the right chart types</li>
+        <li>Dashboard design best practices</li>
+        <li>Interactive visualization techniques</li>
+        <li>Storytelling with data</li>
+        <li>Effective data visualization bridges the gap between analysis and action. This module teaches how to select chart types that match your analytical purpose and audience needs—bar charts for comparisons, line graphs for trends, scatter plots for relationships. You'll learn dashboard design principles that prioritize key metrics while minimizing cognitive load. The course covers interactive techniques like drill-down capabilities and parameter controls that engage business users. We'll practice data storytelling frameworks that structure presentations for maximum impact, from establishing business context to recommending specific actions. Hands-on exercises with leading tools (Tableau, Power BI) build practical skills, while case studies show how visualizations have driven decisions in various industries. By the end, you'll be able to critique existing visualizations and create clear, compelling data presentations that drive stakeholder understanding and action.</li>
+      </ul>
+    </section>
+
+    <section id="retail-analytics">
+      <h3>5. Case Study: Retail Analytics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="analytics" data-key="retail-analytics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Applied analytics in retail:</p>
+      <ul>
+        <li>Customer segmentation analysis</li>
+        <li>Market basket and affinity analysis</li>
+        <li>Price optimization models</li>
+        <li>Location analytics</li>
+        <li>Retail provides rich examples of analytics creating business value. This deep-dive module examines how leading retailers leverage data across operations. Customer segmentation divides shoppers into meaningful groups for targeted marketing using clustering techniques. Market basket analysis identifies frequently co-purchased items to optimize product placement and promotions. Price optimization models balance profitability with competitive positioning and price sensitivity. Location analytics informs store site selection and format decisions based on demographic and foot traffic patterns. Through a comprehensive retail case study, you'll analyze sample datasets to make merchandise planning, marketing, and operations decisions. The module highlights how different analytics approaches complement each other, and how retailers integrate multiple data sources (transaction records, loyalty programs, web analytics) for a 360-degree customer view. Lessons apply beyond retail to any customer-facing business.</li>
+      </ul>
+    </section>
+
+    <section id="decision-support">
+      <h3>6. Strategic Decision Support</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="analytics" data-key="decision-support">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Leveraging analytics for strategy:</p>
+      <ul>
+        <li>Scenario and sensitivity analysis</li>
+        <li>Simulation techniques</li>
+        <li>Portfolio optimization</li>
+        <li>Balancing quantitative and qualitative factors</li>
+        <li>Advanced analytics moves beyond operational improvements to inform strategic choices. This module teaches scenario analysis techniques that model outcomes under different assumptions, helping organizations prepare for uncertainty. Monte Carlo simulation demonstrates how to assess risk probabilities for capital investments or project portfolios. Optimization methods allocate limited resources (budget, personnel) to maximize strategic objectives. The course emphasizes balancing quantitative insights with qualitative considerations—when to trust the model versus override its recommendations. Case studies show how analytics has shaped corporate strategy in areas like market entry, product development, and M&A. You'll practice structuring complex business problems for analytical treatment and interpreting results in strategic context. By the end, you'll understand how to frame strategic questions in ways analytics can address, and how to integrate data-driven insights with executive judgment for balanced decision-making.</li>
+      </ul>
+    </section>
+
+    <section id="analytics-implementation">
+      <h3>7. Analytics Implementation</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="analytics" data-key="analytics-implementation">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Making analytics operational:</p>
+      <ul>
+        <li>Data governance frameworks</li>
+        <li>Technology stack components</li>
+        <li>Change management for adoption</li>
+        <li>Measuring analytics ROI</li>
+        <li>The best analytical models create no value unless effectively implemented. This module covers practical aspects of operationalizing analytics, starting with data governance—policies and processes that ensure data quality, security, and appropriate use. You'll learn the components of an analytics technology stack from data warehouses to visualization tools, and how to select solutions matched to organizational maturity. The course addresses change management challenges in analytics adoption, from addressing "analysis paralysis" to building data literacy across teams. We'll explore methods to quantify analytics return on investment, balancing tangible metrics (revenue lift, cost savings) with intangible benefits (improved decision speed, risk reduction). Real-world examples reveal common implementation pitfalls and success factors. You'll leave with a framework for assessing your organization's analytics readiness and a roadmap for advancing capabilities in alignment with business priorities.</li>
+      </ul>
+    </section>
+
+    <button id="analytics-certificate-btn" class="certificate-btn" onclick="goToCertificate('Business Analytics Overview')">Get Certificate</button>
+    <div class="course-complete-note" id="analytics-complete-note">✅ Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'professional-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('data-driven');
+      updateProgress('ai');
+      updateProgress('analytics');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

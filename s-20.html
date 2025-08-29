@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Development Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Professional Development Courses</h1>
+
+  <!-- Data Privacy Essentials Course -->
+  <div class="course" id="privacy-course">
+    <h2>Data Privacy Essentials</h2>
+    <p class="progress-info" id="privacy-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="privacy-progress-message"></p>
+
+    <section id="what-is-privacy">
+      <h3>1. What is Data Privacy?</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="privacy" data-key="what-is-privacy">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the fundamentals of data privacy:</p>
+      <ul>
+        <li>Definition and importance of data privacy</li>
+        <li>Personal data vs sensitive personal data</li>
+        <li>Privacy principles (lawfulness, fairness, transparency)</li>
+        <li>Privacy vs security concepts</li>
+        <li>Data privacy refers to the proper handling, processing, storage, and usage of personal information. It encompasses the rights of individuals to control how their personal data is collected and used by organizations. In today's digital economy, where vast amounts of personal data are constantly being collected, privacy has become a fundamental human right and business imperative. Key concepts include personally identifiable information (PII), which can directly or indirectly identify an individual, and sensitive personal data (like health or biometric data) which requires extra protection. Data privacy is governed by principles that ensure data is processed lawfully, fairly, and transparently. While often confused with data security, privacy focuses on proper data usage while security focuses on protecting data from breaches. Organizations must implement privacy measures to maintain customer trust, comply with regulations, and avoid significant financial penalties.</li>
+      </ul>
+    </section>
+
+    <section id="privacy-laws">
+      <h3>2. Key Privacy Laws</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="privacy" data-key="privacy-laws">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn about major data protection regulations:</p>
+      <ul>
+        <li>Global privacy law landscape</li>
+        <li>GDPR (General Data Protection Regulation)</li>
+        <li>CCPA (California Consumer Privacy Act)</li>
+        <li>Sector-specific regulations (HIPAA, COPPA)</li>
+        <li>The global privacy landscape consists of numerous regulations that organizations must comply with based on where they operate and who they serve. The European Union's GDPR, implemented in 2018, is one of the strictest privacy laws, applying to any organization processing EU residents' data regardless of location. It establishes principles like data minimization, purpose limitation, and storage limitation. California's CCPA grants state residents rights over their personal information and requires businesses to disclose data collection practices. Other notable regulations include HIPAA for healthcare data in the US, COPPA protecting children's online privacy, and Brazil's LGPD. These laws typically grant individuals rights to access, correct, delete, and restrict processing of their data. Organizations must understand which laws apply to them and implement appropriate compliance measures, which may include appointing data protection officers, conducting privacy impact assessments, and establishing processes for handling data subject requests.</li>
+      </ul>
+    </section>
+
+    <section id="gdpr-ccpa">
+      <h3>3. GDPR & CCPA Compliance</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="privacy" data-key="gdpr-ccpa">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement compliance with major regulations:</p>
+      <ul>
+        <li>Key requirements comparison</li>
+        <li>Data subject rights under each law</li>
+        <li>Penalties for non-compliance</li>
+        <li>Steps to achieve compliance</li>
+        <li>GDPR and CCPA represent two of the most comprehensive privacy regulations with some key differences. GDPR requires a legal basis for processing (consent, contract, etc.), while CCPA focuses on consumer rights and business disclosures. Both grant rights to access and delete personal data, but GDPR includes additional rights like data portability and objection to processing. GDPR penalties can reach 4% of global revenue, while CCPA fines max at $7,500 per intentional violation. Achieving compliance involves mapping data flows, updating privacy notices, implementing processes for handling data subject requests, and training staff. Organizations must conduct data protection impact assessments for high-risk processing under GDPR and maintain records of processing activities. CCPA requires "Do Not Sell My Personal Information" links and specific disclosures in privacy policies. Many companies implement programs that satisfy both regulations where they overlap.</li>
+      </ul>
+    </section>
+
+    <section id="data-minimization">
+      <h3>4. Data Minimization Techniques</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="privacy" data-key="data-minimization">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Reduce data collection and retention:</p>
+      <ul>
+        <li>Principle of data minimization</li>
+        <li>Anonymization and pseudonymization</li>
+        <li>Data retention policies</li>
+        <li>Storage limitation practices</li>
+        <li>Data minimization is a core privacy principle that requires organizations to limit data collection to what's directly relevant and necessary for specified purposes. Techniques include collecting only essential fields in forms, using drop-downs instead of free-text fields where possible, and implementing "just-in-time" collection rather than gathering data "just in case." Anonymization irreversibly removes identifying information, while pseudonymization replaces identifiers with artificial keys (reversible with additional information). Organizations should establish data retention schedules that specify how long different data types are kept based on legal requirements and business needs, with secure deletion processes when retention periods expire. Storage limitation involves regularly reviewing stored data and removing what's no longer needed. These practices reduce privacy risks, storage costs, and the impact of potential data breaches while helping organizations comply with regulations like GDPR that explicitly require data minimization.</li>
+      </ul>
+    </section>
+
+    <section id="privacy-design">
+      <h3>5. Privacy by Design</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="privacy" data-key="privacy-design">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Embed privacy throughout development:</p>
+      <ul>
+        <li>Privacy by Design principles</li>
+        <li>Default privacy settings</li>
+        <li>Privacy impact assessments</li>
+        <li>Embedding privacy in SDLC</li>
+        <li>Privacy by Design is a framework that embeds privacy into systems and processes from the start rather than as an afterthought. Its seven foundational principles include proactive not reactive measures, privacy as the default setting, and full functionality (positive-sum not zero-sum solutions). Implementing PbD involves conducting privacy impact assessments for new projects, minimizing data collection, and providing clear user controls. Default settings should be privacy-protective, requiring users to opt-in to data sharing rather than opt-out. In software development, this means considering privacy at each SDLC phase - requirements should include privacy features, designs should incorporate data protection, and testing should verify privacy controls. Other practices include role-based access controls, encryption by default, and data classification schemes. Organizations that adopt PbD reduce compliance risks, build customer trust, and often find they can achieve business objectives while collecting less sensitive data.</li>
+      </ul>
+    </section>
+
+    <section id="user-consent">
+      <h3>6. User Consent & Transparency</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="privacy" data-key="user-consent">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement proper consent mechanisms:</p>
+      <ul>
+        <li>Valid consent requirements</li>
+        <li>Cookie consent and tracking</li>
+        <li>Privacy notice best practices</li>
+        <li>Withdrawing consent processes</li>
+        <li>Valid consent under regulations like GDPR must be freely given, specific, informed, and unambiguous. Pre-ticked boxes or implied consent don't meet these standards. Organizations must clearly explain what data is collected, why, how it's used, and with whom it's shared. Cookie consent banners should allow granular control over different cookie types (essential, analytics, marketing) rather than all-or-nothing choices. Privacy notices should be concise, transparent, and easily accessible, using layered approaches for detailed information. When processing is based on consent rather than other legal bases, individuals must be able to withdraw consent as easily as they gave it. Records of consent should be maintained, including what information was presented and when consent was obtained. Special protections apply to children's data, often requiring verifiable parental consent. Transparent data practices build trust and reduce regulatory risk while meeting legal requirements.</li>
+      </ul>
+    </section>
+
+    <section id="risk-mitigation">
+      <h3>7. Risk Mitigation Strategies</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="privacy" data-key="risk-mitigation">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Reduce privacy risks in your organization:</p>
+      <ul>
+        <li>Privacy risk assessment methodologies</li>
+        <li>Data protection controls</li>
+        <li>Incident response planning</li>
+        <li>Third-party vendor management</li>
+        <li>Effective privacy risk management involves identifying potential risks (like unauthorized access or excessive data collection), assessing their likelihood and impact, and implementing appropriate controls. Common controls include encryption, access controls, data masking, and logging. Privacy impact assessments (PIAs) systematically evaluate how projects affect personal data protection. Organizations should have incident response plans for data breaches including notification procedures (to regulators within 72 hours under GDPR when required). Third-party vendors processing personal data must be carefully vetted with data processing agreements that specify privacy obligations. Employee training reduces risks from human error, while technical measures like data loss prevention tools prevent accidental disclosures. Regular audits ensure controls remain effective as systems and threats evolve. A privacy-aware culture where all employees understand their role in protecting data is ultimately the strongest risk mitigation strategy.</li>
+      </ul>
+    </section>
+
+    <button id="privacy-certificate-btn" class="certificate-btn" onclick="goToCertificate('Data Privacy Essentials')">Get Privacy Certificate</button>
+    <div class="course-complete-note" id="privacy-complete-note">✅ Data Privacy Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Security in Data Pipelines Course -->
+  <div class="course" id="pipeline-course">
+    <h2>Security in Data Pipelines</h2>
+    <p class="progress-info" id="pipeline-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="pipeline-progress-message"></p>
+
+    <section id="pipeline-intro">
+      <h3>1. Introduction to Pipeline Security</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pipeline" data-key="pipeline-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand security in data processing pipelines:</p>
+      <ul>
+        <li>Data pipeline components and architecture</li>
+        <li>Common security threats to pipelines</li>
+        <li>Security vs performance tradeoffs</li>
+        <li>Shared responsibility models</li>
+        <li>Data pipelines move and transform data from sources to destinations, with components including ingestion points, processing engines, storage systems, and delivery mechanisms. Each component presents potential security vulnerabilities like unauthorized access, data leaks, or tampering. Common threats include insecure APIs, misconfigured access controls, unencrypted data transfers, and compromised credentials. Pipeline security must balance protection with performance - encryption adds overhead while authentication checks may increase latency. In cloud environments, security follows a shared responsibility model where the provider secures the infrastructure while customers secure their data and access controls. Understanding these fundamentals helps organizations implement appropriate security measures without unnecessarily impeding data flow. Modern pipelines often incorporate security at multiple layers following defense-in-depth principles to protect data throughout its lifecycle.</li>
+      </ul>
+    </section>
+
+    <section id="data-encryption">
+      <h3>2. Data Encryption Methods</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pipeline" data-key="data-encryption">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Protect data through encryption techniques:</p>
+      <ul>
+        <li>Encryption at rest vs in transit</li>
+        <li>Symmetric vs asymmetric encryption</li>
+        <li>Key management best practices</li>
+        <li>Homomorphic encryption concepts</li>
+        <li>Encryption transforms data into unreadable ciphertext that can only be accessed with proper keys. Data at rest (in storage) should use strong encryption like AES-256, while data in transit (moving between systems) typically uses TLS protocols. Symmetric encryption uses one key for both encryption and decryption (fast but requires secure key sharing), while asymmetric uses public/private key pairs (slower but solves key distribution). Effective key management includes rotation policies, secure storage (HSMs), and access controls. Emerging techniques like homomorphic encryption allow computation on encrypted data without decryption, preserving privacy during processing. Format-preserving encryption maintains data format for compatibility with existing systems. Organizations should classify data to determine appropriate encryption levels, with sensitive data requiring stronger protection. Encryption is fundamental to pipeline security but must be implemented correctly to avoid performance issues or false security.</li>
+      </ul>
+    </section>
+
+    <section id="access-controls">
+      <h3>3. IAM and Access Controls</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pipeline" data-key="access-controls">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage who can access pipeline components:</p>
+      <ul>
+        <li>Identity and Access Management (IAM) principles</li>
+        <li>Role-based access control (RBAC)</li>
+        <li>Least privilege implementation</li>
+        <li>Multi-factor authentication</li>
+        <li>IAM ensures only authorized users and systems can access pipeline components with appropriate permissions. RBAC assigns permissions based on job functions rather than individuals, simplifying management. The principle of least privilege grants minimal necessary access - for example, analysts might read data but not modify pipeline configurations. Multi-factor authentication adds protection beyond passwords, requiring additional verification factors. Service accounts for system-to-system access should have narrowly scoped credentials. Just-in-time access provides temporary elevation for specific tasks. Cloud IAM systems allow granular permissions at resource levels with policies defining allowed actions. Regular access reviews identify and remove unnecessary permissions. Pipeline tools should integrate with enterprise identity providers for centralized control. Effective IAM prevents both external breaches and insider threats while enabling legitimate access needed for business operations.</li>
+      </ul>
+    </section>
+
+    <section id="secure-transfer">
+      <h3>4. Secure Data Transfer</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pipeline" data-key="secure-transfer">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Ensure safe data movement between systems:</p>
+      <ul>
+        <li>Secure protocols (SFTP, HTTPS, AS2)</li>
+        <li>Data integrity verification</li>
+        <li>Secure file transfer patterns</li>
+        <li>Network security considerations</li>
+        <li>Secure data transfer prevents interception or tampering during movement between systems. Protocols like SFTP (SSH File Transfer Protocol), HTTPS, and AS2 provide encryption and authentication. For large transfers, secure acceleration techniques may be needed. Data integrity is verified through checksums or digital signatures confirming contents haven't been altered. Secure transfer patterns include using staging areas with strict access controls rather than direct system-to-system connections. Network security measures like VPNs, private links (AWS Direct Connect, Azure ExpressRoute), or dedicated circuits protect data in transit. For sensitive data, air-gapped solutions or physical media transfer may be appropriate. Transfer monitoring detects anomalies like unexpected data volumes or destinations. Organizations should maintain inventories of data flows to identify all transfer points requiring protection. Secure transfer complements other pipeline security measures to protect data throughout its journey.</li>
+      </ul>
+    </section>
+
+    <section id="auditing-monitoring">
+      <h3>5. Auditing and Monitoring</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pipeline" data-key="auditing-monitoring">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Track pipeline activities and changes:</p>
+      <ul>
+        <li>Logging strategies for pipelines</li>
+        <li>Security Information and Event Management (SIEM)</li>
+        <li>Anomaly detection techniques</li>
+        <li>Compliance reporting requirements</li>
+        <li>Comprehensive logging captures who did what, when, and where across pipeline components. Logs should include authentication events, data accesses, configuration changes, and processing errors. SIEM systems aggregate and analyze logs from multiple sources to identify suspicious patterns. Anomaly detection uses baselines of normal activity to flag deviations like unusual data volumes or access times. Audit trails support forensic investigations after incidents and demonstrate compliance with regulations requiring data protection. Retention policies must balance storage costs with investigative and compliance needs. Real-time monitoring provides immediate alerts for critical events while periodic reviews identify gradual trends. Automated tools can correlate events across distributed pipeline components that might indicate coordinated attacks. Effective auditing and monitoring provide visibility into pipeline operations and early warning of potential security issues.</li>
+      </ul>
+    </section>
+
+    <section id="threat-detection">
+      <h3>6. Threat Detection in Pipelines</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pipeline" data-key="threat-detection">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Identify and respond to security threats:</p>
+      <ul>
+        <li>Common attack vectors against data pipelines</li>
+        <li>Behavioral analytics for detection</li>
+        <li>Incident response planning</li>
+        <li>Threat intelligence integration</li>
+        <li>Data pipelines face threats including credential theft, API abuses, injection attacks, and compromised components. Behavioral analytics establish normal patterns for users, systems, and data flows to detect anomalies like unusual access times or data volumes. Incident response plans outline steps for containment, eradication, and recovery from security events. Threat intelligence feeds provide information on emerging attack methods targeting similar organizations. Data loss prevention (DLP) tools identify and block unauthorized transfers of sensitive information. Deception technologies like honeypots can detect reconnaissance activities. Regular penetration testing identifies vulnerabilities before attackers exploit them. Pipeline security should evolve as threats do, with mechanisms to quickly deploy patches or mitigations when new risks emerge. Combining multiple detection methods provides defense in depth against increasingly sophisticated threats targeting valuable data in motion.</li>
+      </ul>
+    </section>
+
+    <section id="compliance-practices">
+      <h3>7. Compliance Best Practices</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pipeline" data-key="compliance-practices">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Align pipeline security with regulations:</p>
+      <ul>
+        <li>Industry-specific compliance requirements</li>
+        <li>Data residency and sovereignty considerations</li>
+        <li>Audit preparation and evidence collection</li>
+        <li>Continuous compliance monitoring</li>
+        <li>Data pipelines must comply with relevant regulations like GDPR, HIPAA, or PCI DSS depending on the data they handle. Industry-specific rules may dictate encryption standards, access controls, or monitoring requirements. Data residency laws restrict where information can be stored or processed geographically. Compliance involves documenting security controls, maintaining evidence of their operation, and demonstrating effectiveness to auditors. Automated compliance monitoring tools continuously check configurations against policies, alerting on deviations. Frameworks like NIST CSF or ISO 27001 provide structured approaches to security that satisfy multiple regulations. Regular risk assessments identify gaps in compliance coverage. Data lineage tracking shows how information moves through pipelines, supporting privacy rights fulfillment. Integrating compliance into pipeline design is more efficient than retrofitting later, reducing both risk and audit preparation burdens.</li>
+      </ul>
+    </section>
+
+    <button id="pipeline-certificate-btn" class="certificate-btn" onclick="goToCertificate('Security in Data Pipelines')">Get Pipeline Security Certificate</button>
+    <div class="course-complete-note" id="pipeline-complete-note">✅ Pipeline Security Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- SOC for Analysts Course -->
+  <div class="course" id="soc-course">
+    <h2>SOC for Analysts</h2>
+    <p class="progress-info" id="soc-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="soc-progress-message"></p>
+
+    <section id="soc-overview">
+      <h3>1. Overview of a SOC</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="soc" data-key="soc-overview">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand Security Operations Center fundamentals:</p>
+      <ul>
+        <li>SOC mission and objectives</li>
+        <li>Organizational structure and roles</li>
+        <li>Shift operations and workflows</li>
+        <li>SOC maturity levels</li>
+        <li>A Security Operations Center (SOC) is a centralized function that monitors, detects, investigates, and responds to cybersecurity threats. Its primary mission is to protect organizational assets by maintaining continuous security vigilance. SOCs typically have tiered analyst levels (Tier 1 for initial triage, Tier 2 for deeper investigation, Tier 3 for advanced analysis), along with managers and threat intelligence specialists. They operate 24/7 with shift rotations to ensure constant coverage. SOC workflows include event monitoring, alert triage, incident investigation, and response coordination. Maturity ranges from basic (reactive, manual processes) to advanced (proactive, automated, threat-hunting capabilities). Effective SOCs balance technology, processes, and skilled personnel to provide comprehensive protection against evolving cyber threats. They serve as the organization's nerve center for cybersecurity, coordinating with IT, legal, and business units during incidents.</li>
+      </ul>
+    </section>
+
+    <section id="soc-tools">
+      <h3>2. Tools in a SOC</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="soc" data-key="soc-tools">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn essential SOC technologies:</p>
+      <ul>
+        <li>SIEM (Security Information and Event Management)</li>
+        <li>EDR (Endpoint Detection and Response)</li>
+        <li>Network monitoring tools</li>
+        <li>Threat intelligence platforms</li>
+        <li>SOCs rely on integrated tool sets to effectively monitor and protect environments. SIEM systems like Splunk or IBM QRadar aggregate and correlate logs from across the infrastructure, applying analytics to identify suspicious patterns. EDR tools provide visibility into endpoint activities, enabling detection and response to malicious behaviors. Network monitoring tools analyze traffic for anomalies, while vulnerability scanners identify potential weaknesses. Threat intelligence platforms provide context about emerging threats and attacker tactics. Case management systems document investigations and coordinate responses. SOAR (Security Orchestration, Automation and Response) platforms automate routine tasks and playbooks. Analysts must understand each tool's capabilities and how they work together to provide comprehensive visibility. Effective SOCs continuously evaluate and tune their tooling to reduce alert fatigue while maintaining detection effectiveness against evolving threats.</li>
+      </ul>
+    </section>
+
+    <section id="log-analysis">
+      <h3>3. Log Analysis Techniques</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="soc" data-key="log-analysis">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Extract insights from security logs:</p>
+      <ul>
+        <li>Common log sources and formats</li>
+        <li>Log parsing and normalization</li>
+        <li>Correlation analysis</li>
+        <li>Anomaly detection methods</li>
+        <li>Log analysis transforms raw data into actionable security insights. Key log sources include firewalls, endpoints, authentication systems, and applications, each with different formats requiring parsing and normalization. Analysts use regular expressions and specialized query languages to extract meaningful information from log entries. Correlation analysis links related events across systems - for example, connecting a failed login with subsequent suspicious network activity. Anomaly detection identifies deviations from established baselines, like unusual login times or data transfer volumes. Effective log analysis requires understanding normal patterns to spot outliers, as well as knowledge of attack indicators to recognize malicious patterns. Analysts must distinguish true threats from false positives while working efficiently under time pressure. Advanced techniques use machine learning to detect subtle patterns humans might miss. Comprehensive log collection and retention supports both real-time monitoring and retrospective investigations.</li>
+      </ul>
+    </section>
+
+    <section id="threat-intel">
+      <h3>4. Threat Intelligence</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="soc" data-key="threat-intel">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Leverage threat data for better detection:</p>
+      <ul>
+        <li>Types of threat intelligence (strategic, tactical, operational)</li>
+        <li>Indicator of Compromise (IoC) analysis</li>
+        <li>Threat actor profiling</li>
+        <li>Integrating intelligence into monitoring</li>
+        <li>Threat intelligence provides context about adversaries, their methods, and indicators of their activity. Strategic intelligence informs organizational risk decisions, tactical intelligence helps configure defenses, and operational intelligence provides specific indicators for detection. Indicators of Compromise (IoCs) like malicious IPs, file hashes, or domain names can be incorporated into monitoring systems to detect attacks. Understanding threat actors' tactics, techniques, and procedures (TTPs) helps anticipate their actions. Intelligence sources include commercial feeds, open-source reports, information sharing groups (ISACs), and internal analysis of past incidents. Effective SOCs operationalize intelligence by enriching alerts with context, creating detection rules for observed TTPs, and prioritizing defenses against likely threats. Analysts must critically evaluate source reliability and relevance to avoid acting on inaccurate or outdated information.</li>
+      </ul>
+    </section>
+
+    <section id="alert-prioritization">
+      <h3>5. Alert Prioritization</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="soc" data-key="alert-prioritization">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage alert volume effectively:</p>
+      <ul>
+        <li>Alert fatigue challenges</li>
+        <li>Risk scoring methodologies</li>
+        <li>False positive reduction</li>
+        <li>Context enrichment techniques</li>
+        <li>SOCs face overwhelming alert volumes, making prioritization critical. Alert fatigue occurs when analysts become desensitized due to excessive low-value alerts. Risk scoring evaluates alerts based on factors like asset criticality, vulnerability severity, and threat likelihood. Context enrichment adds information about affected systems, users, and recent activities to better assess impact. Tuning detection rules reduces false positives while maintaining true positive rates. Prioritization frameworks help consistently evaluate alerts based on potential business impact rather than just technical severity. Effective SOCs implement feedback loops where investigation findings improve future prioritization. Automation can handle initial triage of low-risk alerts, freeing analysts for more complex investigations. Clear escalation paths ensure high-priority alerts receive appropriate attention. Balanced metrics track both alert volume and quality to guide continuous improvement of monitoring systems.</li>
+      </ul>
+    </section>
+
+    <section id="incident-response">
+      <h3>6. Incident Response Basics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="soc" data-key="incident-response">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Respond to security incidents effectively:</p>
+      <ul>
+        <li>Incident response lifecycle</li>
+        <li>Containment strategies</li>
+        <li>Evidence collection and preservation</li>
+        <li>Communication protocols</li>
+        <li>Incident response follows a lifecycle of preparation, identification, containment, eradication, recovery, and lessons learned. SOC analysts play key roles in identification through alert investigation and initial assessment. Containment strategies balance stopping the threat with preserving evidence and maintaining business operations - for example, isolating affected systems rather than shutting down critical services. Evidence collection must maintain chain of custody for potential legal proceedings. Communication protocols define who needs notification (management, legal, PR) and what information can be shared. Documentation throughout the process supports post-incident analysis and potential regulatory reporting. SOCs conduct tabletop exercises to practice response procedures and identify gaps. Effective incident response minimizes damage, recovery time, and costs while improving defenses against future attacks.</li>
+      </ul>
+    </section>
+
+    <section id="reporting-documentation">
+      <h3>7. Reporting & Documentation</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="soc" data-key="reporting-documentation">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Communicate findings effectively:</p>
+      <ul>
+        <li>Incident report writing</li>
+        <li>Executive summaries</li>
+        <li>Evidence documentation standards</li>
+        <li>Metrics and KPIs for SOC performance</li>
+        <li>Clear documentation ensures security insights lead to organizational action. Incident reports detail what happened, how it was discovered, impact assessment, response actions, and recommendations. Executive summaries distill technical details into business-relevant information for leadership. Evidence documentation follows standards admissible in legal proceedings, with timestamps, integrity verification, and chain of custody. SOC performance metrics might include mean time to detect (MTTD), mean time to respond (MTTR), alert volume and fidelity, and incident closure rates. Dashboards visualize trends for different audiences, from technical staff to executives. Documentation supports continuous improvement through lessons learned and demonstrates compliance with regulatory requirements. Effective SOC analysts communicate clearly to both technical and non-technical stakeholders, translating security events into business risks and recommended actions.</li>
+      </ul>
+    </section>
+
+    <button id="soc-certificate-btn" class="certificate-btn" onclick="goToCertificate('SOC for Analysts')">Get SOC Analyst Certificate</button>
+    <div class="course-complete-note" id="soc-complete-note">✅ SOC Analyst Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'professional-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('privacy');
+      updateProgress('pipeline');
+      updateProgress('soc');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

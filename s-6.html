@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AWS & Azure Development Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>AWS & Azure Development Courses</h1>
+
+  <!-- AWS Developer Tools Course -->
+  <div class="course" id="aws-dev-tools-course">
+    <h2>AWS Developer Tools</h2>
+    <p class="progress-info" id="aws-dev-tools-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="aws-dev-tools-progress-message"></p>
+
+    <section id="aws-dev-intro">
+      <h3>1. Introduction to AWS Dev Tools</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws-dev-tools" data-key="aws-dev-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Overview of AWS developer tools ecosystem:</p>
+      <ul>
+        <li>AWS Developer Tools suite overview</li>
+        <li>Understanding CI/CD in AWS</li>
+        <li>Setting up AWS developer account</li>
+        <li>Basic AWS CLI configuration</li>
+        <li>The AWS Developer Tools provide a complete set of services for developing, building, deploying, and monitoring applications on AWS. This suite includes services like AWS CodeCommit for source control, CodeBuild for continuous integration, CodePipeline for release automation, and CodeDeploy for deployment management. These tools integrate seamlessly with other AWS services and support popular programming languages and frameworks. The AWS Developer Tools follow the principles of continuous integration and continuous delivery (CI/CD), enabling developers to automate the software release process from code commit to production deployment. Setting up begins with creating an AWS developer account and configuring the AWS Command Line Interface (CLI) for local development. Understanding these tools helps developers implement DevOps practices, reduce manual errors, and accelerate software delivery while maintaining high quality standards.</li>
+      </ul>
+    </section>
+
+    <section id="codecommit-basics">
+      <h3>2. CodeCommit Basics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws-dev-tools" data-key="codecommit-basics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Working with AWS's Git-based source control:</p>
+      <ul>
+        <li>Creating and configuring CodeCommit repositories</li>
+        <li>Git operations with CodeCommit</li>
+        <li>Branching strategies</li>
+        <li>Access control with IAM</li>
+        <li>AWS CodeCommit is a fully-managed source control service that hosts secure Git repositories. It eliminates the need to operate your own source control system or worry about scaling its infrastructure. Developers can create private repositories with a few clicks in the AWS Management Console or through the AWS CLI. CodeCommit supports all Git commands and works with existing Git tools, making it easy to migrate from other Git repositories. The service provides automatic encryption of repositories at rest and in transit, with access controlled through AWS Identity and Access Management (IAM). Common workflows include setting up development branches, merging code through pull requests, and implementing branch protection rules. CodeCommit integrates with other AWS services like CodeBuild and CodePipeline to create complete CI/CD workflows. Its pay-as-you-go pricing model makes it cost-effective for teams of all sizes.</li>
+      </ul>
+    </section>
+
+    <section id="codebuild-codepipeline">
+      <h3>3. CodeBuild and CodePipeline</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws-dev-tools" data-key="codebuild-codepipeline">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implementing CI/CD pipelines in AWS:</p>
+      <ul>
+        <li>Configuring CodeBuild projects</li>
+        <li>Build specifications (buildspec.yml)</li>
+        <li>Creating multi-stage pipelines</li>
+        <li>Pipeline visualization and monitoring</li>
+        <li>AWS CodeBuild is a fully managed build service that compiles source code, runs tests, and produces software packages ready for deployment. It scales automatically and processes multiple builds concurrently. Build instructions are defined in a buildspec.yml file that specifies phases like install, pre-build, build, and post-build. AWS CodePipeline is a continuous delivery service that models, visualizes, and automates the steps required to release software. Pipelines consist of stages (e.g., Source, Build, Test, Deploy) containing actions that interact with AWS services. Together, these services form the backbone of AWS CI/CD solutions. Developers can create complex workflows that include manual approval steps, parallel executions, and integration with third-party tools. The AWS Management Console provides visual representations of pipeline execution, making it easy to identify bottlenecks or failures in the release process.</li>
+      </ul>
+    </section>
+
+    <section id="automating-deployments">
+      <h3>4. Automating Deployments</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws-dev-tools" data-key="automating-deployments">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Streamlining deployment processes:</p>
+      <ul>
+        <li>AWS CodeDeploy fundamentals</li>
+        <li>Deployment strategies (in-place vs blue/green)</li>
+        <li>AppSpec file configuration</li>
+        <li>Rollback mechanisms</li>
+        <li>AWS CodeDeploy automates application deployments to various compute services including Amazon EC2, AWS Fargate, AWS Lambda, and on-premises servers. It helps avoid downtime during deployment and handles the complexity of updating applications. CodeDeploy supports two main deployment strategies: in-place updates (updating instances in place) and blue/green deployments (launching new instances alongside old ones). The AppSpec file defines deployment instructions, including lifecycle event hooks for running scripts at specific points in the deployment process. CodeDeploy provides automatic rollback capabilities when deployment failures occur, minimizing impact on users. Integration with AWS CloudFormation allows for infrastructure-as-code deployments. Advanced features include traffic shifting for weighted deployments and deployment configurations that control how traffic is routed during updates. These capabilities make CodeDeploy essential for implementing reliable, automated deployment workflows in AWS environments.</li>
+      </ul>
+    </section>
+
+    <section id="aws-testing">
+      <h3>5. Testing with AWS Tools</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws-dev-tools" data-key="aws-testing">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implementing testing in AWS pipelines:</p>
+      <ul>
+        <li>Unit and integration testing in CodeBuild</li>
+        <li>Load testing with AWS tools</li>
+        <li>Test reporting and visualization</li>
+        <li>Quality gates in pipelines</li>
+        <li>AWS provides several tools for implementing comprehensive testing strategies within CI/CD pipelines. Developers can run unit tests and integration tests as part of CodeBuild executions, with test results parsed and displayed in the build logs. AWS Device Farm enables mobile app testing across real devices in the cloud. For load testing, AWS offers solutions like Distributed Load Testing which simulates thousands of users interacting with applications. Test reports can be generated and stored in Amazon S3, with metrics visualized in Amazon CloudWatch. Pipeline quality gates can be implemented to prevent deployments when tests fail or when quality thresholds aren't met. AWS CodePipeline integrates with third-party testing tools like Selenium and JMeter. By incorporating automated testing at multiple stages of the pipeline, teams can catch issues early, reduce manual testing effort, and maintain high software quality throughout the development lifecycle.</li>
+      </ul>
+    </section>
+
+    <section id="aws-monitoring">
+      <h3>6. Monitoring and Logs</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws-dev-tools" data-key="aws-monitoring">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Tracking pipeline and application performance:</p>
+      <ul>
+        <li>AWS CloudWatch for monitoring</li>
+        <li>Pipeline execution history</li>
+        <li>Logging strategies for builds</li>
+        <li>Setting up alerts and notifications</li>
+        <li>AWS provides comprehensive monitoring capabilities for developer tools through AWS CloudWatch and built-in dashboards. CloudWatch collects metrics and logs from CodeBuild, CodePipeline, and CodeDeploy, enabling teams to track performance over time. Pipeline execution history shows detailed information about each run, including duration, status, and artifacts produced. Build logs can be streamed to CloudWatch Logs for centralized storage and analysis. Teams can set up CloudWatch Alarms to notify them of failed builds or deployments through Amazon SNS. X-Ray can be integrated to trace requests across distributed applications. For containerized applications, Amazon ECS and AWS Fargate provide additional monitoring capabilities. These monitoring tools help teams identify bottlenecks, troubleshoot issues quickly, and maintain visibility into their CI/CD processes. Proper logging and monitoring implementation is essential for maintaining reliable deployment pipelines and quickly diagnosing issues when they occur.</li>
+      </ul>
+    </section>
+
+    <section id="aws-hands-on">
+      <h3>7. Hands-on Project</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="aws-dev-tools" data-key="aws-hands-on">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement a complete CI/CD pipeline:</p>
+      <ul>
+        <li>End-to-end project setup</li>
+        <li>Multi-environment deployment</li>
+        <li>Troubleshooting common issues</li>
+        <li>Best practices review</li>
+        <li>This hands-on project guides you through implementing a complete CI/CD pipeline for a sample application using AWS Developer Tools. You'll start by creating a CodeCommit repository and pushing application code. Then you'll configure a CodeBuild project with unit tests and build steps. Next, you'll create a CodePipeline that includes development and production stages with manual approval between them. The pipeline will deploy to multiple environments using different deployment strategies. Along the way, you'll learn to troubleshoot common issues like permission errors, failed builds, and deployment rollbacks. The project covers best practices such as infrastructure-as-code, environment segregation, and secure credential management. By completing this project, you'll gain practical experience with the entire AWS developer toolchain and be prepared to implement similar solutions in real-world scenarios. The skills learned will enable you to automate software delivery processes while maintaining reliability and security standards.</li>
+      </ul>
+    </section>
+
+    <button id="aws-dev-tools-certificate-btn" class="certificate-btn" onclick="goToCertificate('AWS Developer Tools')">Get AWS Certificate</button>
+    <div class="course-complete-note" id="aws-dev-tools-complete-note">✅ AWS Developer Tools Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Deploying with Azure DevOps Course -->
+  <div class="course" id="azure-devops-course">
+    <h2>Deploying with Azure DevOps</h2>
+    <p class="progress-info" id="azure-devops-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="azure-devops-progress-message"></p>
+
+    <section id="azure-devops-intro">
+      <h3>1. What is Azure DevOps?</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure-devops" data-key="azure-devops-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Introduction to Azure DevOps services:</p>
+      <ul>
+        <li>Azure DevOps components overview</li>
+        <li>Setting up an organization and projects</li>
+        <li>Azure DevOps vs GitHub</li>
+        <li>Basic navigation and concepts</li>
+        <li>Azure DevOps is a Microsoft cloud service that provides development collaboration tools including CI/CD pipelines, Git repositories, agile planning tools, and artifact management. It consists of several integrated services: Azure Boards for work tracking, Azure Repos for source control, Azure Pipelines for CI/CD, Azure Test Plans for testing, and Azure Artifacts for package management. Organizations can be created to group related projects, with fine-grained access control at all levels. Azure DevOps differs from GitHub in offering more comprehensive application lifecycle management features beyond just source control. The web interface provides customizable dashboards for tracking work items, builds, and deployments. Understanding these core concepts and navigation is essential for effectively using Azure DevOps to streamline development workflows. The platform supports both cloud-based and on-premises (Azure DevOps Server) deployments, making it flexible for various organizational needs.</li>
+      </ul>
+    </section>
+
+    <section id="azure-boards">
+      <h3>2. Azure Boards Overview</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure-devops" data-key="azure-boards">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Work tracking with Azure Boards:</p>
+      <ul>
+        <li>Work item types and workflows</li>
+        <li>Agile planning with backlogs and boards</li>
+        <li>Sprints and capacity planning</li>
+        <li>Customizing boards and processes</li>
+        <li>Azure Boards provides agile planning tools to track work across teams. It supports various work item types including Epics, Features, User Stories, Tasks, and Bugs. Each follows a configurable workflow (e.g., New → Active → Resolved → Closed) that can be customized to match team processes. The product backlog prioritizes user stories, while the sprint backlog organizes work for upcoming iterations. Teams can plan sprints by defining iterations and setting team capacity (available work hours). The task board visualizes work progress with columns representing workflow states. Azure Boards supports Scrum, Kanban, or custom methodologies with configurable columns, swimlanes, and card styles. Dashboards can be created to display key metrics like burn down charts, velocity, and cumulative flow diagrams. These tools help teams maintain visibility into work progress, balance workloads, and adapt to changing priorities throughout the development lifecycle.</li>
+      </ul>
+    </section>
+
+    <section id="azure-pipelines">
+      <h3>3. Pipelines for CI/CD</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure-devops" data-key="azure-pipelines">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Building CI/CD pipelines in Azure:</p>
+      <ul>
+        <li>YAML vs classic pipelines</li>
+        <li>Build and release definitions</li>
+        <li>Pipeline triggers and schedules</li>
+        <li>Multi-stage pipelines</li>
+        <li>Azure Pipelines automates building, testing, and deploying applications across platforms. Pipelines can be defined using YAML files (stored with code) or through the classic visual designer. Build pipelines compile code, run tests, and produce artifacts, while release pipelines deploy artifacts to environments. Triggers can be configured to run pipelines on code commits, pull requests, or schedules. Multi-stage pipelines combine build and release into a single definition with stages for different environments (dev, test, prod). Azure Pipelines supports deployment to various targets including Azure services, Kubernetes, virtual machines, and on-premises servers. Advanced features include approval gates, deployment strategies (canary, blue-green), and integration with third-party tools. The service provides parallel jobs for running builds and tests faster, with caching options to improve performance. These capabilities make Azure Pipelines a powerful solution for implementing robust CI/CD workflows across diverse technology stacks.</li>
+      </ul>
+    </section>
+
+    <section id="azure-repos">
+      <h3>4. Azure Repos and Git</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure-devops" data-key="azure-repos">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Source control with Azure Repos:</p>
+      <ul>
+        <li>Git repositories in Azure DevOps</li>
+        <li>Branching strategies (Git Flow, trunk-based)</li>
+        <li>Pull requests and code reviews</li>
+        <li>Repository policies and permissions</li>
+        <li>Azure Repos provides unlimited private Git repositories for source control. Teams can create multiple repositories within a project or use a single repository with multiple branches. Common branching strategies include Git Flow (with long-lived develop and feature branches) and trunk-based development (with short-lived feature branches). Pull requests facilitate code review with inline comments, required reviewers, and build validation. Repository policies can enforce practices like minimum reviewers, linked work items, and successful builds before merge. Branch policies protect important branches by requiring pull requests and limiting direct pushes. Azure Repos integrates with other Azure DevOps services so work items can be linked to commits and pull requests. The service supports all standard Git operations and works with popular Git clients. Advanced features include file path filters for branch policies, webhooks for integration with external systems, and semantic code search for large codebases.</li>
+      </ul>
+    </section>
+
+    <section id="azure-artifacts">
+      <h3>5. Artifacts and Testing</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure-devops" data-key="azure-artifacts">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Package management and testing:</p>
+      <ul>
+        <li>Azure Artifacts for package management</li>
+        <li>Creating and consuming NuGet, npm, Maven packages</li>
+        <li>Test plans and test cases</li>
+        <li>Automated testing in pipelines</li>
+        <li>Azure Artifacts provides package management for NuGet, npm, Maven, Python, and Universal packages. Teams can create private feeds to share packages across projects or publish to public registries. Package versioning follows semantic versioning principles, with upstream sources enabling caching of public packages. Azure Test Plans offers comprehensive testing tools including manual test case management, exploratory testing sessions, and user acceptance testing. Test cases can be linked to requirements for traceability. Automated tests can be integrated into pipelines using tasks for popular testing frameworks (xUnit, NUnit, Jest, etc.). Test results are published to pipelines and can be analyzed for trends. Advanced features include flaky test detection, test impact analysis (identifying which tests to run based on code changes), and integration with third-party testing tools. These capabilities help teams maintain high code quality while efficiently managing dependencies throughout the development lifecycle.</li>
+      </ul>
+    </section>
+
+    <section id="azure-deployment">
+      <h3>6. Deployment Strategies</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure-devops" data-key="azure-deployment">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Advanced deployment techniques:</p>
+      <ul>
+        <li>Blue-green and canary deployments</li>
+        <li>Feature flags and dark launches</li>
+        <li>Infrastructure as code with ARM/Bicep</li>
+        <li>Database deployment strategies</li>
+        <li>Azure DevOps supports various deployment strategies to minimize risk and downtime. Blue-green deployments maintain two identical environments, switching traffic between them. Canary deployments gradually roll out changes to a subset of users. Feature flags enable code to be deployed but not activated, allowing for dark launches. Infrastructure as code can be implemented using Azure Resource Manager (ARM) templates or Bicep for consistent environment provisioning. Database deployments can use approaches like state-based (comparing current state to desired state) or migration-based (applying incremental scripts). Deployment groups organize target servers for coordinated releases. Azure Pipelines integrates with these strategies through deployment jobs, gates, and approvals. Monitoring can be configured to automatically roll back deployments if health checks fail. These advanced techniques enable teams to deploy with confidence, even for mission-critical applications, by reducing risk and enabling rapid rollback when issues are detected.</li>
+      </ul>
+    </section>
+
+    <section id="azure-monitoring">
+      <h3>7. Monitoring Releases</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="azure-devops" data-key="azure-monitoring">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Tracking release health and performance:</p>
+      <ul>
+        <li>Release dashboards and analytics</li>
+        <li>Integration with Azure Monitor</li>
+        <li>Logging and diagnostics</li>
+        <li>Incident management</li>
+        <li>Azure DevOps provides comprehensive tools for monitoring releases and application health. Release dashboards show deployment status across environments with drill-down capabilities to investigate failures. Analytics views track metrics like lead time, deployment frequency, and mean time to recovery (MTTR). Integration with Azure Monitor enables collection and analysis of application metrics and logs. Application Insights provides detailed performance monitoring with features like live metrics, smart detection of anomalies, and user behavior analytics. Diagnostic settings can be configured to collect and route logs to various destinations for compliance and troubleshooting. Incidents can be tracked in Azure Boards with integration to notification systems. Teams can set up alerts for failed deployments or performance degradation. These monitoring capabilities help teams quickly identify and resolve issues, understand usage patterns, and make data-driven decisions to improve both application quality and deployment processes.</li>
+      </ul>
+    </section>
+
+    <button id="azure-devops-certificate-btn" class="certificate-btn" onclick="goToCertificate('Deploying with Azure DevOps')">Get Azure DevOps Certificate</button>
+    <div class="course-complete-note" id="azure-devops-complete-note">✅ Azure DevOps Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Serverless with Lambda Course -->
+  <div class="course" id="lambda-course">
+    <h2>Serverless with Lambda</h2>
+    <p class="progress-info" id="lambda-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="lambda-progress-message"></p>
+
+    <section id="serverless-overview">
+      <h3>1. Serverless Overview</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="lambda" data-key="serverless-overview">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Introduction to serverless computing:</p>
+      <ul>
+        <li>What is serverless computing?</li>
+        <li>Benefits and use cases</li>
+        <li>Serverless vs traditional architectures</li>
+        <li>AWS serverless ecosystem</li>
+        <li>Serverless computing allows developers to build and run applications without managing servers. The cloud provider automatically provisions, scales, and manages the infrastructure required to run the code. Key benefits include reduced operational complexity, automatic scaling, and pay-per-use pricing where you only pay for the compute time consumed. Serverless is ideal for event-driven architectures, APIs, data processing pipelines, and applications with variable workloads. Compared to traditional architectures, serverless eliminates the need for capacity planning and reduces time spent on infrastructure management. AWS offers a comprehensive serverless ecosystem including AWS Lambda for compute, API Gateway for HTTP APIs, DynamoDB for databases, EventBridge for event bus, and Step Functions for orchestrating workflows. Understanding these core concepts helps architects determine when serverless is appropriate and how to leverage its advantages while mitigating limitations like cold starts and vendor lock-in concerns.</li>
+      </ul>
+    </section>
+
+    <section id="lambda-intro">
+      <h3>2. Introduction to AWS Lambda</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="lambda" data-key="lambda-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Fundamentals of AWS Lambda:</p>
+      <ul>
+        <li>How Lambda works</li>
+        <li>Lambda execution model</li>
+        <li>Supported languages and runtimes</li>
+        <li>Lambda pricing model</li>
+        <li>AWS Lambda is a compute service that runs code in response to events and automatically manages the underlying compute resources. When a Lambda function is triggered, AWS launches an execution context (a temporary runtime environment) to process the event. Functions can be written in Node.js, Python, Ruby, Java, Go, .NET, or custom runtimes. Each function runs with a configurable amount of memory (which also affects CPU allocation) and a maximum execution time. Lambda follows a pay-per-use pricing model where you're charged based on the number of requests and the duration of execution (rounded up to the nearest millisecond). Key features include automatic scaling, with Lambda processing each trigger in a separate instance, and integration with over 200 AWS services. Understanding these fundamentals is essential for designing efficient Lambda functions and architecting solutions that leverage Lambda's strengths while working around its limitations like 15-minute maximum execution time.</li>
+      </ul>
+    </section>
+
+    <section id="first-lambda">
+      <h3>3. Creating First Lambda Function</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="lambda" data-key="first-lambda">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Hands-on Lambda function creation:</p>
+      <ul>
+        <li>Lambda console walkthrough</li>
+        <li>Function handlers and parameters</li>
+        <li>Basic testing in console</li>
+        <li>Lambda execution roles</li>
+        <li>Creating your first Lambda function begins with selecting a runtime and writing code that implements a handler method—the entry point for execution. The handler receives event data and context objects containing information about the invocation. Functions can be created and edited directly in the AWS Management Console, uploaded as ZIP files, or deployed through infrastructure-as-code tools. The console provides a code editor with syntax highlighting and basic testing capabilities. Each Lambda function requires an IAM execution role that grants permissions to access other AWS services. Basic configuration includes setting memory allocation, timeout values, and environment variables. After creation, you can test the function with sample event data and view execution logs in CloudWatch. This hands-on experience helps developers understand Lambda's development workflow and prepares them for more advanced deployment methods like using the AWS CLI, SAM (Serverless Application Model), or CI/CD pipelines.</li>
+      </ul>
+    </section>
+
+    <section id="api-gateway">
+      <h3>4. Triggering with API Gateway</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="lambda" data-key="api-gateway">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Building serverless APIs:</p>
+      <ul>
+        <li>API Gateway basics</li>
+        <li>Creating REST APIs</li>
+        <li>Lambda proxy integration</li>
+        <li>Stages and deployments</li>
+        <li>Amazon API Gateway is a fully managed service for creating, publishing, and securing APIs at any scale. It integrates seamlessly with Lambda to create serverless API backends. Developers can create REST APIs with resources and methods that map to Lambda functions. The Lambda proxy integration passes entire requests to Lambda and expects properly formatted responses, simplifying configuration. API Gateway supports features like custom domains, usage plans with API keys, caching, and request/response transformations. Stages (e.g., dev, prod) allow for managing multiple environments, with deployments promoting API configurations between stages. API Gateway can validate requests before invoking Lambda, reducing unnecessary executions. Together with Lambda, it forms the foundation for building scalable, cost-effective web APIs without managing servers. Advanced features include WebSocket APIs for real-time applications and integration with other AWS services like Cognito for authentication.</li>
+      </ul>
+    </section>
+
+    <section id="lambda-monitoring">
+      <h3>5. Monitoring with CloudWatch</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="lambda" data-key="lambda-monitoring">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Tracking Lambda performance:</p>
+      <ul>
+        <li>CloudWatch metrics for Lambda</li>
+        <li>Analyzing Lambda logs</li>
+        <li>Setting up alarms</li>
+        <li>X-Ray tracing for Lambda</li>
+        <li>AWS CloudWatch provides comprehensive monitoring for Lambda functions, collecting metrics like invocation count, duration, errors, and throttles. These metrics can be visualized in dashboards to track performance over time. Lambda automatically logs all function invocations to CloudWatch Logs, where you can view detailed execution information and troubleshoot errors. CloudWatch Alarms can notify you when metrics exceed thresholds, such as error rates increasing. AWS X-Ray integrates with Lambda to provide distributed tracing across microservices, helping identify performance bottlenecks. The Lambda console displays key metrics on the function overview page, while CloudWatch Insights enables querying logs across multiple functions. Proper monitoring setup helps identify issues like memory leaks, excessive cold starts, or downstream service failures. Advanced techniques include custom metrics embedded in function code and log filtering to extract business-relevant information. These monitoring capabilities are essential for maintaining reliable production serverless applications.</li>
+      </ul>
+    </section>
+
+    <section id="error-handling">
+      <h3>6. Error Handling & Retries</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="lambda" data-key="error-handling">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implementing resilient Lambda functions:</p>
+      <ul>
+        <li>Lambda retry behavior</li>
+        <li>Dead letter queues (SQS/SNS)</li>
+        <li>Custom error handling</li>
+        <li>Circuit breaker pattern</li>
+        <li>Lambda provides built-in retries for asynchronous invocations (up to 2 retries by default), while synchronous invocations rely on the caller to retry. Failed executions can be routed to dead letter queues (DLQs) configured with Amazon SQS or SNS to prevent data loss. Developers should implement comprehensive error handling in function code, including logging sufficient context for troubleshooting. The circuit breaker pattern can be implemented to stop calling failing downstream services temporarily. For mission-critical workloads, consider using Step Functions for more sophisticated error handling and retry logic with exponential backoff. Idempotency is important when working with retries to prevent duplicate processing. Lambda destinations can route both successful and failed invocations to other services for further processing. Understanding these error handling mechanisms helps build resilient serverless applications that gracefully handle failures and provide visibility into issues that require intervention.</li>
+      </ul>
+    </section>
+
+    <section id="lambda-use-cases">
+      <h3>7. Real-world Use Cases</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="lambda" data-key="lambda-use-cases">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Practical applications of serverless:</p>
+      <ul>
+        <li>File processing pipelines</li>
+        <li>Web applications and APIs</li>
+        <li>Event-driven architectures</li>
+        <li>Serverless best practices</li>
+        <li>AWS Lambda excels in various real-world scenarios. File processing pipelines can use Lambda with S3 triggers to process uploads (image resizing, document conversion). Web applications leverage Lambda with API Gateway for backend logic, often combined with DynamoDB for data storage. Event-driven architectures use Lambda to respond to events from services like SNS, EventBridge, or Kinesis (real-time data processing). Other common use cases include cron-like scheduled tasks with CloudWatch Events, chatbots processing messages, and IoT data processing. Serverless best practices include keeping functions small and focused, optimizing package size to reduce cold starts, using environment variables for configuration, and implementing proper security through IAM roles. More advanced patterns include Lambda orchestration with Step Functions, fan-out/fan-in processing with SNS/SQS, and using provisioned concurrency for predictable performance. Understanding these use cases helps architects identify opportunities to apply serverless computing effectively in their organizations.</li>
+      </ul>
+    </section>
+
+    <button id="lambda-certificate-btn" class="certificate-btn" onclick="goToCertificate('Serverless with Lambda')">Get Lambda Certificate</button>
+    <div class="course-complete-note" id="lambda-complete-note">✅ Serverless Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'aws-azure-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('aws-dev-tools');
+      updateProgress('azure-devops');
+      updateProgress('lambda');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

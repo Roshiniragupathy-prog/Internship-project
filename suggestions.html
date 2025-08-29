@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recommendations - DreamsPlus</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      background-color: #f4f4f4;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      color: #1976d2;
+    }
+
+    ul#courseList {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    #courseList li {
+      margin-bottom: 20px;
+      background-color: #f1f3f4;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    .course-title {
+      font-weight: bold;
+      font-size: 1.1em;
+      margin-bottom: 10px;
+    }
+
+    .enroll-button {
+      padding: 10px 20px;
+      background-color: #1976d2;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .enroll-button:hover {
+      background-color: #0d47a1;
+    }
+
+    .back-button {
+      margin-top: 30px;
+      display: inline-block;
+      text-decoration: none;
+      color: #1976d2;
+      font-weight: bold;
+    }
+
+    .skip-button {
+      margin-top: 10px;
+      display: inline-block;
+      background: #ccc;
+      color: #333;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Hi <span id="userName"></span>! Here are your course recommendations</h1>
+    <p><strong>Role:</strong> <span id="userRole"></span></p>
+    <p><strong>Interest:</strong> <span id="userInterest"></span></p>
+
+    <h2>Pending Courses:</h2>
+    <ul id="courseList"></ul>
+
+    <button class="skip-button" onclick="goToQuiz()">Skip & Go Next</button>
+
+    <br/>
+    <a href="index.html" class="back-button">← Back to Home</a>
+  </div>
+
+  <script>
+    const name = localStorage.getItem("userName");
+    const role = localStorage.getItem("userRole");
+    const interest = localStorage.getItem("userInterest");
+
+    document.getElementById("userName").textContent = name || "User";
+    document.getElementById("userRole").textContent = role || "N/A";
+    document.getElementById("userInterest").textContent = interest || "N/A";
+
+    const courseData = {
+      "Student|Cloud Computing": [
+        { title: "AWS Cloud Practitioner" },
+        { title: "Google Cloud Fundamentals" },
+        { title: "Azure for Beginners" }
+      ],
+      "Student|Project Management": [
+        { title: "Introduction to Agile" },
+        { title: "Project Planning for Students" },
+        { title: "Scrum Basics" }
+      ],
+      "Student|DevOps": [
+        { title: "Git & GitHub Essentials" },
+        { title: "Intro to CI/CD" },
+        { title: "Linux for DevOps" }
+      ],
+      "Student|Data Science": [
+        { title: "Python for Data Science" },
+        { title: "Data Analysis with Pandas" },
+        { title: "Introduction to Machine Learning" }
+      ],
+      "Student|Cybersecurity": [
+        { title: "Cyber Hygiene 101" },
+        { title: "Intro to Ethical Hacking" },
+        { title: "Secure Internet Practices" }
+      ],
+      "Software Developer|Cloud Computing": [
+        { title: "AWS Developer Tools" },
+        { title: "Deploying with Azure DevOps" },
+        { title: "Serverless with Lambda" }
+      ],
+      "Software Developer|Project Management": [
+        { title: "Agile for Developers" },
+        { title: "JIRA for Dev Teams" },
+        { title: "Scrum Master Essentials" }
+      ],
+      "Software Developer|DevOps": [
+        { title: "CI/CD with Jenkins" },
+        { title: "Kubernetes Hands-on" },
+        { title: "Monitoring with Prometheus" }
+      ],
+      "Software Developer|Data Science": [
+        { title: "ML with Scikit-Learn" },
+        { title: "Data Engineering with Spark" },
+        { title: "Data Wrangling in Python" }
+      ],
+      "Software Developer|Cybersecurity": [
+        { title: "OWASP Top 10" },
+        { title: "Secure Coding in JavaScript" },
+        { title: "DevSecOps Fundamentals" }
+      ],
+      "Project Manager|Cloud Computing": [
+        { title: "Cloud Adoption Strategies" },
+        { title: "Cost Management in Cloud" },
+        { title: "Managing Cloud Teams" }
+      ],
+      "Project Manager|Project Management": [
+        { title: "PMP Certification Prep" },
+        { title: "Agile Leadership" },
+        { title: "Risk Management in Projects" }
+      ],
+      "Project Manager|DevOps": [
+        { title: "DevOps Culture & Strategy" },
+        { title: "Managing CI/CD Workflows" },
+        { title: "DevOps Metrics for PMs" }
+      ],
+      "Project Manager|Data Science": [
+        { title: "Data-Driven Decision Making" },
+        { title: "AI for PMs" },
+        { title: "Business Analytics Overview" }
+      ],
+      "Project Manager|Cybersecurity": [
+        { title: "Security Governance" },
+        { title: "Cyber Risk Management" },
+        { title: "Compliance for Leaders" }
+      ],
+      "Data Analyst|Cloud Computing": [
+        { title: "BigQuery for Analysts" },
+        { title: "Cloud Data Warehousing" },
+        { title: "AWS Athena Basics" }
+      ],
+      "Data Analyst|Project Management": [
+        { title: "JIRA for Data Teams" },
+        { title: "Trello for Workflow Tracking" },
+        { title: "Project Reporting Techniques" }
+      ],
+      "Data Analyst|DevOps": [
+        { title: "DataOps Fundamentals" },
+        { title: "Automated ETL Pipelines" },
+        { title: "CI/CD for Data Teams" }
+      ],
+      "Data Analyst|Data Science": [
+        { title: "Power BI Essentials" },
+        { title: "Tableau for Business" },
+        { title: "Advanced Excel Analytics" }
+      ],
+      "Data Analyst|Cybersecurity": [
+        { title: "Data Privacy Essentials" },
+        { title: "Security in Data Pipelines" },
+        { title: "SOC for Analysts" }
+      ],
+      "IT Support|Cloud Computing": [
+        { title: "Azure Admin Basics" },
+        { title: "Managing VMs on AWS" },
+        { title: "Cloud Networking Essentials" }
+      ],
+      "IT Support|Project Management": [
+        { title: "Help Desk Ticketing Tools" },
+        { title: "ServiceNow for IT Support" },
+        { title: "ITIL Foundation" }
+      ],
+      "IT Support|DevOps": [
+        { title: "Infrastructure as Code" },
+        { title: "Monitoring with Grafana" },
+        { title: "Automation with Ansible" }
+      ],
+      "IT Support|Data Science": [
+        { title: "Excel for Support Engineers" },
+        { title: "Intro to SQL Logs" },
+        { title: "Basic Scripting with Python" }
+      ],
+      "IT Support|Cybersecurity": [
+        { title: "Network Security Essentials" },
+        { title: "CompTIA Security+ Prep" },
+        { title: "Incident Response Basics" }
+      ]
+    };
+
+    const key = `${role}|${interest}`;
+    const courses = courseData[key] || [];
+    const list = document.getElementById("courseList");
+
+    const pendingCourses = courses.filter(course => {
+      return localStorage.getItem(`completedCourse_${course.title}`) !== "true";
+    });
+
+    function displayCourses(courseList) {
+      list.innerHTML = "";
+      if (courseList.length === 0) {
+        list.innerHTML = "<li>No pending courses found. 🎉</li>";
+      } else {
+        courseList.forEach(course => {
+          const li = document.createElement("li");
+          li.innerHTML = `
+            <div class="course-title">${course.title}</div>
+            <button class="enroll-button" onclick="enroll('${course.title}')">Enroll Now</button>
+          `;
+          list.appendChild(li);
+        });
+      }
+    }
+
+    function showAllCourses() {
+      displayCourses(courses);
+    }
+
+    displayCourses(pendingCourses);
+
+    function enroll(courseTitle) {
+      localStorage.setItem("selectedCourse", courseTitle);
+      window.location.href = "enroll.html";
+    }
+    function goToQuiz() {
+  window.location.href = "quiz.html";  // or "quiz.html" if that's the correct file
+}
+
+  </script>
+</body>
+</html>

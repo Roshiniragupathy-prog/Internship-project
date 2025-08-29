@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Course Quiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .quiz-container {
+      max-width: 700px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      color: #1976d2;
+    }
+    .question {
+      margin: 20px 0;
+    }
+    .options label {
+      display: block;
+      margin-bottom: 10px;
+    }
+    button {
+      margin-top: 20px;
+      background-color: #1976d2;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    #scoreResult {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: green;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>Quiz: <span id="courseName">Loading...</span></h1>
+
+    <form id="quizForm"></form>
+
+    <button onclick="submitQuiz()">Submit Quiz</button>
+    <div id="scoreResult"></div>
+    <br>
+<button id="nextPageBtn" style="display: none;" onclick="goToNext()">Next ➡</button>
+  </div>
+
+  <script src="quiz-data.js"></script> <!-- Your quiz-data.js file -->
+  <script>
+    const course = localStorage.getItem("selectedCourse") || "General Knowledge";
+    document.getElementById("courseName").textContent = course;
+
+    const questions = quizQuestions; // From quiz-data.js
+    const quizForm = document.getElementById("quizForm");
+
+    // Show all questions at once
+    questions.forEach((q, index) => {
+      const div = document.createElement("div");
+      div.classList.add("question");
+
+      div.innerHTML = `<h3>Q${index + 1}: ${q.question}</h3>`;
+      q.options.forEach(opt => {
+        div.innerHTML += `
+          <div class="options">
+            <label>
+              <input type="radio" name="q${index}" value="${opt}" required />
+              ${opt}
+            </label>
+          </div>`;
+      });
+
+      quizForm.appendChild(div);
+    });
+
+    function submitQuiz() {
+      let score = 0;
+
+      questions.forEach((q, i) => {
+        const selected = document.querySelector(`input[name="q${i}"]:checked`);
+        if (selected && selected.value === q.answer) {
+          score++;
+        }
+      });
+
+      document.getElementById("scoreResult").textContent =
+        `✅ You scored ${score} out of ${questions.length}!`;
+     document.getElementById("nextPageBtn").style.display = "inline-block";
+}
+
+function goToNext() {
+  window.location.href = "Thanks.html"; // your next page
+}
+    
+  </script>
+</body>
+</html>

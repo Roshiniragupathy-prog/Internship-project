@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Security Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Professional Security Courses</h1>
+
+  <!-- Security Governance Course -->
+  <div class="course" id="security-governance-course">
+    <h2>Security Governance</h2>
+    <p class="progress-info" id="security-governance-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="security-governance-progress-message"></p>
+
+    <section id="cybersecurity-leadership">
+      <h3>1. Cybersecurity Leadership Intro</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="security-governance" data-key="cybersecurity-leadership">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Introduction to cybersecurity leadership principles:</p>
+      <ul>
+        <li>Understanding the role of security leadership in organizations</li>
+        <li>Key challenges faced by security leaders</li>
+        <li>Aligning security with business objectives</li>
+        <li>Developing a security leadership mindset</li>
+        <li>Cybersecurity leadership is critical in today's digital landscape where threats evolve rapidly. Effective leaders must balance technical knowledge with business acumen to create security strategies that protect assets without hindering operations. They establish governance frameworks that define how security decisions are made and implemented across the organization. Cybersecurity leaders work closely with executives to ensure security considerations are integrated into all business decisions. They must communicate complex security concepts in business terms, demonstrating how security investments reduce risk and support organizational goals. Leadership in this field requires staying current with emerging threats, regulatory requirements, and technological advancements while fostering a culture of security awareness throughout the organization. The role extends beyond IT departments, requiring collaboration with legal, HR, finance, and operations to create comprehensive protection strategies.</li>
+      </ul>
+    </section>
+
+    <section id="risk-governance-models">
+      <h3>2. Risk Governance Models</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="security-governance" data-key="risk-governance-models">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore different models for governing security risks:</p>
+      <ul>
+        <li>Three Lines of Defense model</li>
+        <li>Enterprise Risk Management (ERM) frameworks</li>
+        <li>Risk appetite and tolerance definitions</li>
+        <li>Integrating security risk into overall enterprise risk</li>
+        <li>Risk governance models provide structured approaches to identifying, assessing, and managing security risks. The Three Lines of Defense model separates risk management responsibilities: operational management owns risks, risk/compliance functions oversee them, and internal audit provides independent assurance. Enterprise Risk Management (ERM) frameworks help organizations align security risks with strategic objectives, considering both threats and opportunities. Effective governance requires clearly defining risk appetite (the amount of risk an organization is willing to accept) and risk tolerance (acceptable variation around objectives). Security leaders must integrate cybersecurity risks into the organization's overall risk profile, ensuring they're evaluated alongside financial, operational, and reputational risks. Modern approaches emphasize continuous monitoring and adaptive governance that can respond to evolving threats while maintaining compliance with regulations and industry standards.</li>
+      </ul>
+    </section>
+
+    <section id="roles-responsibilities">
+      <h3>3. Roles & Responsibilities</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="security-governance" data-key="roles-responsibilities">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Define clear security roles across the organization:</p>
+      <ul>
+        <li>Board-level security responsibilities</li>
+        <li>CISO and security team roles</li>
+        <li>Business unit security champions</li>
+        <li>Employee security awareness obligations</li>
+        <li>Effective security governance requires clearly defined roles and responsibilities at all organizational levels. The board of directors oversees security strategy and ensures adequate resources are allocated. Executive management implements security policies and fosters a security-conscious culture. The CISO leads the security program, advising leadership on risks and strategies. Security teams operationalize protections through technical controls and monitoring. Business units must integrate security into their processes with designated security champions facilitating this. All employees share responsibility for following security policies and reporting incidents. Third-party vendors also have defined security obligations in contracts. Role clarity prevents gaps in coverage while avoiding duplication of efforts. Regular reviews ensure roles evolve with changing threats and business needs. Documented responsibility matrices (like RACI charts) help maintain accountability across complex organizations with distributed security functions.</li>
+      </ul>
+    </section>
+
+    <section id="policy-development">
+      <h3>4. Policy Development & Enforcement</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="security-governance" data-key="policy-development">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create and implement effective security policies:</p>
+      <ul>
+        <li>Policy lifecycle management</li>
+        <li>Aligning policies with business objectives</li>
+        <li>Enforcement strategies and exceptions</li>
+        <li>Measuring policy effectiveness</li>
+        <li>Security policies form the foundation of governance by defining expected behaviors and controls. Effective policy development follows a structured lifecycle: assessment of needs, drafting, review by stakeholders, approval, communication, implementation, and regular review. Policies must balance security requirements with business practicality, avoiding overly restrictive measures that drive workarounds. They should reference relevant standards and regulations while being tailored to organizational specifics. Enforcement requires consistent application across all levels, with clear consequences for violations and documented exception processes. Metrics like compliance rates, audit findings, and incident trends help measure policy effectiveness. Modern approaches emphasize principles-based policies that accommodate technological changes rather than prescribing specific solutions. Regular training and awareness programs ensure employees understand policies, while automated controls help enforce technical requirements consistently across the organization.</li>
+      </ul>
+    </section>
+
+    <section id="frameworks-standards">
+      <h3>5. Frameworks & Standards</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="security-governance" data-key="frameworks-standards">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Leverage established security frameworks:</p>
+      <ul>
+        <li>ISO 27001/27002</li>
+        <li>NIST Cybersecurity Framework</li>
+        <li>CIS Controls</li>
+        <li>Customizing frameworks to organizational needs</li>
+        <li>Security frameworks provide proven structures for implementing governance programs. ISO 27001 offers an international standard for information security management systems with certification options. The NIST Cybersecurity Framework provides a flexible, risk-based approach organized around Identify, Protect, Detect, Respond, and Recover functions. CIS Controls prioritize specific technical measures for threat mitigation. Organizations often combine elements from multiple frameworks to address their unique risks and compliance requirements. Effective implementation requires adapting framework recommendations to the organization's size, industry, and risk profile rather than applying them rigidly. Frameworks help demonstrate due care to regulators, customers, and partners while providing comprehensive coverage of security domains. They also facilitate benchmarking against industry peers and establishing maturity baselines for continuous improvement programs. Regular updates ensure frameworks remain relevant against evolving threats.</li>
+      </ul>
+    </section>
+
+    <section id="compliance-management">
+      <h3>6. Compliance Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="security-governance" data-key="compliance-management">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Navigate regulatory and standards compliance:</p>
+      <ul>
+        <li>Major regulations (GDPR, HIPAA, PCI-DSS)</li>
+        <li>Compliance program components</li>
+        <li>Audit preparation and response</li>
+        <li>Continuous compliance monitoring</li>
+        <li>Compliance management ensures adherence to laws, regulations, and contractual obligations that impact security. Different industries face specific requirements like HIPAA for healthcare or PCI-DSS for payment processing. GDPR imposes data protection rules with global implications. Effective programs include inventorying applicable requirements, mapping controls to them, documenting evidence, and preparing for audits. Automation tools help maintain continuous compliance by monitoring configurations and generating reports. Rather than treating compliance as a checkbox exercise, mature organizations integrate it with risk management to achieve both compliance and security objectives efficiently. Compliance activities should be prioritized based on risk exposure and potential penalties. Regular training ensures staff understand requirements relevant to their roles. Forward-looking programs anticipate upcoming regulatory changes and prepare accordingly, rather than scrambling when new rules take effect.</li>
+      </ul>
+    </section>
+
+    <section id="board-level-strategy">
+      <h3>7. Board-Level Cyber Strategy</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="security-governance" data-key="board-level-strategy">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Engage executive leadership in security governance:</p>
+      <ul>
+        <li>Communicating security to boards</li>
+        <li>Cybersecurity as a business enabler</li>
+        <li>Board reporting metrics</li>
+        <li>Aligning security investments with business priorities</li>
+        <li>Effective board-level engagement transforms cybersecurity from a technical issue to a strategic business consideration. Security leaders must communicate risks and strategies in business terms, focusing on potential impact rather than technical details. Boards need to understand how cyber risks could affect financial performance, reputation, and operational continuity. Effective reporting includes metrics tied to business outcomes (risk reduction, incident trends, program maturity) rather than just operational statistics. Cybersecurity should be positioned as enabling digital transformation and competitive advantage, not just preventing losses. Board members require education on their governance responsibilities and emerging threat landscapes. Strategic discussions should cover investment priorities, incident response preparedness, and third-party risk management. Regular board engagement ensures security remains a leadership priority with adequate resources and organizational support to address evolving threats effectively.</li>
+      </ul>
+    </section>
+
+    <button id="security-governance-certificate-btn" class="certificate-btn" onclick="goToCertificate('Security Governance')">Get Security Governance Certificate</button>
+    <div class="course-complete-note" id="security-governance-complete-note">✅ Security Governance Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Cyber Risk Management Course -->
+  <div class="course" id="cyber-risk-course">
+    <h2>Cyber Risk Management</h2>
+    <p class="progress-info" id="cyber-risk-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="cyber-risk-progress-message"></p>
+
+    <section id="fundamentals-risk">
+      <h3>1. Fundamentals of Risk</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cyber-risk" data-key="fundamentals-risk">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Core concepts of cyber risk management:</p>
+      <ul>
+        <li>Risk = Threat × Vulnerability × Impact</li>
+        <li>Inherent vs residual risk</li>
+        <li>Risk identification techniques</li>
+        <li>Risk quantification approaches</li>
+        <li>Cyber risk management begins with understanding fundamental concepts. Risk is typically calculated as the combination of threats (potential harm sources), vulnerabilities (weaknesses that could be exploited), and impact (consequences if realized). Inherent risk exists before controls are applied, while residual risk remains after controls. Identification techniques include asset inventories, threat modeling, and vulnerability scanning. Qualitative approaches categorize risks by likelihood and impact levels, while quantitative methods assign financial values to potential losses. Effective programs consider both technical risks (system vulnerabilities) and human factors (social engineering susceptibility). Risk management must align with business objectives, protecting critical assets without unnecessarily restricting operations. It's an ongoing process requiring regular reassessment as threats evolve and business needs change. Organizations increasingly adopt enterprise-wide approaches that integrate cyber risk with other risk domains for comprehensive protection.</li>
+      </ul>
+    </section>
+
+    <section id="risk-assessment">
+      <h3>2. Risk Assessment Process</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cyber-risk" data-key="risk-assessment">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Structured approach to assessing cyber risks:</p>
+      <ul>
+        <li>Scoping the assessment</li>
+        <li>Asset valuation methods</li>
+        <li>Threat and vulnerability analysis</li>
+        <li>Risk evaluation and prioritization</li>
+        <li>The risk assessment process provides systematic evaluation of cyber risks. It begins with defining scope—whether assessing specific systems, business processes, or the entire organization. Asset valuation determines what needs protection, considering replacement cost, business criticality, and data sensitivity. Threat analysis identifies potential attackers (hackers, insiders, nation-states) and their capabilities/tactics. Vulnerability analysis examines weaknesses that could be exploited, through scanning, penetration testing, and configuration reviews. Risk evaluation combines these elements to estimate likelihood and impact, then prioritizes risks for treatment. Assessments should involve stakeholders across business units to ensure comprehensive coverage. Documented methodologies ensure consistency and repeatability. Regular assessments (at least annually or after significant changes) maintain current understanding of the risk landscape. Results inform security investments, insurance decisions, and strategic planning.</li>
+      </ul>
+    </section>
+
+    <section id="threat-modeling">
+      <h3>3. Threat Modeling</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cyber-risk" data-key="threat-modeling">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Proactively identify potential threats:</p>
+      <ul>
+        <li>STRIDE methodology</li>
+        <li>Attack trees and kill chains</li>
+        <li>Threat intelligence integration</li>
+        <li>Application threat modeling</li>
+        <li>Threat modeling systematically identifies potential attacks against systems. The STRIDE methodology categorizes threats as Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, or Elevation of Privilege. Attack trees diagram potential attack paths from initial access to ultimate objectives. Kill chains (like Lockheed Martin's Cyber Kill Chain) break attacks into stages from reconnaissance to actions on objectives. Effective modeling combines these techniques with current threat intelligence about attacker tactics, techniques, and procedures (TTPs). Application threat modeling examines software designs for security flaws early in development. Outputs inform security controls placement and monitoring strategies. Regular updates ensure models reflect evolving threats. Threat modeling shifts security left in the development lifecycle, preventing vulnerabilities rather than just detecting them. It's particularly valuable for new systems or major changes to existing environments.</li>
+      </ul>
+    </section>
+
+    <section id="risk-mitigation">
+      <h3>4. Risk Mitigation Planning</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cyber-risk" data-key="risk-mitigation">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Develop strategies to address identified risks:</p>
+      <ul>
+        <li>Risk treatment options (avoid, transfer, mitigate, accept)</li>
+        <li>Security control selection</li>
+        <li>Cost-benefit analysis of controls</li>
+        <li>Implementation roadmaps</li>
+        <li>Risk mitigation develops strategies to address identified risks through four treatment options: avoid (eliminate the risk by not undertaking the activity), transfer (shift risk through insurance or outsourcing), mitigate (implement controls to reduce likelihood/impact), or accept (consciously acknowledge residual risk). Control selection considers effectiveness, cost, and operational impact, prioritizing high-risk areas. Cost-benefit analysis ensures controls provide value proportionate to their expense. Implementation roadmaps sequence activities based on risk criticality and resource availability. Effective plans balance technical controls (firewalls, encryption) with administrative (policies, training) and physical protections. Continuous monitoring verifies control effectiveness over time. Risk owners should be involved in treatment decisions to ensure business needs are met. Documentation maintains organizational memory of risk decisions and their rationale for future reference.</li>
+      </ul>
+    </section>
+
+    <section id="risk-tools">
+      <h3>5. Tools for Risk Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cyber-risk" data-key="risk-tools">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Leverage technology to support risk management:</p>
+      <ul>
+        <li>GRC (Governance, Risk, Compliance) platforms</li>
+        <li>Vulnerability management systems</li>
+        <li>Risk quantification tools</li>
+        <li>Automated risk reporting</li>
+        <li>Various tools support efficient cyber risk management. GRC platforms centralize policy management, risk assessments, control testing, and compliance activities. Vulnerability management systems identify, prioritize, and track remediation of system weaknesses. Risk quantification tools model potential financial impacts using techniques like FAIR (Factor Analysis of Information Risk). Automated reporting dashboards provide real-time visibility into risk postures for different stakeholders. Threat intelligence platforms aggregate data on emerging threats relevant to the organization. Integration between these tools creates comprehensive risk pictures while reducing manual effort. Selection should consider organizational size, complexity, and existing technology stacks. Properly configured tools provide consistent, auditable risk management processes and enable data-driven decision making. However, tools supplement rather than replace human judgment in evaluating complex risk scenarios and business contexts.</li>
+      </ul>
+    </section>
+
+    <section id="compliance-integration">
+      <h3>6. Compliance Integration</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cyber-risk" data-key="compliance-integration">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Align risk management with compliance requirements:</p>
+      <ul>
+        <li>Mapping controls to multiple frameworks</li>
+        <li>Audit preparation strategies</li>
+        <li>Evidence collection and maintenance</li>
+        <li>Continuous compliance monitoring</li>
+        <li>Integrating risk and compliance management avoids duplicative efforts while meeting both objectives. Control mappings demonstrate how specific measures address both risk reduction and compliance requirements simultaneously. Audit preparation benefits from risk assessment documentation showing thorough consideration of threats and vulnerabilities. Automated evidence collection streamlines compliance demonstrations while supporting risk monitoring. Continuous compliance approaches using monitoring tools maintain readiness between formal audits. Effective integration requires understanding both the risk landscape and applicable regulations to identify synergies. Compliance activities should be prioritized based on risk exposure—focusing first on requirements addressing critical risks. This combined approach demonstrates to regulators that compliance isn't just checkbox exercises but part of comprehensive risk management. It also helps justify security investments by showing how they address both risk reduction and compliance obligations.</li>
+      </ul>
+    </section>
+
+    <section id="risk-case-studies">
+      <h3>7. Case Studies</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cyber-risk" data-key="risk-case-studies">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn from real-world risk management examples:</p>
+      <ul>
+        <li>Major breach post-mortems</li>
+        <li>Successful risk mitigation stories</li>
+        <li>Industry-specific risk scenarios</li>
+        <li>Lessons learned analysis</li>
+        <li>Case studies provide practical insights into risk management successes and failures. Breach post-mortems reveal common failure patterns like insufficient access controls, unpatched systems, or poor incident response. Successful examples demonstrate effective risk identification, proportionate controls, and resilient architectures. Industry-specific scenarios (healthcare data breaches, financial system attacks) highlight unique risks and regulatory environments. Analyzing these cases helps organizations identify similar vulnerabilities in their environments and adopt proven mitigation strategies. Lessons often emphasize the importance of basic hygiene (patch management, access controls), employee awareness, and proactive monitoring. Case studies also illustrate the business impacts of cyber incidents beyond immediate costs—reputational damage, lost customers, regulatory penalties. These real-world examples make abstract risk concepts concrete, helping stakeholders understand why risk management matters and how to apply principles in their organizations.</li>
+      </ul>
+    </section>
+
+    <button id="cyber-risk-certificate-btn" class="certificate-btn" onclick="goToCertificate('Cyber Risk Management')">Get Cyber Risk Certificate</button>
+    <div class="course-complete-note" id="cyber-risk-complete-note">✅ Cyber Risk Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Compliance for Leaders Course -->
+  <div class="course" id="compliance-course">
+    <h2>Compliance for Leaders</h2>
+    <p class="progress-info" id="compliance-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="compliance-progress-message"></p>
+
+    <section id="governance-controls">
+      <h3>1. Governance & IT Controls</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="compliance" data-key="governance-controls">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Foundations of IT governance and control:</p>
+      <ul>
+        <li>Governance frameworks overview</li>
+        <li>Control objectives and types</li>
+        <li>Three lines of defense model</li>
+        <li>Board oversight responsibilities</li>
+        <li>IT governance establishes structures and processes to ensure IT supports organizational objectives while managing risks. Frameworks like COBIT provide comprehensive approaches aligning IT with business needs. Control objectives define what systems should achieve (data integrity, availability, confidentiality), while controls are specific measures to meet those objectives. The three lines of defense model separates responsibilities: operational management implements controls, risk/compliance functions oversee them, and internal audit provides independent assurance. Boards oversee IT governance through committees reviewing strategy, major projects, and risk exposure. Effective governance balances control with agility, avoiding excessive bureaucracy while maintaining necessary oversight. It requires clear policies, defined roles, performance measurement, and continuous improvement mechanisms. Leaders must understand how IT controls map to business risks to make informed decisions about control investments and acceptable risk levels.</li>
+      </ul>
+    </section>
+
+    <section id="cobit-framework">
+      <h3>2. Understanding COBIT Framework</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="compliance" data-key="cobit-framework">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>In-depth look at the COBIT framework:</p>
+      <ul>
+        <li>COBIT components and structure</li>
+        <li>Governance vs management objectives</li>
+        <li>Process reference model</li>
+        <li>Performance management</li>
+        <li>COBIT (Control Objectives for Information and Related Technologies) is a comprehensive framework for IT governance and management. Its latest version, COBIT 2019, organizes governance objectives into five domains: Evaluate, Direct, Monitor; Align, Plan, Organize; Build, Acquire, Implement; Deliver, Service, Support; and Monitor, Evaluate, Assess. The framework distinguishes governance (setting strategy and oversight) from management (executing activities). Its process reference model details 40 governance and management objectives with associated practices. Performance management uses capability levels (0-5) to assess process maturity. COBIT's design factors help tailor implementations based on enterprise size, industry, and risk profile. The framework integrates with other standards (ISO 27001, ITIL, NIST) providing end-to-end coverage of IT activities. COBIT helps organizations demonstrate compliance while improving IT performance and value delivery through structured governance approaches.</li>
+      </ul>
+    </section>
+
+    <section id="compliance-strategy">
+      <h3>3. Integrating Compliance with Strategy</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="compliance" data-key="compliance-strategy">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Align compliance with business objectives:</p>
+      <ul>
+        <li>Compliance as business enabler</li>
+        <li>Strategic risk assessment</li>
+        <li>Regulatory change management</li>
+        <li>Stakeholder communication</li>
+        <li>Integrating compliance with business strategy transforms it from a cost center to a value driver. Compliance should enable business objectives by building trust with customers and partners, not just avoid penalties. Strategic risk assessment identifies regulations with greatest business impact to prioritize efforts. Regulatory change management processes track emerging requirements and assess their implications. Effective communication positions compliance as supporting innovation within appropriate boundaries rather than blocking progress. Leaders should involve compliance teams early in strategic planning to identify potential regulatory hurdles or opportunities. Metrics should demonstrate how compliance contributes to strategic goals like market access, reputation, or operational resilience. This integrated approach helps secure executive support and adequate resources for compliance programs while ensuring they don't unnecessarily constrain business initiatives.</li>
+      </ul>
+    </section>
+
+    <section id="policy-management">
+      <h3>4. Policy & Procedure Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="compliance" data-key="policy-management">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Develop and maintain compliance policies:</p>
+      <ul>
+        <li>Policy lifecycle management</li>
+        <li>Document control systems</li>
+        <li>Training and awareness programs</li>
+        <li>Policy exception processes</li>
+        <li>Effective policy management ensures compliance requirements are operationalized across the organization. The policy lifecycle includes development, review, approval, communication, implementation, and periodic review. Document control systems maintain versioning, approval records, and distribution lists. Training programs educate employees on policy requirements relevant to their roles, using formats from e-learning to workshops. Exception processes handle legitimate cases where policies cannot be followed, requiring risk assessment and compensating controls. Policies should be clear, concise, and accessible, avoiding unnecessary technical jargon. Regular reviews ensure they remain current with regulatory changes and business practices. Metrics on policy awareness, compliance rates, and exceptions help measure effectiveness. Modern approaches use workflow automation for policy approvals and attestations, while portals provide centralized access to all policies with search capabilities.</li>
+      </ul>
+    </section>
+
+    <section id="control-metrics">
+      <h3>5. Control Objectives & Metrics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="compliance" data-key="control-metrics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Measure control effectiveness:</p>
+      <ul>
+        <li>Key performance indicators (KPIs)</li>
+        <li>Key risk indicators (KRIs)</li>
+        <li>Control testing methodologies</li>
+        <li>Reporting dashboards</li>
+        <li>Measuring control effectiveness demonstrates compliance program value and identifies improvement areas. KPIs track control performance (patch compliance rates, training completion percentages). KRIs signal increasing risk (failed access attempts, policy violations). Control testing includes automated monitoring, manual checks, and sample-based audits. Dashboards present metrics tailored to different audiences—executives need high-level trends, while operations staff require detailed data. Effective metrics balance leading indicators (predictive of future compliance) and lagging indicators (historical performance). They should align with business objectives, not just measure activity. Benchmarking against industry standards provides context for metric evaluation. Regular reviews ensure metrics remain relevant as business needs and risks evolve. Automated tools increasingly support real-time monitoring and anomaly detection, moving from periodic to continuous compliance assessment.</li>
+      </ul>
+    </section>
+
+    <section id="implementation-scenarios">
+      <h3>6. Implementation Scenarios</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="compliance" data-key="implementation-scenarios">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Practical compliance implementation examples:</p>
+      <ul>
+        <li>Industry-specific implementations</li>
+        <li>Small vs large organization approaches</li>
+        <li>Cloud compliance considerations</li>
+        <li>Third-party compliance management</li>
+        <li>Implementation scenarios demonstrate how compliance frameworks adapt to different contexts. Healthcare organizations focus on HIPAA requirements for patient data protection, while financial services emphasize GLBA and PCI-DSS. Small businesses may use streamlined controls appropriate for their risk profile and resources, while large enterprises require more formalized programs. Cloud computing introduces shared responsibility models where providers and customers each manage certain controls. Third-party risk management extends compliance requirements to vendors through contractual obligations and audits. Mergers and acquisitions require rapid compliance integration of acquired entities. Global operations must navigate conflicting international regulations (GDPR vs local privacy laws). Effective implementations balance standardization (for efficiency) with customization (for specific risks). Scenario planning helps anticipate compliance challenges from business changes like digital transformation initiatives or new market entries.</li>
+      </ul>
+    </section>
+
+    <section id="auditing-review">
+      <h3>7. Auditing and Governance Review</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="compliance" data-key="auditing-review">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Evaluate compliance program effectiveness:</p>
+      <ul>
+        <li>Internal audit methodologies</li>
+        <li>Regulatory examination preparation</li>
+        <li>Remediation tracking</li>
+        <li>Continuous improvement processes</li>
+        <li>Regular audits and reviews validate compliance program effectiveness. Internal audits assess control design and operating effectiveness using risk-based sampling. Regulatory examinations require demonstrating documented policies, control evidence, and issue remediation. Finding management systems track deficiencies through resolution with root cause analysis. Continuous improvement processes incorporate lessons from audits, incidents, and regulatory changes. Mature programs use audits not just for compliance verification but to identify efficiency opportunities and best practices. Audit frequency should reflect risk levels, with high-risk areas reviewed more often. Effective audit reporting clearly communicates findings, risks, and recommended actions to different stakeholders. Governance reviews evaluate whether the compliance program remains aligned with business strategy and risk appetite as both evolve. Together, these activities create feedback loops for ongoing program enhancement.</li>
+      </ul>
+    </section>
+
+    <button id="compliance-certificate-btn" class="certificate-btn" onclick="goToCertificate('Compliance for Leaders')">Get Compliance Certificate</button>
+    <div class="course-complete-note" id="compliance-complete-note">✅ Compliance Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'security-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('security-governance');
+      updateProgress('cyber-risk');
+      updateProgress('compliance');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps Professional Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>DevOps Professional Courses</h1>
+
+  <!-- DevOps Culture & Strategy Course -->
+  <div class="course" id="devops-culture-course">
+    <h2>DevOps Culture & Strategy</h2>
+    <p class="progress-info" id="culture-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="culture-progress-message"></p>
+
+    <section id="devops-principles">
+      <h3>1. DevOps Principles</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="culture" data-key="devops-principles">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the foundational principles of DevOps:</p>
+      <ul>
+        <li>The Three Ways: Flow, Feedback, Continuous Learning</li>
+        <li>Collaboration between development and operations</li>
+        <li>Automation as a core principle</li>
+        <li>Continuous improvement mindset</li>
+        <li>DevOps principles represent a cultural shift that bridges traditional gaps between development and operations teams. The Three Ways framework provides the philosophical foundation: The First Way emphasizes fast flow of work from development to operations (left to right); The Second Way focuses on constant feedback loops (right to left); The Third Way fosters continuous experimentation and learning. These principles encourage shared responsibility, where developers consider operational requirements and operations teams engage early in development. Automation is central to DevOps, eliminating manual toil and enabling consistency. Metrics and monitoring provide visibility across the entire value stream. DevOps isn't just about tools but about creating a culture of collaboration, trust, and continuous improvement where failures are treated as learning opportunities. Organizations embracing these principles achieve faster delivery, higher quality, and more reliable systems.</li>
+      </ul>
+    </section>
+
+    <section id="collaboration-culture">
+      <h3>2. Culture of Collaboration</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="culture" data-key="collaboration-culture">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Develop a collaborative DevOps culture:</p>
+      <ul>
+        <li>Breaking down silos between teams</li>
+        <li>Shared goals and metrics</li>
+        <li>Blame-free postmortems</li>
+        <li>Cross-functional team structures</li>
+        <li>A strong DevOps culture eliminates traditional barriers between development, operations, and other functions. It replaces siloed responsibilities with shared ownership of the entire software lifecycle. Teams align around common objectives like system reliability and customer value rather than individual department metrics. Collaboration tools and practices (like chatops) enable constant communication. Blame-free retrospectives focus on systemic improvements rather than individual fault. Cross-functional teams include members with diverse skills working toward common goals. Leaders model collaborative behaviors and remove organizational obstacles. This culture values transparency, with information and decision-making accessible to all team members. Successful collaboration cultures measure outcomes rather than outputs, recognizing that deployed features only create value when they work reliably in production. Building this culture requires intentional effort but pays dividends in faster innovation and more resilient systems.</li>
+      </ul>
+    </section>
+
+    <section id="feedback-loops">
+      <h3>3. Feedback Loops</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="culture" data-key="feedback-loops">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement effective feedback mechanisms:</p>
+      <ul>
+        <li>Monitoring and observability</li>
+        <li>User feedback integration</li>
+        <li>Automated testing feedback</li>
+        <li>Shortening feedback cycles</li>
+        <li>Effective feedback loops accelerate learning and improvement in DevOps environments. Monitoring provides real-time system health data, while observability offers deeper insights into system behavior. User feedback (through NPS, surveys, or usage analytics) informs product direction. Automated testing provides immediate quality feedback at every stage. The best feedback loops are fast, actionable, and visible to all stakeholders. Techniques like feature flagging allow gradual rollouts with built-in feedback mechanisms. Chatops integrations push alerts and metrics into team communication channels. Post-incident reviews (blameless postmortems) turn failures into learning opportunities. The goal is to create virtuous cycles where feedback informs improvements which then generate new feedback. Shortening these loops through automation and integration reduces mean time to detection (MTTD) and mean time to recovery (MTTR), creating more responsive and reliable systems.</li>
+      </ul>
+    </section>
+
+    <section id="continuous-learning">
+      <h3>4. Continuous Learning</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="culture" data-key="continuous-learning">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Foster a culture of continuous improvement:</p>
+      <ul>
+        <li>Experimentation and innovation time</li>
+        <li>Knowledge sharing practices</li>
+        <li>Learning from failures</li>
+        <li>Skills development programs</li>
+        <li>Continuous learning is the Third Way of DevOps, recognizing that improvement requires constant experimentation. High-performing organizations allocate time for innovation, like Google's "20% time" or dedicated hack days. Knowledge sharing happens through documentation, brown bag sessions, and mentorship programs. Failures are analyzed not for blame but for systemic improvements, often using the "Five Whys" technique. Cross-training and pairing break down knowledge silos. Learning budgets support conference attendance, certifications, and online courses. Communities of practice connect practitioners across the organization. Leaders model learning behaviors by publicly acknowledging their own growth areas. Metrics track learning outcomes like reduced incident recurrence or faster onboarding times. This learning culture creates resilient organizations that adapt to changing technologies and market conditions while attracting and retaining top talent who value professional growth.</li>
+      </ul>
+    </section>
+
+    <section id="org-change">
+      <h3>5. Organizational Change</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="culture" data-key="org-change">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage the DevOps transformation:</p>
+      <ul>
+        <li>Change management strategies</li>
+        <li>Overcoming resistance</li>
+        <li>Leadership alignment</li>
+        <li>Measuring transformation success</li>
+        <li>Successful DevOps adoption requires thoughtful organizational change management. Start with a clear vision tied to business outcomes, not just technical goals. Identify champions at all levels to model new behaviors. Address fears and misconceptions through open communication and education. Align incentives and metrics to support collaboration. Implement changes incrementally, allowing teams to adapt while maintaining delivery. Leadership must actively support the transformation through words and actions—budget allocation, participation in rituals, and patience during transition. Measure progress with leading indicators (deployment frequency, lead time) and lagging indicators (revenue impact, customer satisfaction). Recognize that culture changes more slowly than technology. Address structural barriers like conflicting department goals or approval bottlenecks. Celebrate small wins to build momentum. The most successful transformations balance top-down direction with bottom-up innovation, creating lasting change that survives personnel turnover.</li>
+      </ul>
+    </section>
+
+    <section id="psychological-safety">
+      <h3>6. Psychological Safety</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="culture" data-key="psychological-safety">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create an environment of trust and innovation:</p>
+      <ul>
+        <li>Importance of safe-to-fail environments</li>
+        <li>Encouraging risk-taking</li>
+        <li>Blameless postmortems</li>
+        <li>Inclusive team dynamics</li>
+        <li>Psychological safety—where team members feel safe to take risks and be vulnerable—is critical for high-performing DevOps teams. It enables honest discussions about problems and encourages innovation. Leaders build safety by admitting their own mistakes and responding constructively to others'. Blameless postmortems focus on systemic factors rather than individual errors. Teams establish norms that value diverse perspectives and discourage interrupting or dismissing contributions. Safe environments allow experimentation with clear boundaries—"safe to fail" doesn't mean careless with production. Metrics track safety indicators like willingness to report problems or suggest improvements. In safe cultures, failures lead to learning rather than punishment, enabling teams to take appropriate risks that drive innovation. This safety extends beyond immediate teams to cross-functional relationships, creating organizations where people speak up about concerns early, preventing small issues from becoming major incidents.</li>
+      </ul>
+    </section>
+
+    <section id="devops-case-studies">
+      <h3>7. DevOps Case Studies</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="culture" data-key="devops-case-studies">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn from real-world DevOps implementations:</p>
+      <ul>
+        <li>Enterprise transformation stories</li>
+        <li>Startup DevOps practices</li>
+        <li>Government and regulated industry adoptions</li>
+        <li>Lessons learned from failures</li>
+        <li>Real-world case studies demonstrate DevOps principles in action across industries. Enterprise transformations (like Target's DevOps journey) show how large organizations overcome legacy constraints. Startups illustrate building DevOps culture from scratch. Government adoptions (like USDS projects) prove DevOps works in highly regulated environments. Failure stories reveal common pitfalls: focusing only on tools without culture change, automating broken processes, or neglecting measurement. Successful cases share common themes: executive support, incremental progress, and aligning DevOps with business outcomes. Studying these examples helps organizations anticipate challenges and adapt best practices to their context. The State of DevOps Reports provide quantitative data on what practices correlate with high performance. These real-world lessons help teams build business cases for DevOps adoption and avoid reinventing solutions to common problems.</li>
+      </ul>
+    </section>
+
+    <button id="culture-certificate-btn" class="certificate-btn" onclick="goToCertificate('DevOps Culture & Strategy')">Get Culture Certificate</button>
+    <div class="course-complete-note" id="culture-complete-note">✅ DevOps Culture Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Managing CI/CD Workflows Course -->
+  <div class="course" id="cicd-course">
+    <h2>Managing CI/CD Workflows</h2>
+    <p class="progress-info" id="cicd-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="cicd-progress-message"></p>
+
+    <section id="cicd-basics">
+      <h3>1. CI/CD Basics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cicd" data-key="cicd-basics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand Continuous Integration and Continuous Delivery fundamentals:</p>
+      <ul>
+        <li>CI vs CD vs CD (Continuous Integration, Delivery, Deployment)</li>
+        <li>Benefits of automated pipelines</li>
+        <li>Pipeline stages overview</li>
+        <li>CI/CD maturity levels</li>
+        <li>Continuous Integration (CI) is the practice of frequently merging code changes into a shared repository where automated builds and tests run. Continuous Delivery (CD) extends CI by ensuring code is always in a deployable state. Continuous Deployment goes further by automatically releasing changes that pass tests. CI/CD pipelines automate the software delivery process from code commit to production. Benefits include faster release cycles, higher quality, and reduced deployment stress. A basic pipeline includes stages like build, test, and deploy, with more mature implementations adding security scanning, performance testing, and progressive delivery. CI/CD maturity progresses from manual processes to fully automated deployments with monitoring and rollback capabilities. Implementing CI/CD requires cultural shifts like trunk-based development and test automation, plus technical investments in version control, build servers, and deployment tooling. Done well, CI/CD becomes the foundation for DevOps practices.</li>
+      </ul>
+    </section>
+
+    <section id="jenkins-overview">
+      <h3>2. Jenkins Overview</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cicd" data-key="jenkins-overview">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Introduction to the Jenkins automation server:</p>
+      <ul>
+        <li>Jenkins architecture and components</li>
+        <li>Master/agent setup</li>
+        <li>Plugin ecosystem</li>
+        <li>Alternatives to Jenkins</li>
+        <li>Jenkins is an open-source automation server that orchestrates CI/CD pipelines. Its master node manages pipelines while agents execute jobs, enabling distributed builds. The plugin system extends Jenkins with thousands of integrations (version control, build tools, cloud providers). Jenkinsfiles define pipelines as code using Groovy-based DSL. Key features include: parallel execution, REST API, extensibility, and rich visualization. Cloud-native alternatives like GitLab CI, GitHub Actions, and CircleCI offer simpler setup but less customization. Jenkins excels in complex, heterogeneous environments needing fine-grained control. Best practices include: managing Jenkins as code, securing properly, using shared libraries, and monitoring performance. While Jenkins has a steep learning curve, its flexibility makes it popular for enterprises with diverse technology stacks. Modern Jenkins implementations often run in containers with infrastructure-as-code for easier management.</li>
+      </ul>
+    </section>
+
+    <section id="pipeline-as-code">
+      <h3>3. Pipeline as Code</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cicd" data-key="pipeline-as-code">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Define CI/CD pipelines programmatically:</p>
+      <ul>
+        <li>Jenkinsfile structure</li>
+        <li>Declarative vs scripted pipelines</li>
+        <li>Version controlling pipelines</li>
+        <li>Pipeline templates and shared libraries</li>
+        <li>Pipeline as Code treats CI/CD configurations as versioned, testable software artifacts. Jenkinsfiles define entire pipelines in code, enabling code reviews, history tracking, and reuse. Declarative pipelines provide a simpler syntax with predefined structure, while scripted pipelines offer full Groovy flexibility. Best practices include: storing Jenkinsfiles with application code, using environment variables for configuration, and implementing pipeline linters. Shared libraries centralize common logic across pipelines. Templates standardize patterns while allowing customization. Pipeline steps should be atomic and idempotent. Testing pipeline changes in branches before merging prevents breaking builds. Modern tools like GitHub Actions and Azure Pipelines use YAML for pipeline definitions, while Tekton provides Kubernetes-native pipelines. Pipeline as Code enables consistency, auditability, and faster onboarding across teams.</li>
+      </ul>
+    </section>
+
+    <section id="build-triggers">
+      <h3>4. Build Triggers</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cicd" data-key="build-triggers">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Configure when pipelines execute:</p>
+      <ul>
+        <li>Commit hooks and polling</li>
+        <li>Manual vs automated triggers</li>
+        <li>Scheduled builds</li>
+        <li>Multi-branch pipelines</li>
+        <li>Build triggers determine when CI/CD pipelines run. Common triggers include: code commits (via webhooks or polling), manual initiation, scheduled times, or upstream/downstream dependencies. Webhooks provide immediate feedback but require proper security. Polling is simpler but introduces delays. Multi-branch pipelines automatically create jobs for new branches with appropriate Jenkinsfiles. PR/MR pipelines validate changes before merging. Advanced patterns include: canary builds (testing specific changes), rebuild-all triggers (after dependency updates), and conditional stages (only run certain steps based on changes). Rate limiting prevents resource exhaustion from frequent commits. Build avoidance skips unnecessary runs when possible. Effective trigger strategies balance fast feedback with resource efficiency, ensuring pipelines provide value without becoming bottlenecks. Teams should document their trigger policies to maintain consistency across projects.</li>
+      </ul>
+    </section>
+
+    <section id="deployment-automation">
+      <h3>5. Deployment Automation</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cicd" data-key="deployment-automation">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Automate deployment processes:</p>
+      <ul>
+        <li>Environment provisioning</li>
+        <li>Immutable infrastructure</li>
+        <li>Rolling deployments</li>
+        <li>Feature flag integration</li>
+        <li>Deployment automation ensures consistent, repeatable releases across environments. Infrastructure as Code (IaC) tools like Terraform or CloudFormation provision target environments. Immutable infrastructure replaces rather than updates servers, reducing configuration drift. Deployment strategies include: rolling updates (gradually replace instances), blue-green (maintain duplicate environments), and canary releases (slowly expose changes to users). Feature flags enable releasing code without activating features. Deployment automation should include pre-flight checks, health verifications, and automatic rollback capabilities. Secrets management secures credentials during deployment. Environment parity (keeping staging similar to production) prevents deployment surprises. Progressive delivery combines automated deployment with metrics-based verification, pausing if anomalies are detected. Fully automated deployments require robust monitoring and the ability to quickly detect and revert problematic changes.</li>
+      </ul>
+    </section>
+
+    <section id="rollback-strategies">
+      <h3>6. Rollback Strategies</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cicd" data-key="rollback-strategies">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Plan for safe deployment reversions:</p>
+      <ul>
+        <li>Automated rollback triggers</li>
+        <li>Blue-green deployment switching</li>
+        <li>Database migration rollbacks</li>
+        <li>Feature flag disablement</li>
+        <li>Effective rollback strategies minimize downtime when deployments fail. Automated rollbacks trigger when health checks fail or metrics exceed thresholds. Blue-green deployments enable instant reversion by routing traffic back to the old version. Database rollbacks require special consideration—backward-compatible schema changes or dual-write patterns help. Feature flags provide granular control without full rollbacks. Canary deployments limit blast radius by only exposing new versions to small user segments. Versioned artifacts allow redeploying known-good versions. Rollback plans should be tested regularly—systems that can't roll back reliably shouldn't deploy automatically. Monitoring must detect problems quickly to minimize impact. Post-rollback analysis identifies root causes to prevent recurrence. The best systems combine automated safeguards with human oversight for critical deployments, balancing speed and safety appropriately for each application's requirements.</li>
+      </ul>
+    </section>
+
+    <section id="cicd-troubleshooting">
+      <h3>7. CI/CD Troubleshooting</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="cicd" data-key="cicd-troubleshooting">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Diagnose and fix pipeline issues:</p>
+      <ul>
+        <li>Common pipeline failure points</li>
+        <li>Log analysis techniques</li>
+        <li>Environment inconsistencies</li>
+        <li>Performance optimization</li>
+        <li>Troubleshooting CI/CD pipelines requires understanding common failure patterns: flaky tests, resource constraints, environment differences, or dependency issues. Effective logging includes structured formats, appropriate log levels, and correlation IDs. Pipeline visualization tools identify slow or failing stages. Environment problems often surface as "works on my machine" issues—containerization helps ensure consistency. Performance optimization strategies include: parallelizing independent tasks, caching dependencies, and right-sizing build agents. Security scanning might block deployments—teams need processes to triage vulnerabilities. Integration testing failures require robust test data management. Monitoring pipeline metrics (duration, success rates) helps detect degradation. Documentation should capture troubleshooting playbooks for frequent issues. Postmortems on pipeline failures improve reliability. The goal is creating self-healing pipelines where possible, with clear escalation paths for human intervention when needed.</li>
+      </ul>
+    </section>
+
+    <button id="cicd-certificate-btn" class="certificate-btn" onclick="goToCertificate('Managing CI/CD Workflows')">Get CI/CD Certificate</button>
+    <div class="course-complete-note" id="cicd-complete-note">✅ CI/CD Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- DevOps Metrics for PMs Course -->
+  <div class="course" id="metrics-course">
+    <h2>DevOps Metrics for PMs</h2>
+    <p class="progress-info" id="metrics-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="metrics-progress-message"></p>
+
+    <section id="metrics-matter">
+      <h3>1. Why Metrics Matter</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="metrics" data-key="metrics-matter">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the role of metrics in DevOps:</p>
+      <ul>
+        <li>Aligning metrics with business outcomes</li>
+        <li>Leading vs lagging indicators</li>
+        <li>Metrics as improvement drivers</li>
+        <li>Avoiding metric pitfalls</li>
+        <li>DevOps metrics provide objective data to guide improvement and demonstrate value. Good metrics align with business goals—faster delivery should ultimately improve customer satisfaction or revenue. Leading indicators (like test coverage) predict future performance, while lagging indicators (like incident rates) reflect past results. The DORA metrics (Deployment Frequency, Lead Time, Change Failure Rate, MTTR) are industry standards for DevOps performance. Metrics should drive conversations, not just collect data—teams should regularly review metrics to identify improvement opportunities. Pitfalls to avoid: vanity metrics that look good but don't drive action, or metrics that incentivize wrong behaviors (like punishing incident reporting). Effective metric programs balance quantitative data with qualitative feedback, recognizing that not everything important can be measured. Metrics should be visible to all stakeholders but tied to team-level improvement rather than individual performance evaluation.</li>
+      </ul>
+    </section>
+
+    <section id="deployment-frequency">
+      <h3>2. Deployment Frequency</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="metrics" data-key="deployment-frequency">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Measure how often you deploy to production:</p>
+      <ul>
+        <li>Calculating deployment frequency</li>
+        <li>Batch size reduction benefits</li>
+        <li>Comparing team frequencies</li>
+        <li>Improving deployment frequency</li>
+        <li>Deployment frequency measures how often code reaches production, correlating with organizational performance. High performers deploy multiple times per day, while low performers may deploy quarterly. Calculate it by counting production deployments over a period (weekly/monthly). Smaller batches reduce risk and enable faster feedback. Teams should compare their frequency to industry benchmarks but focus on their own trendlines—consistent improvement matters more than absolute numbers. Improving frequency requires: automated testing, feature flags, trunk-based development, and cultural changes. However, frequency alone isn't enough—it must be paired with stability metrics. Teams should normalize for their context; a mobile app might deploy less frequently than a web service due to app store constraints. Deployment frequency reflects an organization's ability to deliver value quickly and respond to market changes—a key competitive advantage in today's fast-moving markets.</li>
+      </ul>
+    </section>
+
+    <section id="lead-time-changes">
+      <h3>3. Lead Time for Changes</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="metrics" data-key="lead-time-changes">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Track time from commit to production:</p>
+      <ul>
+        <li>Measuring lead time components</li>
+        <li>Identifying bottlenecks</li>
+        <li>Value stream mapping</li>
+        <li>Reducing lead time strategies</li>
+        <li>Lead time measures how long code takes from commit to production, reflecting process efficiency. High performers achieve under one hour; low performers take months. Break it into components: coding time, review time, CI time, approval delays, and deployment time. Value stream mapping visualizes the entire flow to identify bottlenecks. Common constraints include: manual approvals, environment provisioning delays, flaky tests, or merge conflicts. Improvement strategies include: automating approvals, parallelizing tests, improving test reliability, and implementing continuous deployment. Shorter lead times enable faster feedback and reduce the complexity of merging changes. Teams should measure lead time distribution (percentiles) rather than just averages, as outliers reveal systemic issues. Like deployment frequency, lead time improvements require both technical and cultural changes—removing unnecessary process steps while maintaining quality and compliance requirements.</li>
+      </ul>
+    </section>
+
+    <section id="change-failure-rate">
+      <h3>4. Change Failure Rate</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="metrics" data-key="change-failure-rate">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Monitor the percentage of failed deployments:</p>
+      <ul>
+        <li>Defining "failure" for your context</li>
+        <li>Tracking and categorizing failures</li>
+        <li>Improving change reliability</li>
+        <li>Balancing speed and stability</li>
+        <li>Change failure rate measures the percentage of deployments causing production incidents. High performers keep this under 15%. Define what constitutes a failure: outages, degraded performance, rollbacks, or hotfixes. Categorize failures by root cause: code defects, configuration errors, dependency issues, or environmental problems. Improve reliability through: better test coverage, canary releases, feature flags, and improved monitoring. The best teams achieve both high deployment frequency and low failure rates—speed and stability aren't opposites but mutually reinforcing. Failure rate trends matter more than absolute numbers—spikes indicate systemic problems. Teams should analyze failure patterns to identify recurring issues. Postmortems should focus on process improvements rather than individual blame. Tracking failure rate alongside deployment frequency provides a complete picture of delivery performance—fast deployments only create value when they're also stable.</li>
+      </ul>
+    </section>
+
+    <section id="mttr">
+      <h3>5. MTTR (Mean Time to Recovery)</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="metrics" data-key="mttr">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Measure and improve incident recovery times:</p>
+      <ul>
+        <li>Calculating MTTR components</li>
+        <li>Incident response processes</li>
+        <li>Monitoring and alerting improvements</li>
+        <li>Reducing diagnostic time</li>
+        <li>Mean Time to Recovery (MTTR) measures how quickly teams restore service after incidents. High performers recover in under one hour. Break MTTR into components: detection time, diagnosis time, repair time, and verification time. Improve detection through better monitoring and alerting—reducing false positives while catching real issues quickly. Streamline diagnosis with observability tools, runbooks, and collaborative troubleshooting. Accelerate repairs with rollback automation, feature flags, and well-practiced procedures. Verify fixes through automated health checks. MTTR improvements require investment in tools, documentation, and team training. Practice through game days that simulate failures. Track MTTR by incident severity—critical outages should have faster targets than minor issues. Like other metrics, MTTR should trend downward over time, reflecting growing operational maturity. Fast recovery builds customer trust even when failures occur.</li>
+      </ul>
+    </section>
+
+    <section id="availability-reliability">
+      <h3>6. Availability & Reliability</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="metrics" data-key="availability-reliability">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Track system uptime and performance:</p>
+      <ul>
+        <li>SLA vs SLO vs SLI concepts</li>
+        <li>Calculating availability percentages</li>
+        <li>Error budgets and their use</li>
+        <li>User-centric reliability metrics</li>
+        <li>Availability measures system uptime (e.g., "99.9%"), while reliability considers performance during uptime. Service Level Agreements (SLAs) are contracts with customers, Service Level Objectives (SLOs) are internal targets, and Service Level Indicators (SLIs) are the actual metrics. Error budgets quantify acceptable unreliability—when exhausted, teams focus on stability over features. Modern approaches measure user happiness rather than just technical uptime—tracking latency for key transactions or successful request rates. Synthetic monitoring tests critical user journeys. Reliability engineering considers failure inevitable, focusing on graceful degradation rather than perfect prevention. Teams should set SLOs based on user needs rather than technical capabilities, with tighter targets for critical functionality. Publishing reliability metrics builds trust with stakeholders while guiding investment decisions—showing where improvements will most impact user experience.</li>
+      </ul>
+    </section>
+
+    <section id="metrics-improvement">
+      <h3>7. Using Metrics for Improvement</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="metrics" data-key="metrics-improvement">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Apply metrics to drive DevOps evolution:</p>
+      <ul>
+        <li>Metrics-based retrospectives</li>
+        <li>Goal setting with metrics</li>
+        <li>Visualizing team progress</li>
+        <li>Avoiding metric misuse</li>
+        <li>Metrics gain value when used for continuous improvement. Regular retrospectives should review metrics alongside qualitative feedback to identify improvement opportunities. Set SMART goals based on metrics—for example, "reduce lead time from 2 days to 4 hours by Q3." Visual dashboards make metrics visible to all stakeholders, fostering accountability. Trend lines matter more than point-in-time measurements—look for sustained improvement rather than one-time fixes. Avoid misusing metrics as weapons—they should inform conversations, not replace judgment. Combine multiple metrics to get a complete picture—improving deployment frequency shouldn't come at the cost of higher failure rates. Share metrics successes to celebrate progress and build momentum. The most mature organizations use metrics to predict future performance and guide strategic decisions, creating a culture of data-informed continuous improvement at all levels.</li>
+      </ul>
+    </section>
+
+    <button id="metrics-certificate-btn" class="certificate-btn" onclick="goToCertificate('DevOps Metrics for PMs')">Get Metrics Certificate</button>
+    <div class="course-complete-note" id="metrics-complete-note">✅ Metrics Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'devops-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('culture');
+      updateProgress('cicd');
+      updateProgress('metrics');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

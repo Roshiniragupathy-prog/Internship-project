@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Development Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Professional Development Courses</h1>
+
+  <!-- Introduction to Agile Course -->
+  <div class="course" id="agile-course">
+    <h2>Introduction to Agile</h2>
+    <p class="progress-info" id="agile-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="agile-progress-message"></p>
+
+    <section id="agile-what-is">
+      <h3>1. What is Agile?</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile" data-key="agile-what-is">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the fundamentals of Agile methodology:</p>
+      <ul>
+        <li>History and evolution of Agile</li>
+        <li>Agile Manifesto and principles</li>
+        <li>Benefits of Agile over traditional methods</li>
+        <li>Common Agile misconceptions</li>
+        <li>Agile is a project management and product development approach that emphasizes flexibility, collaboration, and customer satisfaction. It originated in 2001 with the Agile Manifesto, which values individuals and interactions over processes and tools, working software over comprehensive documentation, customer collaboration over contract negotiation, and responding to change over following a plan. Unlike traditional waterfall methods, Agile breaks projects into small, manageable units called iterations or sprints, allowing teams to incorporate feedback and adapt to changes quickly. This iterative approach leads to faster delivery of valuable features, improved quality, and better alignment with customer needs. Agile is particularly effective in environments where requirements are likely to change or aren't fully understood at the outset. It fosters a culture of continuous improvement, transparency, and teamwork, making it popular across various industries beyond just software development.</li>
+      </ul>
+    </section>
+
+    <section id="agile-mindset">
+      <h3>2. Agile Mindset</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile" data-key="agile-mindset">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Develop the core attitudes of Agile thinking:</p>
+      <ul>
+        <li>Embracing change and uncertainty</li>
+        <li>Customer-centric approach</li>
+        <li>Continuous improvement (Kaizen)</li>
+        <li>Collaboration and communication</li>
+        <li>The Agile mindset goes beyond just following processes—it's a fundamental shift in how teams approach work and problem-solving. At its core, it values adaptability over rigid planning, viewing change as an opportunity rather than a setback. Teams with an Agile mindset prioritize delivering value to customers through frequent iterations and feedback loops. They focus on outcomes rather than just outputs, measuring success by working solutions rather than completed documentation. This mindset encourages transparency, with teams regularly reflecting on their performance and seeking ways to improve. It breaks down silos between departments, fostering cross-functional collaboration where everyone shares responsibility for success. The Agile mindset also emphasizes sustainable development practices, avoiding burnout by maintaining a consistent pace. By cultivating this way of thinking, organizations can respond more effectively to market changes, reduce risks, and build products that truly meet user needs.</li>
+      </ul>
+    </section>
+
+    <section id="agile-methodologies">
+      <h3>3. Agile Methodologies</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile" data-key="agile-methodologies">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Explore different Agile frameworks:</p>
+      <ul>
+        <li>Scrum</li>
+        <li>Kanban</li>
+        <li>Extreme Programming (XP)</li>
+        <li>Lean Software Development</li>
+        <li>Agile methodologies provide structured approaches to implementing Agile principles in practice. Scrum is the most widely used framework, organizing work into time-boxed iterations called sprints with defined roles (Scrum Master, Product Owner, Development Team) and ceremonies (daily standups, sprint planning, reviews, and retrospectives). Kanban focuses on visualizing work, limiting work in progress, and optimizing flow using a board with columns representing workflow stages. Extreme Programming (XP) emphasizes technical excellence with practices like pair programming, test-driven development, and continuous integration. Lean Software Development applies manufacturing principles to eliminate waste and optimize the whole system. Other approaches include Feature-Driven Development (FDD) and Dynamic Systems Development Method (DSDM). While each methodology has unique characteristics, they all share Agile's core values. Organizations often combine elements from multiple frameworks to create a hybrid approach that best fits their specific context and needs.</li>
+      </ul>
+    </section>
+
+    <section id="scrum-kanban">
+      <h3>4. Scrum and Kanban</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile" data-key="scrum-kanban">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Compare and contrast these popular frameworks:</p>
+      <ul>
+        <li>Scrum roles and ceremonies</li>
+        <li>Kanban board and workflow</li>
+        <li>When to use each approach</li>
+        <li>Combining Scrum and Kanban (Scrumban)</li>
+        <li>Scrum and Kanban are two of the most popular Agile frameworks, each with distinct characteristics. Scrum provides a structured approach with fixed-length iterations (sprints), predefined roles, and specific ceremonies that create rhythm and accountability. It works well when teams can define discrete chunks of work to complete within a sprint. Kanban, in contrast, is more fluid, focusing on continuous flow with visual management of work items through columns on a board. It excels in environments with variable workloads or frequent priority changes. Many teams adopt a hybrid approach called Scrumban, combining Scrum's structure with Kanban's flexibility. For example, they might use Scrum's roles and ceremonies while visualizing work on a Kanban board and limiting work in progress. The choice between Scrum and Kanban depends on factors like team size, work nature, organizational culture, and the need for predictability versus flexibility.</li>
+      </ul>
+    </section>
+
+    <section id="agile-waterfall">
+      <h3>5. Agile vs Waterfall</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile" data-key="agile-waterfall">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the differences between these approaches:</p>
+      <ul>
+        <li>Waterfall methodology overview</li>
+        <li>Comparative advantages and disadvantages</li>
+        <li>When to use each approach</li>
+        <li>Transitioning from Waterfall to Agile</li>
+        <li>The Waterfall methodology is a linear, sequential approach where each phase (requirements, design, implementation, verification, maintenance) must be completed before moving to the next. It works well for projects with stable, well-understood requirements and predictable outcomes. Agile, in contrast, is iterative and incremental, welcoming changing requirements even late in development. Waterfall provides more upfront certainty about costs and timelines but carries higher risk if requirements change. Agile offers more flexibility but can be challenging to predict final costs and delivery dates. Many organizations adopt a hybrid approach, using Waterfall for high-level planning while implementing Agile at the execution level. Transitioning from Waterfall to Agile requires cultural and mindset changes beyond just adopting new processes, including shifts in how success is measured, how teams collaborate, and how leadership supports the work.</li>
+      </ul>
+    </section>
+
+    <section id="agile-teams">
+      <h3>6. Agile in Teams</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile" data-key="agile-teams">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Implement Agile practices in team environments:</p>
+      <ul>
+        <li>Cross-functional team structures</li>
+        <li>Daily standup meetings</li>
+        <li>Sprint planning and retrospectives</li>
+        <li>Agile team metrics</li>
+        <li>Effective Agile teams are typically small (5-9 members), cross-functional, and self-organizing, with all skills needed to deliver working solutions. They embrace collective ownership where everyone contributes to success regardless of specific roles. Daily standup meetings keep everyone aligned by answering: What did I do yesterday? What will I do today? What obstacles are in my way? Sprint planning sets goals for the upcoming iteration, while retrospectives provide opportunities for continuous improvement. Agile teams use metrics like velocity (work completed per sprint), lead time (from request to delivery), and cycle time (time spent actively working on an item) to monitor performance without creating unhealthy competition. Psychological safety is crucial, allowing team members to take risks and admit mistakes. Successful Agile teams maintain sustainable pace, avoiding burnout while delivering consistent value. They focus on outcomes rather than just output, measuring success by customer satisfaction and business impact.</li>
+      </ul>
+    </section>
+
+    <section id="agile-tools">
+      <h3>7. Agile Tools & Metrics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile" data-key="agile-tools">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Utilize tools to support Agile implementation:</p>
+      <ul>
+        <li>Digital Agile boards (Jira, Trello, Azure DevOps)</li>
+        <li>Burndown and burnup charts</li>
+        <li>Cumulative flow diagrams</li>
+        <li>Agile reporting and analytics</li>
+        <li>Modern Agile teams leverage various tools to enhance collaboration and visibility. Digital boards like Jira, Trello, and Azure DevOps help distributed teams track work items visually. Burndown charts show remaining work in a sprint, while burnup charts track completed work against scope. Cumulative flow diagrams reveal bottlenecks in the workflow by showing how items move through different states. Other valuable metrics include sprint goal success rates, defect rates, and team happiness indices. Tools should support rather than dictate Agile practices—the simplest solution that meets the team's needs is often best. Many teams combine digital tools with physical boards for co-located collaboration. Effective Agile tools provide transparency without excessive overhead, enabling data-driven decisions while maintaining the human elements of collaboration and adaptability that make Agile successful.</li>
+      </ul>
+    </section>
+
+    <button id="agile-certificate-btn" class="certificate-btn" onclick="goToCertificate('Introduction to Agile')">Get Agile Certificate</button>
+    <div class="course-complete-note" id="agile-complete-note">✅ Agile Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Project Planning for Students Course -->
+  <div class="course" id="project-course">
+    <h2>Project Planning for Students</h2>
+    <p class="progress-info" id="project-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="project-progress-message"></p>
+
+    <section id="project-basics">
+      <h3>1. Basics of Project Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="project" data-key="project-basics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand fundamental project management concepts:</p>
+      <ul>
+        <li>What is a project? Characteristics and examples</li>
+        <li>Project lifecycle phases</li>
+        <li>Triple constraint: scope, time, cost</li>
+        <li>Stakeholder identification</li>
+        <li>Project management is the application of knowledge, skills, tools, and techniques to project activities to meet requirements. For students, projects might include research papers, group assignments, event planning, or capstone projects. All projects are temporary endeavors with a defined beginning and end, undertaken to create a unique product, service, or result. They progress through initiation, planning, execution, monitoring/controlling, and closing phases. The triple constraint illustrates how changes in scope, time, or cost affect one another—increasing scope typically requires more time or money. Identifying stakeholders—anyone affected by or able to influence the project—is crucial early on. Students should recognize that even simple academic projects benefit from basic project management principles, helping them stay organized, meet deadlines, and achieve better outcomes while developing valuable professional skills.</li>
+      </ul>
+    </section>
+
+    <section id="scope-goals">
+      <h3>2. Defining Scope & Goals</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="project" data-key="scope-goals">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn to clearly define your project's boundaries and objectives:</p>
+      <ul>
+        <li>SMART goal setting</li>
+        <li>Work Breakdown Structure (WBS)</li>
+        <li>Scope statement development</li>
+        <li>Managing scope creep</li>
+        <li>Clear scope definition prevents projects from becoming unmanageable. SMART goals are Specific, Measurable, Achievable, Relevant, and Time-bound—instead of "improve grades," try "raise math grade from B to A by semester end through weekly study sessions." A Work Breakdown Structure (WBS) decomposes projects into smaller, manageable components—for a research paper, this might include research, outlining, drafting sections, revisions, and formatting. The scope statement documents what's included and, importantly, what's excluded. Students often face scope creep—gradual expansion of project boundaries—like adding extra features to a programming assignment. Techniques to manage creep include referring back to original goals, evaluating impact of changes, and maintaining open communication with stakeholders (like professors or group members). Well-defined scope leads to focused effort and higher quality results within available time and resources.</li>
+      </ul>
+    </section>
+
+    <section id="scheduling">
+      <h3>3. Scheduling & Timelines</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="project" data-key="scheduling">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Create effective project schedules:</p>
+      <ul>
+        <li>Gantt charts and timeline visualization</li>
+        <li>Task dependencies and critical path</li>
+        <li>Estimating task durations</li>
+        <li>Milestone identification</li>
+        <li>Effective scheduling transforms project plans into actionable timelines. Gantt charts visually display tasks against time, showing durations, overlaps, and assignments—tools like Trello, Asana, or even spreadsheet templates can help students create them. Understanding dependencies (which tasks must precede others) prevents bottlenecks—you can't write a paper before researching. The critical path is the sequence of dependent tasks that determines the project's minimum duration. Students often underestimate task durations; techniques like adding buffers or breaking tasks into smaller components improve accuracy. Milestones mark significant progress points (e.g., "research completed" or "first draft submitted") helping track progress. For academic projects, working backward from due dates ensures timely completion. Regular schedule reviews allow adjustments for unexpected delays—a valuable skill for both academic and professional life.</li>
+      </ul>
+    </section>
+
+    <section id="budgeting">
+      <h3>4. Budgeting Projects</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="project" data-key="budgeting">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage project resources and costs:</p>
+      <ul>
+        <li>Identifying resource requirements</li>
+        <li>Creating project budgets</li>
+        <li>Tracking expenses</li>
+        <li>Cost control techniques</li>
+        <li>While student projects may not involve money, budgeting principles apply to managing limited resources like time, printing credits, or group members' availability. Start by identifying required resources—books, software, materials, or equipment. Create a simple budget estimating quantities and costs, including contingencies for unexpected needs. Tracking actual usage against plans builds accountability—did that group pizza come from the project budget or personal funds? Cost control involves prioritizing essential expenses, seeking free alternatives (library resources vs. purchased books), and making trade-offs. Time budgeting is equally important—allocating specific hours per week to project tasks prevents last-minute crunches. These skills directly transfer to personal finance management and professional project budgeting, making students more resource-conscious and effective in all endeavors.</li>
+      </ul>
+    </section>
+
+    <section id="risk-quality">
+      <h3>5. Risk & Quality Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="project" data-key="risk-quality">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Identify risks and ensure quality outcomes:</p>
+      <ul>
+        <li>Risk identification and assessment</li>
+        <li>Developing risk responses</li>
+        <li>Quality standards and metrics</li>
+        <li>Quality assurance techniques</li>
+        <li>Proactive risk management prevents small issues from derailing projects. Common student project risks include group member dropouts, technology failures, unclear instructions, or competing deadlines. Risk assessment evaluates likelihood and impact—a high-probability, high-impact risk (like computer crashing before submission) warrants strong mitigation (regular backups). Responses include avoiding, transferring, mitigating, or accepting risks. Quality management ensures deliverables meet requirements—for academic projects, this means understanding grading rubrics and professor expectations. Quality assurance techniques include peer reviews, checklists, and testing prototypes. Building in time for revisions and proofreading improves outcomes. These practices develop critical thinking and attention to detail that benefit students in future academic and professional work where quality directly impacts success and reputation.</li>
+      </ul>
+    </section>
+
+    <section id="team-communication">
+      <h3>6. Team Communication</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="project" data-key="team-communication">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Effective collaboration in group projects:</p>
+      <ul>
+        <li>Team roles and responsibilities</li>
+        <li>Communication plans and tools</li>
+        <li>Conflict resolution strategies</li>
+        <li>Virtual collaboration techniques</li>
+        <li>Successful group projects require clear communication structures. Define roles (coordinator, researcher, writer, editor) matching members' strengths while ensuring shared responsibility. Establish communication norms—response times, preferred channels (email, messaging apps), and meeting schedules. Conflict is inevitable; address it early through active listening, focusing on issues not personalities, and seeking win-win solutions. For virtual collaboration, use shared documents (Google Docs), version control (for coding projects), and video calls for complex discussions. Document decisions and action items to prevent misunderstandings. Regular progress updates keep everyone aligned. These skills are directly transferable to professional environments where teamwork and clear communication are highly valued. Students who master them produce better group work while building relationships and leadership abilities.</li>
+      </ul>
+    </section>
+
+    <section id="project-closure">
+      <h3>7. Project Closure</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="project" data-key="project-closure">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Properly conclude your projects:</p>
+      <ul>
+        <li>Final deliverables submission</li>
+        <li>Project documentation</li>
+        <li>Lessons learned reflection</li>
+        <li>Celebrating success</li>
+        <li>Project closure ensures organized completion and captures learning for future improvement. For academic projects, this includes submitting final versions, any required documentation (sources, appendices), and meeting submission requirements (formats, deadlines). Maintain organized files for potential future reference—you might reuse research in another course. Conduct a lessons learned session with your team: What went well? What could improve? How might we approach similar projects differently? This reflection turns experience into lasting skill development. Celebrate achievements—acknowledging hard work maintains motivation for future projects. For major projects like theses or capstones, consider creating a portfolio piece showcasing your work. Proper closure provides satisfaction, reinforces learning, and prepares you to approach future projects with increased confidence and capability.</li>
+      </ul>
+    </section>
+
+    <button id="project-certificate-btn" class="certificate-btn" onclick="goToCertificate('Project Planning for Students')">Get Project Certificate</button>
+    <div class="course-complete-note" id="project-complete-note">✅ Project Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Scrum Basics Course -->
+  <div class="course" id="scrum-course">
+    <h2>Scrum Basics</h2>
+    <p class="progress-info" id="scrum-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="scrum-progress-message"></p>
+
+    <section id="scrum-intro">
+      <h3>1. Introduction to Scrum</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="scrum" data-key="scrum-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the fundamentals of Scrum framework:</p>
+      <ul>
+        <li>Scrum origins and Agile connection</li>
+        <li>Scrum values: commitment, courage, focus, openness, respect</li>
+        <li>Empirical process control</li>
+        <li>Scrum vs traditional approaches</li>
+        <li>Scrum is a lightweight Agile framework for managing complex work, originally developed for software projects but now applied across various industries. It's based on empirical process control—transparency, inspection, and adaptation—where progress is frequently reviewed to adjust course as needed. The five Scrum values create a culture of collaboration and continuous improvement. Unlike traditional waterfall methods with extensive upfront planning, Scrum embraces change through short iterations called sprints (typically 1-4 weeks). It's particularly effective when requirements are uncertain or likely to change. Scrum's simplicity—with only three roles, three artifacts, and five events—belies its power to deliver value quickly while maintaining flexibility. Organizations adopt Scrum to improve productivity, quality, and stakeholder satisfaction by fostering teamwork, accountability, and iterative progress toward well-defined goals.</li>
+      </ul>
+    </section>
+
+    <section id="scrum-framework">
+      <h3>2. Scrum Framework</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="scrum" data-key="scrum-framework">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn the core structure of Scrum:</p>
+      <ul>
+        <li>Scrum team composition</li>
+        <li>Sprint cycle overview</li>
+        <li>Definition of Done</li>
+        <li>Scrum pillars: transparency, inspection, adaptation</li>
+        <li>The Scrum framework consists of a Scrum Team (Product Owner, Scrum Master, Developers), Scrum Events (Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective), and Scrum Artifacts (Product Backlog, Sprint Backlog, Increment). Sprints are fixed-length iterations where usable increments are created. The Product Owner maximizes value by managing the Product Backlog—an ordered list of work needed. The Scrum Master ensures Scrum is understood and enacted, removing impediments. Developers create the Increment each Sprint. The Definition of Done establishes quality standards that must be met before work is considered complete. The three pillars guide all work: transparency (visible progress), inspection (frequent reviews), and adaptation (adjusting based on learning). This framework creates rhythm and accountability while allowing flexibility to incorporate feedback and changing priorities.</li>
+      </ul>
+    </section>
+
+    <section id="scrum-roles">
+      <h3>3. Scrum Roles</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="scrum" data-key="scrum-roles">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the three key Scrum roles:</p>
+      <ul>
+        <li>Product Owner responsibilities</li>
+        <li>Scrum Master as servant-leader</li>
+        <li>Development Team characteristics</li>
+        <li>Stakeholder engagement</li>
+        <li>Scrum defines three specific roles with distinct responsibilities. The Product Owner is the voice of the customer, responsible for maximizing product value by managing the Product Backlog—prioritizing items, ensuring clarity, and making decisions. They bridge business and technical perspectives. The Scrum Master is a servant-leader who ensures Scrum is properly understood and enacted, removing impediments, facilitating events, and coaching the team on Agile principles. They protect the team from distractions. The Development Team (typically 3-9 members) is cross-functional and self-organizing, with all skills needed to deliver increments. They collectively own quality and technical decisions. Stakeholders (users, managers, etc.) provide input but don't direct the team. Clear understanding of these roles prevents confusion and ensures everyone contributes effectively to Scrum success.</li>
+      </ul>
+    </section>
+
+    <section id="scrum-artifacts">
+      <h3>4. Scrum Artifacts</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="scrum" data-key="scrum-artifacts">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Work with Scrum's key artifacts:</p>
+      <ul>
+        <li>Product Backlog structure and refinement</li>
+        <li>Sprint Backlog creation</li>
+        <li>Increment and Definition of Done</li>
+        <li>Transparency in artifacts</li>
+        <li>Scrum artifacts represent work or value to provide transparency and opportunities for inspection. The Product Backlog is an ordered list of everything needed in the product, constantly evolving as more is learned. Items are refined to be clear and actionable. The Sprint Backlog contains Product Backlog items selected for the current Sprint plus the plan for delivering them. The Increment is the sum of all completed Product Backlog items at the end of a Sprint, meeting the Definition of Done—a shared understanding of what "done" means for work items. These artifacts must be visible and understood to enable empirical process control. Tools like physical boards or digital platforms (Jira, Trello) help maintain transparency. Effective use of artifacts prevents misunderstandings and keeps everyone aligned on goals and progress.</li>
+      </ul>
+    </section>
+
+    <section id="scrum-events">
+      <h3>5. Scrum Events</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="scrum" data-key="scrum-events">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Participate in Scrum's prescribed events:</p>
+      <ul>
+        <li>Sprint Planning meeting</li>
+        <li>Daily Scrum (standup)</li>
+        <li>Sprint Review and Retrospective</li>
+        <li>Sprint execution</li>
+        <li>Scrum events create regularity and opportunities to inspect and adapt. The Sprint is a container for all other events. Sprint Planning initiates each Sprint where the team determines what to deliver and how. Daily Scrum is a 15-minute synchronization for developers to plan the next day's work. The Sprint Review inspects the Increment with stakeholders and adjusts the Product Backlog. The Sprint Retrospective helps the team improve its process. These events are time-boxed to maintain focus and efficiency—for a 2-week Sprint: Planning (max 4 hours), Daily Scrum (15 mins), Review (2 hours), Retrospective (1.5 hours). Properly facilitated events foster collaboration, transparency, and continuous improvement. They're not status meetings but working sessions that drive value delivery and team growth. Skipping or poorly conducting events reduces Scrum's effectiveness.</li>
+      </ul>
+    </section>
+
+    <section id="sprint-execution">
+      <h3>6. Sprint Execution</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="scrum" data-key="sprint-execution">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage work during a Sprint:</p>
+      <ul>
+        <li>Task breakdown and estimation</li>
+        <li>Daily work coordination</li>
+        <li>Tracking progress (burndown charts)</li>
+        <li>Handling impediments</li>
+        <li>During Sprint execution, the Development Team self-organizes to deliver the committed work. They break Product Backlog items into smaller tasks, often estimating effort using techniques like planning poker (relative sizing in story points). Daily Scrums help coordinate work and identify impediments—obstacles the Scrum Master helps remove. Progress is often visualized with burndown charts showing remaining work. Teams maintain sustainable pace, avoiding overtime that leads to burnout. Quality is preserved through continuous integration, testing, and adherence to the Definition of Done. Scope is fixed during the Sprint unless the Product Owner and team agree to adjust it. The Scrum Master protects the team from disruptions, allowing focus on delivering a potentially shippable Increment by Sprint end. Effective execution balances discipline with flexibility, creating a rhythm of reliable delivery.</li>
+      </ul>
+    </section>
+
+    <section id="scrum-metrics">
+      <h3>7. Scrum Metrics</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="scrum" data-key="scrum-metrics">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Measure and improve Scrum effectiveness:</p>
+      <ul>
+        <li>Velocity tracking</li>
+        <li>Sprint goal success rate</li>
+        <li>Cycle time and lead time</li>
+        <li>Team health metrics</li>
+        <li>Scrum metrics provide insights for improvement without becoming targets that distort behavior. Velocity measures how much work a team completes in a Sprint (story points or items), helping forecast future capacity but shouldn't be compared across teams. Sprint goal success rate indicates how often teams meet their objectives. Cycle time (work start to finish) and lead time (request to delivery) measure flow efficiency. Team health metrics (happiness, collaboration) assess working environment. These metrics should be transparent and used collaboratively to identify improvement opportunities, not as performance evaluations. Combined with qualitative feedback from retrospectives, they help teams refine estimation, remove bottlenecks, and enhance productivity while maintaining quality and sustainable pace. The ultimate measure of Scrum success is delivering valuable, high-quality products that satisfy stakeholders.</li>
+      </ul>
+    </section>
+
+    <button id="scrum-certificate-btn" class="certificate-btn" onclick="goToCertificate('Scrum Basics')">Get Scrum Certificate</button>
+    <div class="course-complete-note" id="scrum-complete-note">✅ Scrum Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'professional-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('agile');
+      updateProgress('project');
+      updateProgress('scrum');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

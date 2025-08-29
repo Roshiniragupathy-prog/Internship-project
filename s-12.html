@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Development Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    .course {
+      background: #fff;
+      margin-bottom: 30px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+      border-left: 4px solid #007bff;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .progress-box {
+      margin-bottom: 10px;
+    }
+    .course-complete-note {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: darkgreen;
+      display: none;
+      margin-top: 20px;
+    }
+    .certificate-btn {
+      display: none;
+      background-color: #28a745;
+    }
+    .certificate-btn:hover {
+      background-color: #218838;
+    }
+    .progress-info {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <h1>Professional Development Courses</h1>
+
+  <!-- PMP Certification Prep Course -->
+  <div class="course" id="pmp-course">
+    <h2>PMP Certification Prep</h2>
+    <p class="progress-info" id="pmp-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="pmp-progress-message"></p>
+
+    <section id="pmp-intro">
+      <h3>1. Introduction to PMP</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pmp" data-key="pmp-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Understand the fundamentals of PMP certification:</p>
+      <ul>
+        <li>Overview of PMP certification and its benefits</li>
+        <li>PMI and the PMBOK Guide</li>
+        <li>Eligibility requirements for PMP exam</li>
+        <li>Exam format and question types</li>
+        <li>The Project Management Professional (PMP) certification is a globally recognized credential for project managers, offered by the Project Management Institute (PMI). It validates your ability to manage projects and lead teams effectively. The certification is based on the PMBOK Guide (Project Management Body of Knowledge), which outlines standard terminology and guidelines for project management. To qualify for the PMP exam, you need either a four-year degree with 36 months of project leadership experience or a high school diploma with 60 months of experience, plus 35 hours of project management education. The exam consists of 180 questions covering people, process, and business environment domains, with a mix of multiple-choice, multiple-response, matching, hotspot, and limited fill-in-the-blank questions. Preparing for the PMP demonstrates your commitment to the profession and can significantly enhance your career prospects and earning potential.</li>
+      </ul>
+    </section>
+
+    <section id="project-lifecycle">
+      <h3>2. Project Life Cycle</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pmp" data-key="project-lifecycle">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Master the project life cycle phases:</p>
+      <ul>
+        <li>Five process groups: Initiating, Planning, Executing, Monitoring & Controlling, Closing</li>
+        <li>Project phases and stage gates</li>
+        <li>Predictive, Agile, and hybrid approaches</li>
+        <li>Tailoring the life cycle to projects</li>
+        <li>The project life cycle provides a structured approach to managing projects from start to finish. The five process groups form the foundation: Initiating (defining project purpose and scope), Planning (developing the roadmap), Executing (completing the work), Monitoring & Controlling (tracking progress), and Closing (finalizing all activities). Projects may be divided into phases with decision points (stage gates) between them. Modern project management recognizes different approaches: predictive (traditional waterfall) for well-understood projects, Agile for rapidly changing environments, and hybrid approaches that combine elements of both. Effective project managers tailor the life cycle to fit their project's specific needs, considering factors like complexity, uncertainty, stakeholder requirements, and organizational culture. Understanding these concepts helps you select the most appropriate approach for each project situation, a key skill tested on the PMP exam.</li>
+      </ul>
+    </section>
+
+    <section id="scope-schedule">
+      <h3>3. Scope & Schedule</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pmp" data-key="scope-schedule">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Learn to manage project scope and schedule:</p>
+      <ul>
+        <li>Requirements collection techniques</li>
+        <li>Work Breakdown Structure (WBS) development</li>
+        <li>Critical Path Method (CPM) scheduling</li>
+        <li>Scope validation and control</li>
+        <li>Scope and schedule management are critical to project success. Effective scope management begins with gathering requirements using techniques like interviews, workshops, surveys, and prototyping. The Work Breakdown Structure (WBS) decomposes project deliverables into manageable components, serving as the foundation for scheduling. Schedule development involves sequencing activities, estimating durations, and creating project schedules using tools like the Critical Path Method (which identifies the longest path of tasks determining the project duration). Scope validation ensures deliverables meet requirements, while control processes manage changes to prevent scope creep (uncontrolled expansion of project scope). PMP candidates must understand how to balance scope, schedule, and cost constraints while maintaining quality—the essential "triple constraint" concept that underpins many exam questions about project trade-offs.</li>
+      </ul>
+    </section>
+
+    <section id="cost-quality">
+      <h3>4. Cost & Quality</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pmp" data-key="cost-quality">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage project budgets and quality standards:</p>
+      <ul>
+        <li>Cost estimation techniques (analogous, parametric, bottom-up)</li>
+        <li>Earned Value Management (EVM) metrics</li>
+        <li>Quality planning and control</li>
+        <li>Cost of quality vs cost of non-quality</li>
+        <li>Project cost management involves estimating, budgeting, and controlling costs to complete the project within approved budget. Estimation techniques range from analogous (using similar past projects) to parametric (statistical modeling) to bottom-up (detailed estimates for each work package). Earned Value Management (EVM) integrates scope, schedule, and cost to measure performance through metrics like CPI (Cost Performance Index) and SPI (Schedule Performance Index). Quality management ensures project deliverables meet requirements through quality planning, assurance, and control activities. The "cost of quality" includes prevention and appraisal costs, while "cost of non-quality" includes internal and external failure costs. PMP candidates must understand how these concepts interrelate and be able to interpret EVM calculations, as these are frequently tested on the exam.</li>
+      </ul>
+    </section>
+
+    <section id="risk-procurement">
+      <h3>5. Risk & Procurement</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pmp" data-key="risk-procurement">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Handle project risks and procurement:</p>
+      <ul>
+        <li>Risk identification and analysis techniques</li>
+        <li>Risk response strategies (avoid, transfer, mitigate, accept)</li>
+        <li>Procurement processes and contract types</li>
+        <li>Seller selection and control</li>
+        <li>Risk management is a proactive process of identifying, analyzing, and responding to project risks. Identification techniques include brainstorming, checklists, SWOT analysis, and expert judgment. Qualitative analysis prioritizes risks based on probability and impact, while quantitative analysis numerically assesses their effect. Response strategies include avoiding (eliminating the threat), transferring (shifting to third party), mitigating (reducing probability/impact), or accepting (acknowledging without action). Procurement management involves acquiring goods and services from outside the project team through processes like planning, conducting, controlling procurements. Contract types range from fixed-price (low buyer risk) to cost-reimbursable (higher buyer risk) to time-and-materials (hybrid). PMP candidates must understand risk thresholds, risk appetite, and how different contract types allocate risk between buyers and sellers.</li>
+      </ul>
+    </section>
+
+    <section id="stakeholder-management">
+      <h3>6. Stakeholder Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pmp" data-key="stakeholder-management">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Engage and manage project stakeholders:</p>
+      <ul>
+        <li>Stakeholder identification and analysis</li>
+        <li>Power/interest grids and engagement strategies</li>
+        <li>Communication requirements analysis</li>
+        <li>Managing stakeholder expectations</li>
+        <li>Stakeholder management is critical to project success, as stakeholders can significantly influence project outcomes. The process begins with identifying all individuals, groups, or organizations impacted by the project. Analysis techniques like power/interest grids help categorize stakeholders based on their influence and level of concern. Engagement strategies are then developed to ensure appropriate involvement—from keeping satisfied (high power, low interest) to managing closely (high power, high interest). Communication requirements analysis determines what information stakeholders need, when they need it, and how it should be delivered. Managing expectations involves balancing competing interests, resolving conflicts, and maintaining positive relationships throughout the project lifecycle. PMP candidates must understand that different stakeholders may have conflicting requirements and how to navigate these situations while maintaining project objectives.</li>
+      </ul>
+    </section>
+
+    <section id="mock-exam">
+      <h3>7. Mock Exam Prep</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="pmp" data-key="mock-exam">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Prepare for the PMP exam with practice tests:</p>
+      <ul>
+        <li>Exam-taking strategies and time management</li>
+        <li>Interpreting scenario-based questions</li>
+        <li>Practice questions with detailed explanations</li>
+        <li>Final review of key concepts</li>
+        <li>The PMP exam is challenging, with scenario-based questions that test your ability to apply knowledge in realistic situations. Effective exam preparation involves taking full-length mock exams under timed conditions to build stamina (the real exam takes about 4 hours). Key strategies include reading questions carefully, identifying keywords, eliminating obviously wrong answers first, and managing your time to ensure you can complete all questions. Many questions present dilemmas where you must select the "best" answer among several plausible options, requiring understanding of PMI's preferred approaches. Reviewing incorrect answers helps identify knowledge gaps. Final preparation should focus on weak areas while reinforcing strong ones, with special attention to frequently tested topics like change management, stakeholder engagement, and risk responses. Confidence comes from thorough preparation and understanding the PMI perspective.</li>
+      </ul>
+    </section>
+
+    <button id="pmp-certificate-btn" class="certificate-btn" onclick="goToCertificate('PMP Certification Prep')">Get PMP Prep Certificate</button>
+    <div class="course-complete-note" id="pmp-complete-note">✅ PMP Prep Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Agile Leadership Course -->
+  <div class="course" id="agile-leadership-course">
+    <h2>Agile Leadership</h2>
+    <p class="progress-info" id="agile-leadership-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="agile-leadership-progress-message"></p>
+
+    <section id="agile-mindset">
+      <h3>1. Agile Leadership Mindset</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile-leadership" data-key="agile-mindset">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Develop the core mindset of Agile leadership:</p>
+      <ul>
+        <li>From command-and-control to servant leadership</li>
+        <li>Embracing uncertainty and change</li>
+        <li>Growth mindset vs fixed mindset</li>
+        <li>Creating psychological safety</li>
+        <li>Agile leadership requires a fundamental shift from traditional hierarchical management to a more collaborative, adaptive approach. Leaders must move away from command-and-control styles toward servant leadership—focusing on enabling teams rather than directing them. This mindset embraces uncertainty as an opportunity for learning and innovation, rather than something to eliminate. Agile leaders cultivate a growth mindset (believing abilities can be developed) rather than a fixed mindset (seeing abilities as static). They create psychological safety where team members feel safe to take risks, admit mistakes, and speak up without fear of punishment. This environment fosters creativity, rapid learning, and high performance. Agile leaders also practice situational awareness, understanding that different contexts may require different leadership approaches while maintaining core Agile values.</li>
+      </ul>
+    </section>
+
+    <section id="leading-teams">
+      <h3>2. Leading Agile Teams</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile-leadership" data-key="leading-teams">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Effective leadership in Agile environments:</p>
+      <ul>
+        <li>Characteristics of high-performing Agile teams</li>
+        <li>Empowering self-organization</li>
+        <li>Balancing autonomy with alignment</li>
+        <li>Removing impediments</li>
+        <li>Leading Agile teams involves creating conditions where teams can excel through autonomy and mastery. High-performing Agile teams share characteristics like clear purpose, shared accountability, and continuous improvement. Leaders empower self-organization by setting clear boundaries (guardrails) within which teams can make decisions, rather than prescribing how work should be done. They balance autonomy (freedom to determine how to achieve goals) with alignment (ensuring work supports organizational objectives). A key leadership responsibility is removing impediments—systemic obstacles that hinder team progress. Agile leaders also protect teams from external disruptions and help manage workload to maintain sustainable pace. They focus on outcomes rather than micromanaging activities, trusting teams to determine the best approaches while providing support and resources needed for success.</li>
+      </ul>
+    </section>
+
+    <section id="servant-leadership">
+      <h3>3. Servant Leadership</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile-leadership" data-key="servant-leadership">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Master the principles of servant leadership:</p>
+      <ul>
+        <li>Putting team needs first</li>
+        <li>Developing team capabilities</li>
+        <li>Leading by example</li>
+        <li>Building trust and credibility</li>
+        <li>Servant leadership flips the traditional leadership model, emphasizing that leaders serve their teams rather than command them. Key practices include active listening to understand team needs, empathy to appreciate different perspectives, and stewardship to care for the organization's resources and people. Servant leaders focus on developing team capabilities through coaching, mentoring, and creating learning opportunities. They lead by example, modeling desired behaviors like transparency, accountability, and continuous improvement. Building trust is essential—teams perform best when they trust their leaders' competence and intentions. Servant leaders also practice foresight, anticipating future challenges and preparing teams to address them. This approach creates an environment where teams feel valued and supported, leading to higher engagement, better problem-solving, and superior results.</li>
+      </ul>
+    </section>
+
+    <section id="empowering-teams">
+      <h3>4. Empowering Team Members</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile-leadership" data-key="empowering-teams">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Techniques to empower Agile teams:</p>
+      <ul>
+        <li>Delegation and distributed decision-making</li>
+        <li>Creating ownership and accountability</li>
+        <li>Encouraging innovation and experimentation</li>
+        <li>Recognizing and celebrating success</li>
+        <li>Empowering teams requires intentional practices that build capability and confidence. Effective delegation involves matching tasks to individuals' skills while providing growth opportunities, with clear expectations about decision-making authority. Distributed decision-making pushes decisions to the lowest appropriate level, closest to the work. Leaders create ownership by helping teams understand how their work contributes to larger goals and giving them autonomy in how they achieve results. Encouraging calculated risk-taking and learning from failures fosters innovation. Recognition should be timely, specific, and meaningful—celebrating both outcomes and positive behaviors. Empowerment also involves providing necessary resources, information, and support while resisting the urge to micromanage. When teams feel genuinely empowered, they demonstrate higher motivation, creativity, and commitment to excellence.</li>
+      </ul>
+    </section>
+
+    <section id="organizational-agility">
+      <h3>5. Organizational Agility</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile-leadership" data-key="organizational-agility">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Drive agility at the organizational level:</p>
+      <ul>
+        <li>Agile at scale frameworks (SAFe, LeSS, Nexus)</li>
+        <li>Breaking down silos and bureaucracy</li>
+        <li>Aligning strategy with execution</li>
+        <li>Creating feedback loops</li>
+        <li>Organizational agility extends Agile principles beyond individual teams to entire enterprises. Frameworks like SAFe (Scaled Agile Framework), LeSS (Large Scale Scrum), and Nexus provide structures for coordinating multiple Agile teams. Leaders must work to break down functional silos that inhibit collaboration and flow of value. This involves creating cross-functional teams aligned to products or value streams rather than departments. Strategy execution becomes more agile through shorter planning cycles, frequent checkpoints, and the ability to pivot based on new information. Feedback loops at all levels—from customer interactions to portfolio decisions—enable continuous learning and adaptation. Leaders play a crucial role in modeling agile behaviors, removing systemic impediments, and fostering a culture where change is embraced as a constant rather than resisted as a disruption.</li>
+      </ul>
+    </section>
+
+    <section id="facilitating-collaboration">
+      <h3>6. Facilitating Collaboration</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile-leadership" data-key="facilitating-collaboration">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Enhance team collaboration and communication:</p>
+      <ul>
+        <li>Effective Agile ceremonies facilitation</li>
+        <li>Cross-team coordination techniques</li>
+        <li>Building shared understanding</li>
+        <li>Virtual collaboration strategies</li>
+        <li>Agile leaders must master facilitating collaboration in various contexts. Effective meeting facilitation ensures Agile ceremonies (like sprint planning or retrospectives) are productive and inclusive. Techniques include setting clear objectives, managing time, encouraging participation, and summarizing decisions. Cross-team coordination requires mechanisms like Scrum of Scrums or community of practice meetings to align interdependent work. Building shared understanding involves practices like visualization (kanban boards, journey maps), structured dialogue, and creating artifacts that capture collective knowledge. For distributed teams, leaders must intentionally foster connection through regular video interactions, collaborative tools (digital whiteboards, shared documents), and occasional in-person gatherings. The goal is to create an environment where information flows freely, diverse perspectives are valued, and teams can work together seamlessly regardless of location.</li>
+      </ul>
+    </section>
+
+    <section id="conflict-resolution">
+      <h3>7. Conflict Resolution</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="agile-leadership" data-key="conflict-resolution">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Manage and resolve conflicts in Agile teams:</p>
+      <ul>
+        <li>Understanding sources of conflict in Agile environments</li>
+        <li>Conflict resolution styles and when to use them</li>
+        <li>Mediation techniques for Agile leaders</li>
+        <li>Turning conflict into constructive outcomes</li>
+        <li>Conflict is inevitable in Agile environments due to close collaboration, rapid change, and high stakes. Common sources include competing priorities, unclear roles, and differing perspectives on solutions. Agile leaders must recognize that not all conflict is bad—constructive conflict can spark innovation and better decisions. They should understand different resolution approaches: avoiding (for trivial matters), accommodating (when preserving relationships is crucial), competing (for urgent decisions), compromising (when parties are equally powerful), and collaborating (for optimal solutions). Mediation techniques include active listening, reframing issues neutrally, and helping parties find common ground. Leaders can turn conflict into growth opportunities by focusing on interests rather than positions, separating people from problems, and creating processes for addressing issues early. The healthiest Agile environments normalize conflict as part of the creative process while providing constructive ways to resolve it.</li>
+      </ul>
+    </section>
+
+    <button id="agile-leadership-certificate-btn" class="certificate-btn" onclick="goToCertificate('Agile Leadership')">Get Agile Leadership Certificate</button>
+    <div class="course-complete-note" id="agile-leadership-complete-note">✅ Agile Leadership Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <!-- Risk Management in Projects Course -->
+  <div class="course" id="risk-management-course">
+    <h2>Risk Management in Projects</h2>
+    <p class="progress-info" id="risk-management-progress-count">Progress: 0/7 chapters completed</p>
+    <p class="progress-info" id="risk-management-progress-message"></p>
+
+    <section id="risk-intro">
+      <h3>1. Introduction to Risk Management</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="risk-management" data-key="risk-intro">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Fundamentals of project risk management:</p>
+      <ul>
+        <li>Definition of risk and risk management</li>
+        <li>Difference between risks, issues, and problems</li>
+        <li>Risk management process overview</li>
+        <li>Benefits of effective risk management</li>
+        <li>Risk management is the systematic process of identifying, analyzing, and responding to project risks to maximize the probability and impact of positive events while minimizing those of negative events. A risk is an uncertain event or condition that, if it occurs, has a positive or negative effect on project objectives. Risks differ from issues (current problems that must be addressed) and problems (undesired situations that have already occurred). The risk management process includes planning, identification, analysis (qualitative and quantitative), response planning, implementation, and monitoring. Effective risk management provides numerous benefits: better decision-making, more efficient resource allocation, improved project outcomes, increased stakeholder confidence, and reduced surprises. It's a proactive approach that distinguishes professional project management from ad hoc management.</li>
+      </ul>
+    </section>
+
+    <section id="identifying-risks">
+      <h3>2. Identifying Risks</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="risk-management" data-key="identifying-risks">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Techniques for uncovering project risks:</p>
+      <ul>
+        <li>Brainstorming and expert judgment</li>
+        <li>Checklist analysis and documentation reviews</li>
+        <li>SWOT analysis (Strengths, Weaknesses, Opportunities, Threats)</li>
+        <li>Assumption analysis and constraint analysis</li>
+        <li>Risk identification should be systematic and ongoing throughout the project. Brainstorming with project teams and subject matter experts generates a broad list of potential risks. Checklists based on historical projects or industry standards help ensure common risks aren't overlooked. Documentation reviews examine project plans, requirements, and other materials for risk indicators. SWOT analysis identifies internal strengths and weaknesses plus external opportunities and threats. Assumption analysis scrutinizes project assumptions for validity—invalid assumptions represent risks. Constraint analysis examines limitations (time, budget, resources) that could lead to risks. Effective identification considers both threats (negative risks) and opportunities (positive risks) across all project aspects—technical, management, organizational, and external. The goal is to create a comprehensive risk register before risks materialize into problems.</li>
+      </ul>
+    </section>
+
+    <section id="risk-assessment">
+      <h3>3. Risk Assessment</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="risk-management" data-key="risk-assessment">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Analyze and prioritize project risks:</p>
+      <ul>
+        <li>Qualitative risk analysis techniques</li>
+        <li>Probability and impact assessment</li>
+        <li>Risk matrices and prioritization</li>
+        <li>Quantitative risk analysis methods</li>
+        <li>Risk assessment evaluates identified risks to determine their significance and priority. Qualitative analysis assesses risks based on their probability of occurrence and potential impact, typically using scales (e.g., low-medium-high). Risk matrices plot probability against impact to visualize priority—high probability/high impact risks require most attention. Other qualitative techniques include risk categorization (grouping related risks) and urgency assessment (time sensitivity). Quantitative analysis numerically evaluates risk effects, using methods like expected monetary value analysis (probability × impact in monetary terms), decision tree analysis (evaluating alternative paths), and Monte Carlo simulation (modeling potential outcomes). These techniques help determine contingency reserves and inform risk response strategies. Both approaches are often used together—qualitative to prioritize risks, then quantitative for high-priority risks needing detailed analysis.</li>
+      </ul>
+    </section>
+
+    <section id="risk-response">
+      <h3>4. Risk Response Planning</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="risk-management" data-key="risk-response">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Develop strategies to address risks:</p>
+      <ul>
+        <li>Strategies for threats (avoid, transfer, mitigate, accept)</li>
+        <li>Strategies for opportunities (exploit, share, enhance, accept)</li>
+        <li>Contingency planning and fallback plans</li>
+        <li>Risk response implementation</li>
+        <li>Risk response planning develops options to address prioritized risks. For threats (negative risks), strategies include: avoid (eliminate the threat by changing plans), transfer (shift impact to third party, e.g., insurance), mitigate (reduce probability or impact), or accept (no action unless risk occurs). For opportunities (positive risks), strategies include: exploit (ensure opportunity occurs), share (partner with others to increase likelihood), enhance (increase probability/impact), or accept (no active pursuit). Contingency plans outline actions to take if risks occur, while fallback plans are backup plans for when primary responses fail. Response implementation assigns owners, allocates resources, and integrates responses into project plans. Effective responses are cost-effective, realistic within project constraints, agreed upon by stakeholders, and owned by specific team members. The goal is to increase overall project success probability by addressing both threats and opportunities.</li>
+      </ul>
+    </section>
+
+    <section id="monitoring-risks">
+      <h3>5. Monitoring and Controlling Risk</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="risk-management" data-key="monitoring-risks">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Track and manage risks throughout the project:</p>
+      <ul>
+        <li>Risk reassessment and audits</li>
+        <li>Risk triggers and warning signs</li>
+        <li>Reserve analysis and earned value analysis</li>
+        <li>Implementing contingency plans</li>
+        <li>Risk monitoring ensures identified risks are properly managed and new risks are identified. Periodic risk reassessments evaluate existing risks for changes in probability/impact and identify new risks. Risk audits examine the effectiveness of risk responses. Monitoring risk triggers (events warning that a risk is about to occur) allows proactive response. Reserve analysis compares remaining contingency reserves to remaining risks to determine if reserves are adequate. Earned value analysis can reveal risks through schedule or cost variances. When risks occur, contingency plans are implemented, and their effectiveness is evaluated. This ongoing process maintains risk visibility and ensures the risk management approach remains appropriate as the project evolves and new information emerges. Good risk monitoring provides early warning of potential problems while capturing opportunities that arise during project execution.</li>
+      </ul>
+    </section>
+
+    <section id="risk-communication">
+      <h3>6. Risk Communication</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="risk-management" data-key="risk-communication">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Effectively communicate risks to stakeholders:</p>
+      <ul>
+        <li>Risk reporting formats and dashboards</li>
+        <li>Tailoring communication to different stakeholders</li>
+        <li>Communicating risk appetite and thresholds</li>
+        <li>Managing stakeholder risk perceptions</li>
+        <li>Effective risk communication ensures stakeholders understand risks and responses appropriate to their level of involvement. Risk reports might include risk registers, heat maps (visualizing probability/impact), or dashboards highlighting top risks. Communication should be tailored—executives need high-level summaries, while team members need detailed action plans. Clearly communicating organizational risk appetite (willingness to take risk) and thresholds (specific limits) helps guide decision-making. Managing perceptions involves addressing both excessive risk aversion and excessive risk tolerance. Regular risk reviews with stakeholders maintain awareness and facilitate collaborative response planning. Transparent communication builds trust while ensuring risks receive appropriate attention without causing unnecessary alarm. The goal is to inform stakeholders sufficiently for good decision-making without overwhelming them with excessive detail.</li>
+      </ul>
+    </section>
+
+    <section id="risk-tools">
+      <h3>7. Project Risk Tools</h3>
+      <div class="progress-box">
+        <label>
+          <input type="checkbox" class="progress-checkbox" data-course="risk-management" data-key="risk-tools">
+          Mark as Completed ✅
+        </label>
+      </div>
+      <p>Utilize tools for effective risk management:</p>
+      <ul>
+        <li>Risk registers and tracking systems</li>
+        <li>Risk management software (Monte Carlo, @Risk, PertMaster)</li>
+        <li>Decision analysis tools</li>
+        <li>Integrating risk tools with project management software</li>
+        <li>Various tools support effective risk management. Risk registers document identified risks, assessments, responses, and status—often in spreadsheet or database format. Specialized software like Monte Carlo simulators, @Risk, or PertMaster perform quantitative analysis and modeling. Decision analysis tools (decision trees, influence diagrams) help evaluate alternative responses. Many project management software packages (Microsoft Project, Primavera) include risk management features or integrate with dedicated risk tools. The key is selecting tools appropriate for project complexity—simple projects may only need spreadsheets, while complex projects benefit from advanced modeling capabilities. Tools should enhance rather than complicate the risk management process, providing visibility, analysis capabilities, and reporting to support informed decision-making throughout the project lifecycle.</li>
+      </ul>
+    </section>
+
+    <button id="risk-management-certificate-btn" class="certificate-btn" onclick="goToCertificate('Risk Management in Projects')">Get Risk Management Certificate</button>
+    <div class="course-complete-note" id="risk-management-complete-note">✅ Risk Management Course Completed! You may now proceed to download your certificate.</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    function downloadPDF() {
+      const element = document.body;
+      const opt = {
+        margin: 0.3,
+        filename: 'professional-courses.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToCertificate(course) {
+      localStorage.setItem('certificateCourse', course);
+      window.location.href = "certificate.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize all checkboxes
+      const checkboxes = document.querySelectorAll(".progress-checkbox");
+      
+      checkboxes.forEach(checkbox => {
+        const course = checkbox.getAttribute("data-course");
+        const key = checkbox.getAttribute("data-key");
+        const storageKey = `${course}_${key}`;
+        
+       
+        // Load saved state from localStorage
+        if (localStorage.getItem(storageKey) === "true") {
+          checkbox.checked = true;
+        }
+        
+        // Save state when changed
+        checkbox.addEventListener("change", () => {
+          localStorage.setItem(storageKey, checkbox.checked);
+          updateProgress(course);
+        });
+      });
+      
+      // Initialize progress for all courses
+      updateProgress('pmp');
+      updateProgress('agile-leadership');
+      updateProgress('risk-management');
+    });
+    
+    function updateProgress(course) {
+      const checkboxes = document.querySelectorAll(`.progress-checkbox[data-course="${course}"]`);
+      const progressCount = document.getElementById(`${course}-progress-count`);
+      const progressMessage = document.getElementById(`${course}-progress-message`);
+      const certificateBtn = document.getElementById(`${course}-certificate-btn`);
+      const completeNote = document.getElementById(`${course}-complete-note`);
+      
+      const total = checkboxes.length;
+      const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+      
+      progressCount.textContent = `Progress: ${completed}/${total} chapters completed`;
+      
+      if (completed === total) {
+        progressMessage.textContent = "🎉 Congratulations! You've completed all chapters!";
+        certificateBtn.style.display = "inline-block";
+        completeNote.style.display = "block";
+      } else {
+        progressMessage.textContent = "";
+        certificateBtn.style.display = "none";
+        completeNote.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

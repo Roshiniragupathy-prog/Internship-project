@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Certificate of Completion</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      background: #e0f7fa;
+      font-family: 'Georgia', serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .certificate-container {
+      background: white url('https://i.imgur.com/VP6F0Wd.png') no-repeat center top;
+      background-size: contain;
+      border: 8px solid #1976d2;
+      padding: 60px 40px;
+      max-width: 900px;
+      width: 100%;
+      text-align: center;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    }
+
+    .logo {
+      width: 200px;
+      margin-bottom: 30px;
+    }
+
+    .certificate-title {
+      font-size: 2.8em;
+      color: #0d47a1;
+      margin-bottom: 10px;
+    }
+
+    .certified-to {
+      font-size: 1.4em;
+      margin-top: 30px;
+      margin-bottom: 10px;
+    }
+
+    .username {
+      font-size: 2.2em;
+      font-weight: bold;
+      color: #1976d2;
+    }
+
+    .course-name {
+      font-size: 1.5em;
+      margin-top: 10px;
+      color: #333;
+    }
+
+    .date-line {
+      margin-top: 40px;
+      font-size: 1.2em;
+      color: #444;
+    }
+
+    .congrats {
+      margin-top: 20px;
+      font-size: 1.2em;
+      color: green;
+    }
+
+    .actions {
+      margin-top: 40px;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      margin: 10px;
+      font-size: 1em;
+      background-color: #1976d2;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: #0d47a1;
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+      .btn, .actions {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="certificate-container" id="certificate">
+    <img src="logo.jpg" alt="Logo" class="logo" />
+    
+    <h1 class="certificate-title">Certificate of Completion</h1>
+    <p class="certified-to">This is to certify that</p>
+    <div class="username" id="username-display">[Student Name]</div>
+    <p>has successfully completed the course:</p>
+    <div class="course-name" id="course-display">[Course Name]</div>
+
+    <p class="date-line">Date: <span id="completion-date"></span></p>
+    <p class="congrats">🎉 Congratulations on your achievement!</p>
+
+    <div class="actions">
+      <button class="btn" onclick="downloadCertificate()">Download PDF</button>
+      <button class="btn" onclick="window.print()">Print Certificate</button>
+      <button class="btn" onclick="goToFeedback()">Go to Feedback Form 📝</button>
+    </div>
+  </div>
+
+  <!-- html2pdf CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+  <script>
+    // Load student name and course from localStorage
+    document.addEventListener("DOMContentLoaded", () => {
+      const name = localStorage.getItem("enrolledName") || "Your Name";
+      const course = localStorage.getItem("certificateCourse") || 
+                    localStorage.getItem("selectedCourse") || 
+                    "Your Course";
+
+      document.getElementById("username-display").textContent = name;
+      document.getElementById("course-display").textContent = course;
+
+      // Set current date
+      const today = new Date();
+      const formattedDate = today.toLocaleDateString('en-IN', {
+        year: 'numeric', month: 'long', day: 'numeric'
+      });
+      document.getElementById("completion-date").textContent = formattedDate;
+    });
+
+    // Download certificate as PDF
+    function downloadCertificate() {
+      const element = document.getElementById("certificate");
+      const opt = {
+        margin: 0.5,
+        filename: 'certificate.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'landscape' }
+      };
+      html2pdf().from(element).set(opt).save();
+    }
+
+    function goToFeedback() {
+      window.location.href = "feedback.html";
+    }
+  </script>
+</body>
+</html>
